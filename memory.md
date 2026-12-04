@@ -136,3 +136,12 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - Remaining implementation plan and account API contracts added on isolated feature branch; expected red. Plan uses separate customer Access audience and restricted account RPC role, optimistic sync and moderated reviews. No external identity setup or live database mutation.
 
 - Red CI 47303683865: 59/67 Node tests passed; eight new account contracts failed because module absent. Implemented separate customer Access audience authentication, private account sync with revision checks, account deletion, pending user review submission, admin moderation and sanitized public read; migration 005 with restricted RPC grants and disposable SQL tests. Added account/reviews pages and moderation UI. Externally managed identity selected; no live registration configured. No live data/migration/hosting actions. Build 51 files, green CI pending. Notification delivery, source verification, public SEO and hosted QA remain outstanding.
+
+- PR #10 CI 47304060896 passed Node, PostgreSQL account role/isolation/moderation fixtures, Chromium, asset build and memory guard; merged at 71e287f7788a893060f9d4a87d45c36c6bc49976. Customer identity and migrations remain unconfigured in live environment.
+
+### 2026-12-04 — v0.9 automatic in-app price notifications
+- Added test-first API contracts for opt-in, private notification reads and opt-out. Plan: derive watches from actual verified database revisions referenced by synced comparisons; generate deduplicated notifications on reviewed future publication; no emails, polling schedule, archive-derived prices, or new resources. Red pending.
+
+- Red CI 47304323776: 68 passed, 3 failed (new alert routes returned 404). Added authenticated private inbox/preference routes, SQL migration 006 opt-in watch derivation from actual verified revision IDs, publication-triggered deduplicated price deltas, 100-entry cap and cascading opt-out/deletion. Account UI and disposable SQL fixture test added. No email/push, no live changes. Green CI pending.
+
+- CI 47304550617 exposed ambiguous PL/pgSQL trigger OLD versus SQL alias old. Renamed joined revision alias to prior; rerun full checks. No live DB changes.

@@ -1,0 +1,23 @@
+begin;
+do $$ declare seed text; v1 bigint; v2 bigint; v3 bigint; snapshot jsonb; p text; begin
+ select r.seed_key into seed from public.offer_revisions r where r.eligibility='new' and r.price_basis='subscription' and r.evidence_status='archived' order by r.id limit 1;
+ v1:=public.publish_reviewed_offer(seed,12000,'https://example.com/verified',now(),now()+interval '5 days','tax inclusive','ci-reviewer','fixture');
+ snapshot:=jsonb_build_array(jsonb_build_object('id','s1','name','fixture','mode','verified','offers',jsonb_build_array(jsonb_build_object('id','v'||v1::text,'status','verified','price',1))));
+ perform public.account_save('alert-a',0,snapshot);
+ perform public.account_save('alert-b',0,snapshot);
+ perform public.account_set_alerts('alert-a',true);
+ if (select count(*) from public.account_watches where subject='alert-a')<>1 or exists(select 1 from public.account_watches where subject='alert-b') then raise exception 'Opt-in watches incorrect'; end if;
+ v2:=public.publish_reviewed_offer(seed,10000,'https://example.com/verified',now(),now()+interval '5 days','tax inclusive','ci-reviewer','fixture');
+ if (select count(*) from public.account_notifications where subject='alert-a' and offer_id=v2 and old_price=12000 and new_price=10000)<>1 then raise exception 'Missing verified price change'; end if;
+ if exists(select 1 from public.account_notifications where subject='alert-b') then raise exception 'Opt-out notified'; end if;
+ v3:=public.publish_reviewed_offer(seed,10000,'https://example.com/verified',now(),now()+interval '5 days','tax inclusive','ci-reviewer','fixture');
+ if (select count(*) from public.account_notifications where subject='alert-a')<>1 then raise exception 'Unchanged price notified'; end if;
+ if (select jsonb_array_length(notifications) from public.account_alert_state('alert-a'))<>1 or (select jsonb_array_length(notifications) from public.account_alert_state('alert-b'))<>0 then raise exception 'Private inbox incorrect'; end if;
+ perform public.account_set_alerts('alert-a',false);
+ if exists(select 1 from public.account_watches where subject='alert-a') or exists(select 1 from public.account_notifications where subject='alert-a') then raise exception 'Opt-out not cleared'; end if;
+ perform public.account_set_alerts('alert-a',true);
+ perform public.account_delete('alert-a');
+ if exists(select 1 from public.account_watches where subject='alert-a') or exists(select 1 from public.account_notifications where subject='alert-a') then raise exception 'Delete did not cascade'; end if;
+ if has_table_privilege('netkhoj_account','public.account_notifications','SELECT') or has_function_privilege('netkhoj_reader','public.account_alert_state(text)','EXECUTE') then raise exception 'Excess notification grants'; end if;
+end $$;
+rollback;
