@@ -37,7 +37,9 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 - [x] Verify Node, static build and PostgreSQL 17 CI jobs (run 47290494957).
 - [x] Prepare Cloudflare-compatible Worker configuration, security headers and six-asset static build; owner deploys manually.
 - [ ] Browser/Worker end-to-end QA, dependency lockfile and required branch checks. No automatic hosting changes.
-- [ ] Implement verified location coverage, performance metrics, reviews, SEO and change monitoring.
+- [x] Implement historical area coverage discovery, static ISP profile pages, source-monitoring code and manual workflow; v0.5 merged, 44 tests and build passed.
+- [ ] Approve eligible sources, establish reviewed baselines, implement source-specific price extraction and notification delivery. No automatic schedule or live provider fetching enabled.
+- [ ] Implement verified address availability, performance metrics/speed tests, customer accounts/reviews, current SEO content and end-to-end browser QA.
 
 ## Change log
 Append a dated entry for every code/config/schema/data change in the SAME commit or PR. Record changed files, rationale, verification commands/results, unresolved issues and next action. Do not fabricate test or deployment status. Keep the latest state and next tasks current; preserve prior entries. Never store secrets or private links here.
@@ -105,3 +107,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - Added contracts for approval-gated source observations, change detection, failure preservation, safe URL handling and explicit coverage leads/provider page escaping. Implementation pending; expected red on feature branch. No provider contacted or price changes.
 
 - Red CI 47296229853: 35 existing tests passed; all nine new tests failed because monitor/discovery modules were not implemented. Implemented approval-gated source observation CLI with bounded requests, no redirects, SHA-256 fingerprints, review-required status and preserved baseline; generated disabled manifest from existing source URLs, manual workflow (no schedule), no provider calls. Added location-lead UI, generated 24 archived provider detail pages and directory index, noindex, navigation and static asset safety checks. Updated package to 0.5.0 and docs. Green CI pending. No data publication, hosting or live database changes. Area results are historical leads, not address availability. Notifications, actual source approval and extraction, accounts, reviews, speed tests, full SEO and hosted QA remain pending.
+
+- Green CI 47296524924: 44/44 Node tests, PostgreSQL checks, 13 allowlisted assets and 25 generated provider pages, memory guard passed. PR #5 squash-merged at 42e907667b912ad2150ffd9a730b1e427aca12e6. Source-observation workflow is manual with all 24 URLs unapproved; no actual provider requests or verified price changes. No deployment, live DB changes or paid resources. Next: customer-side saved comparisons and account/review workflows, speed measurement, notification delivery, browser QA. Historical coverage only; all pages remain noindex.
