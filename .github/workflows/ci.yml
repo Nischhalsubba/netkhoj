@@ -25,7 +25,7 @@ jobs:
       - name: Build public assets
         run: |
           node scripts/build.cjs
-          test "$(find dist -type f | wc -l)" -eq 41
+          test "$(find dist -type f | wc -l)" -eq 45
           test -f dist/providers/nepal-telecom/index.html
           test -f dist/coverage.html
           test ! -e dist/monitor
