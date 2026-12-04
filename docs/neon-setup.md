@@ -1,6 +1,6 @@
 # Neon PostgreSQL setup (zero-cost only)
 
-Status: provider selected; cloud provisioning and credentials pending. No changes to existing Supabase projects.
+Status: dedicated Neon Free PostgreSQL 17 database provisioned in Singapore; schema and seed applied and verified. No changes to existing Supabase projects. Runtime credential and Vercel linkage pending. Do not create another database or rerun the initial schema.
 
 1. Open https://vercel.com/marketplace/neon and select the Free plan (no payment method required). Alternatively create a dedicated Neon Free project named netkhoj via https://console.neon.tech/. Select Singapore if available; do not enable paid plans or metered add-ons. If the UI quotes a nonzero charge, stop.
 2. Use a dedicated NetKhoj preview database, not any existing app. Link it to the NetKhoj Vercel project only for Preview. For a direct Neon-managed project, set connection variables in the Vercel dashboard. Do not paste connection strings into chat or git.
@@ -10,3 +10,6 @@ Status: provider selected; cloud provisioning and credentials pending. No change
 6. Future server API must use the restricted reader credential and parameterized queries; admin access needs a separate authenticated authorization and audit workflow. The current static preview continues to use the labelled archive and does not use live DB credentials. Do not expose migration/admin credentials to static builds.
 
 Official integration docs: https://neon.com/docs/guides/vercel-managed-integration and https://vercel.com/docs/postgres.
+
+## Live migration result (2026-12-04)
+24 providers, 50 plans, 100 archived offers, 11 priced providers, zero published/verified offers. Exact parity with GitHub archive across nine offer fields. RLS enabled on all six tables; actual restricted-reader visibility test passed; temporary permissions rolled back. The static preview is not connected yet. Vercel project creation returned 403; owner must import the GitHub repository into the authorized Hobby workspace or grant project creation access. Never reuse an unrelated database.
