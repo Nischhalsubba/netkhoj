@@ -6,8 +6,8 @@
 4. Provision only a dedicated approved database, execute prepared schema and archived seed, test RLS with separate roles.
 5. Implement authenticated admin review, audit trail, publication approval and price revisions. Add granular fees, FUP and coverage evidence.
 6. Configure CI, source monitoring subject to terms, and price alerts. Never auto-publish unverified extracted figures.
-7. Evaluate production architecture and hosting terms; preview deploy after QA, then launch when data is verified. Add SEO and transparent referral features later.
+7. Prepare Cloudflare-compatible artifacts; owner deploys manually after QA, then launch when data is verified. Add SEO and transparent referral features later.
 
 See memory.md for actual progress and blockers.
 
-Database setup: [Neon PostgreSQL](neon-setup.md). Free plan only; no production hosting authorized.
+Database setup: [Neon PostgreSQL](neon-setup.md). Free database plan only; Cloudflare deployment is owner-managed. No hosting changes or paid resources authorized.
