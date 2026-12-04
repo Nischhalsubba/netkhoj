@@ -34,3 +34,32 @@ jobs:
             BASE="$(git merge-base "$BASE" "$HEAD")"
           fi
           bash scripts/check-memory.sh "$BASE" "$HEAD"
+  postgres:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: netkhoj_ci
+          POSTGRES_PASSWORD: ci-only-local-password
+          POSTGRES_DB: netkhoj_ci
+        options: >-
+          --health-cmd "pg_isready -U netkhoj_ci -d netkhoj_ci"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Apply PostgreSQL migrations, seed and verify RLS
+        env:
+          PG_CONTAINER: ${{ job.services.postgres.id }}
+        run: |
+          set -euo pipefail
+          for sql in db/001_initial.sql db/002_seed.sql db/verify.sql; do
+            docker exec -i "$PG_CONTAINER" psql -X -v ON_ERROR_STOP=1 -U netkhoj_ci -d netkhoj_ci < "$sql"
+          done
+          # Seed idempotency.
+          docker exec -i "$PG_CONTAINER" psql -X -v ON_ERROR_STOP=1 -U netkhoj_ci -d netkhoj_ci < db/002_seed.sql
+          docker exec -i "$PG_CONTAINER" psql -X -v ON_ERROR_STOP=1 -U netkhoj_ci -d netkhoj_ci < db/verify.sql

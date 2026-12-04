@@ -7,13 +7,13 @@ Repository: Nischhalsubba/netkhoj | main | public (owner approved)
 Read this file, AGENTS.md, README.md and the current git status/log before modifying anything. Treat the actual repository and test results as authoritative. Do not assume prior chat access. Check existing work before creating duplicate files or resources.
 
 ## Goal and decisions
-Independent Nepal residential ISP comparison platform. Free discovery; transparent pricing, eligibility, evidence and comparison. NetKhoj is a working name. Current MVP is dependency-free HTML/CSS/JavaScript; proposed production stack is Next.js/TypeScript and PostgreSQL/Supabase, Vercel subject to hosting terms and quota. Unknown values stay null/NA, not zero. New connection, renewal, subscription-only and total cash outflow are distinct. Regulatory tariffs are not retail offers. Coverage leads are not address confirmation. No unsupported nationwide ranking. No paid infrastructure or domain purchases authorized. Keep private links, credentials, tokens and confidential notes out of public git.
+Independent Nepal residential ISP comparison platform. Free discovery; transparent pricing, eligibility, evidence and comparison. NetKhoj is a working name. Current MVP is dependency-free HTML/CSS/JavaScript; proposed production stack is Next.js/TypeScript and Neon PostgreSQL, Vercel subject to hosting terms and quota. Unknown values stay null/NA, not zero. New connection, renewal, subscription-only and total cash outflow are distinct. Regulatory tariffs are not retail offers. Coverage leads are not address confirmation. No unsupported nationwide ranking. No paid infrastructure or domain purchases authorized. Keep private links, credentials, tokens and confidential notes out of public git.
 
 ## Current baseline
 - 2026-12-03: archived Nepal ISP research normalized into 24 provider entries and 100 offers from 11 providers; no live re-verification. Original source workspace is private; public provider links are preserved.
 - 2026-12-04: owner created public GitHub repo; initial README commit 16b466357f4705292fc2898b43fe354b1bab11e3.
 - 2026-12-04: import static MVP, CSV/JSON/JS data, original 10 core tests, prepared SQL schema and regenerated archived seed, implementation notes, memory log and repository instructions. Original local core suite rerun: 10 passed, 0 failed. Dataset checked for 24 providers, 100 unique records, valid provider references, nonnegative prices, positive terms/speeds, unknown verification dates. Public copies omit private source links. SQL not executed; browser QA and remote CI not yet verified.
-- Public repo is source control, not a live deployment. No Supabase project provisioned; no Vercel deployment; no authentication/admin UI. No domain registration or paid services.
+- Public repo is source control. Supabase provisioning was rejected by its free-project quota; Neon Free selected by owner. No live database or Vercel deployment confirmed. No authentication/admin UI. No domain registration or paid services.
 
 ## File map
 - index.html / app.js / core.js: frontend and comparison logic.
@@ -27,7 +27,7 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 ## Next tasks (priority order)
 - [ ] Verify imported app in real browsers, mobile viewport and keyboard/accessibility checks.
 - [ ] Verify official ISP prices, dates, eligibility, taxes and source evidence; expand licensed ISP roster.
-- [ ] Decide production stack, then provision a dedicated Supabase project with explicit organization and nonzero cost approval as applicable; apply and test migrations/RLS.
+- [ ] Install/connect Neon plugin or provision via Vercel Marketplace Free; create dedicated NetKhoj database only at $0, apply and verify PostgreSQL migrations/RLS, then connect a restricted preview-only reader credential.
 - [ ] Design and implement admin verification workflow, approved public reads and price history.
 - [ ] Verify first CI run, configure required checks where permissions allow; review hosting terms and deploy a preview only after QA.
 - [ ] Implement verified location coverage, performance metrics, reviews, SEO and change monitoring.
@@ -52,3 +52,8 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-04 — deployment preparation
 - Confirmed CI run 47288860907 passed for commit 2c43c564c8e76e5ce3bab2b690c7c8438e5db92c. Added package.json, scripts/build.cjs, vercel.json, dist exclusion and CI build check; updated README. Local build created exactly five public assets and excluded database/memory files; 19 local tests passed. Security headers configured for a noindex static preview; hosted enforcement not tested. No deployment created; avoid automatic production deployments until review. Vercel Hobby supports personal noncommercial use only. Supabase and Figma destinations require explicit selection; no paid resources provisioned.
+
+### 2026-12-04 — Neon migration and database test coverage
+- Owner explicitly selected Neon PostgreSQL, $0 additional cost only; Vercel Marketplace returned Free (no payment method), 1 GB/project, 100 CU-hours/project, max 100 projects. No Neon integration installation exists; Neon plugin not installed. Existing Supabase projects untouched after quota refusal.
+- Replaced Supabase auth.users dependency and anon/authenticated policies in db/001_initial.sql with standalone PostgreSQL NOLOGIN netkhoj_reader, explicit SELECT privileges, RLS and text reviewer subject for future server authorization. Existing seed retained (24 providers/100 archived offers); db/verify.sql adds count, access and publication/expiry assertions inside rollback transaction. No real Neon migrations run. Added disposable PostgreSQL 17 CI service, docs/neon-setup.md, README and roadmap updates; remote checks pending at commit time. No secrets committed. Static MVP remains archive-based, no server API connected.
+- Figma master file created in approved workspace previously; canvas completion pending. Preview-only Vercel hosting previously authorized; no production deploy approved.

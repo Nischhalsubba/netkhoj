@@ -9,3 +9,5 @@
 7. Evaluate production architecture and hosting terms; preview deploy after QA, then launch when data is verified. Add SEO and transparent referral features later.
 
 See memory.md for actual progress and blockers.
+
+Database setup: [Neon PostgreSQL](neon-setup.md). Free plan only; no production hosting authorized.

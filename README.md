@@ -9,10 +9,13 @@ Open index.html in a browser or run `python -m http.server 8000` and visit http:
 Search/filter archived offers by provider, speed, contract term, budget, eligibility and price basis; sort and compare up to four; ownership calculator; ISP directory and source links. 24 providers, 100 archived offer records, 11 providers with documented pricing.
 
 ## Data and safety
-Snapshot 2026-12-03; original verification dates unknown. Official links preserved but not independently refreshed. Unknown prices are not zero. Coverage leads are not address verification. No live rankings or guaranteed checkout totals. Noindex until public data verified. Prepared database migrations not applied or tested. Do not commit credentials or private source links.
+Snapshot 2026-12-03; original verification dates unknown. Official links preserved but not independently refreshed. Unknown prices are not zero. Coverage leads are not address verification. No live rankings or guaranteed checkout totals. Noindex until public data verified. Database migrations adapted to PostgreSQL; live database not provisioned. Do not commit credentials or private source links.
 
 ## Development
-Read [memory.md](memory.md) and [AGENTS.md](AGENTS.md) first, then update memory.md in every code/config/data change. [Implementation roadmap](docs/implementation-plan.md). Current stack: dependency-free browser MVP. Production proposal: dedicated Supabase/Postgres and Next.js/TypeScript, with Vercel subject to plan eligibility. No paid resources provisioned.
+Read [memory.md](memory.md) and [AGENTS.md](AGENTS.md) first, then update memory.md in every code/config/data change. [Implementation roadmap](docs/implementation-plan.md). Current stack: dependency-free browser MVP. Production proposal: dedicated Neon PostgreSQL and Next.js/TypeScript, with Vercel subject to plan eligibility. No paid resources provisioned.
 
 ## Preview build
 Run `npm test` and `npm run build` (Node 22+; no dependencies). Only five allowlisted browser assets enter dist/. Serve dist/ for a preview. Vercel config includes noindex and security headers. No commercial release until hosting terms, verified prices and hosted QA are satisfied.
+
+## Database
+[Neon Free setup and security checklist](docs/neon-setup.md). The current static preview uses archived data; no live database connection yet.
