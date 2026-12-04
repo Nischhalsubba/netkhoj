@@ -98,3 +98,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-04 — v0.4 publication hardening
 - PR #2 merged by concurrent repository update. Retained jose-based admin workspace and null-safe drafts. Ported stricter tax-inclusive pricing and mandatory expiry within 30 days, CLI parity, protected admin assets, ignored local secret files and regression tests. Alternate PR #3 superseded. CI pending. No live migration or hosting writes.
+
+- Final hardening CI 47295036370: 35/35 Node tests passed, 9 public assets built, memory guard passed, PostgreSQL integration checks passed. PR #4 squash-merged at e8b8bb8771b9bc80bc41c8e70807c6a230ff223b. Duplicate PR #3 closed without merging; retained branch for history. Admin code is not a configured live authentication service; no live DB migration 003/004, credentials, Access or Cloudflare deployment. Next: source-monitoring workflow and public discovery features; browser/end-to-end QA remains pending. No paid services or published prices.
