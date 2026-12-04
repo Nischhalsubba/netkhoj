@@ -25,7 +25,7 @@ insert into public.plans(isp_id,download_mbps,variant) select id,100,'Fixture' f
 insert into public.offer_revisions(plan_id,duration_months,amount_npr,eligibility,price_basis,evidence_status,source_url,verified_at,published)
 select p.id,12,1000,'new','subscription','verified','https://example.invalid',now(),true from public.plans p join public.isps i on i.id=p.isp_id where i.name='CI-only fixture';
 insert into public.offer_revisions(plan_id,duration_months,amount_npr,eligibility,price_basis,evidence_status,source_url,verified_at,published,effective_until)
-select p.id,12,1000,'new','subscription','verified','https://example.invalid',now(),true,now()-interval '1 day' from public.plans p join public.isps i on i.id=p.isp_id where i.name='CI-only fixture';
+select p.id,3,1000,'new','subscription','verified','https://example.invalid',now(),true,now()-interval '1 day' from public.plans p join public.isps i on i.id=p.isp_id where i.name='CI-only fixture';
 set local role netkhoj_reader;
 do $$ begin
   if (select count(*) from public.offer_revisions) <> 1 then raise exception 'Published/expired visibility failure'; end if;
