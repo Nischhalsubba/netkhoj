@@ -1,0 +1,12 @@
+const test=require('node:test');const assert=require('node:assert/strict');const core=require('../core.js');
+const offers=[{id:'a',isp:'A',speed:200,months:12,price:12000,eligibility:'new'},{id:'b',isp:'B',speed:400,months:12,price:18000,eligibility:'renewal'},{id:'c',isp:'C',speed:100,months:3,price:3000,eligibility:'unspecified'}];
+test('filters minimum speed and eligibility without treating unknown as eligible',()=>assert.deepEqual(core.filter(offers,{minSpeed:200,eligibility:'new'}).map(x=>x.id),['a']));
+test('filters duration and budget',()=>assert.deepEqual(core.filter(offers,{months:3,budget:3500}).map(x=>x.id),['c']));
+test('monthly equivalent',()=>assert.equal(core.monthly(offers[0]),1000));
+test('unknown cost remains null',()=>assert.equal(core.monthly({price:null,months:12}),null));
+test('projected costs',()=>assert.equal(core.ownership(23760,20500,3),64760));
+test('unknown renewal does not produce projection',()=>assert.equal(core.ownership(23760,null,3),null));
+test('unknown first payment stays unknown',()=>assert.equal(core.ownership(null,20500,1),null));
+test('invalid periods rejected',()=>assert.equal(core.ownership(10,10,0),null));
+test('sort fastest',()=>assert.deepEqual(core.filter(offers,{sort:'speed'}).map(x=>x.id),['b','a','c']));
+test('search matches provider',()=>assert.deepEqual(core.filter(offers,{query:'b'}).map(x=>x.id),['b']));

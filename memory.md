@@ -1,0 +1,36 @@
+# NetKhoj — Project memory
+
+Last updated: 2026-12-04 (Asia/Kathmandu)
+Repository: Nischhalsubba/netkhoj | main | public (owner approved)
+
+## Resume here
+Read this file, AGENTS.md, README.md and the current git status/log before modifying anything. Treat the actual repository and test results as authoritative. Do not assume prior chat access. Check existing work before creating duplicate files or resources.
+
+## Goal and decisions
+Independent Nepal residential ISP comparison platform. Free discovery; transparent pricing, eligibility, evidence and comparison. NetKhoj is a working name. Current MVP is dependency-free HTML/CSS/JavaScript; proposed production stack is Next.js/TypeScript and PostgreSQL/Supabase, Vercel subject to hosting terms and quota. Unknown values stay null/NA, not zero. New connection, renewal, subscription-only and total cash outflow are distinct. Regulatory tariffs are not retail offers. Coverage leads are not address confirmation. No unsupported nationwide ranking. No paid infrastructure or domain purchases authorized. Keep private links, credentials, tokens and confidential notes out of public git.
+
+## Current baseline
+- 2026-12-03: archived Nepal ISP research normalized into 24 provider entries and 100 offers from 11 providers; no live re-verification. Original source workspace is private; public provider links are preserved.
+- 2026-12-04: owner created public GitHub repo; initial README commit 16b466357f4705292fc2898b43fe354b1bab11e3.
+- 2026-12-04: import static MVP, CSV/JSON/JS data, original 10 core tests, prepared SQL schema and regenerated archived seed, implementation notes, memory log and repository instructions. Original local core suite rerun: 10 passed, 0 failed. Dataset checked for 24 providers, 100 unique records, valid provider references, nonnegative prices, positive terms/speeds, unknown verification dates. Public copies omit private source links. SQL not executed; browser QA and remote CI not yet verified.
+- Public repo is source control, not a live deployment. No Supabase project provisioned; no Vercel deployment; no authentication/admin UI. No domain registration or paid services.
+
+## File map
+- index.html / app.js / core.js: frontend and comparison logic.
+- data.json / data.js / offers.csv: archived seed snapshot, not live offers.
+- db/001_initial.sql / db/002_seed.sql: prepared schema and archived data; never execute on unrelated project.
+- tests/core.test.cjs: run `node --test tests/*.cjs`.
+- docs/implementation-plan.md: roadmap.
+- AGENTS.md: change and handover contract.
+- scripts/check-memory.sh: check that a code-changing diff includes this file.
+
+## Next tasks (priority order)
+- [ ] Verify imported app in real browsers, mobile viewport and keyboard/accessibility checks.
+- [ ] Verify official ISP prices, dates, eligibility, taxes and source evidence; expand licensed ISP roster.
+- [ ] Decide production stack, then provision a dedicated Supabase project with explicit organization and nonzero cost approval as applicable; apply and test migrations/RLS.
+- [ ] Design and implement admin verification workflow, approved public reads and price history.
+- [ ] Configure CI and required checks where permissions allow; review hosting terms and deploy a preview only after QA.
+- [ ] Implement verified location coverage, performance metrics, reviews, SEO and change monitoring.
+
+## Change log
+Append a dated entry for every code/config/schema/data change in the SAME commit or PR. Record changed files, rationale, verification commands/results, unresolved issues and next action. Do not fabricate test or deployment status. Keep the latest state and next tasks current; preserve prior entries. Never store secrets or private links here.

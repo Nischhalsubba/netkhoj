@@ -1,14 +1,15 @@
 # NetKhoj
 
-An independent internet service provider comparison platform for Nepal.
+Independent internet service provider comparison platform for Nepal. Early development; not a live price service.
 
-## Project status
+## Run locally
+Open index.html in a browser or run `python -m http.server 8000` and visit http://localhost:8000. No packages needed. Run `node --test tests/*.cjs`.
 
-Early development. No live price or coverage claims are published in this repository.
+## Features
+Search/filter archived offers by provider, speed, contract term, budget, eligibility and price basis; sort and compare up to four; ownership calculator; ISP directory and source links. 24 providers, 100 archived offer records, 11 providers with documented pricing.
 
-## Planned capabilities
+## Data and safety
+Snapshot 2026-12-03; original verification dates unknown. Official links preserved but not independently refreshed. Unknown prices are not zero. Coverage leads are not address verification. No live rankings or guaranteed checkout totals. Noindex until public data verified. Prepared database migrations not applied or tested. Do not commit credentials or private source links.
 
-- Browse and compare broadband packages.
-- Filter by speed, price, and subscription duration.
-- Compare connection and renewal costs.
-- Show source evidence and data freshness.
+## Development
+Read [memory.md](memory.md) and [AGENTS.md](AGENTS.md) first, then update memory.md in every code/config/data change. [Implementation roadmap](docs/implementation-plan.md). Current stack: dependency-free browser MVP. Production proposal: dedicated Supabase/Postgres and Next.js/TypeScript, with Vercel subject to plan eligibility. No paid resources provisioned.
