@@ -151,3 +151,6 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - CI 47304550617 exposed ambiguous PL/pgSQL trigger OLD versus SQL alias old. Renamed joined revision alias to prior; rerun full checks. No live DB changes.
 
 - Green CI 47304730134 at head 6f64b1e7533691c9c7c82721655ffdc6bbeb4111: 71/71 Node tests, 2/2 Chromium browser tests, PostgreSQL migrations/seed/permission and alert fixtures, build (26 public assets + 25 provider pages = 51 files), memory guard all passed. PR #11 merged at bec0cb5215fc8ce7d4b2e942d607c66b9c5268a1. In-app notifications are opt-in, tied to actual reviewed revision publication, deduplicated and privately stored; email/push not implemented. No hosting changes, live migration, provider fetch or paid resource. Main remains a preview codebase; verified source extraction, fresh data, cross-browser/accessibility checks, reproducible lockfile, runtime configuration and hosted QA are outstanding.
+
+### 2026-12-04 — v0.10 evidence extraction
+- Added test-first contracts for offline source-specific extraction of NT internet/telephone table and CGNet new-user cards. Synthetic fixtures only; cached official source structure inspected, no live tariff verification, no publication. Unknown fee/eligibility/tax fields remain unresolved. Red pending.
