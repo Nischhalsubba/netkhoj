@@ -1,13 +1,14 @@
 {
   "name": "netkhoj",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "private": true,
   "scripts": {
     "build": "node scripts/build.cjs",
     "test": "node --test tests/*.cjs",
     "review": "node scripts/review-offer.mjs",
     "monitor": "node scripts/monitor.mjs",
-    "test:browser": "node --test tests/browser/*.test.mjs"
+    "test:browser": "node --test tests/browser/*.test.mjs",
+    "extract": "node scripts/extract-candidates.mjs"
   },
   "engines": {
     "node": ">=22"

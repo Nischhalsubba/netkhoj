@@ -1,0 +1,83 @@
+import {createHash} from 'node:crypto';
+import {open,writeFile,mkdir} from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const NT='https://www.ntc.net.np/tariff/ftth-tariff',CG='https://cgnet.com.np/wifi-six';
+const MAX_BYTES=1048576;
+const norm=s=>s.normalize('NFKC').replace(/\s+/g,' ').trim();
+function amount(s){
+ const v=s.trim().replace(/\/-$/,'').trim();
+ if(!/^(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d{1,2})?$/.test(v))return null;
+ const n=Number(v.replaceAll(',',''));return Number.isFinite(n)&&n>=0&&n<=9999999999.99?n:null;
+}
+function ntRows(lines){
+ const heading=lines.findIndex(l=>/^(?:\d+\.\s*)?NT Fiber Internet \+ Telephone Package$/i.test(l));
+ if(heading<0)return [];
+ const end=lines.findIndex((l,i)=>i>heading&&/^(?:\d+\.\s*)?NT Fiber Internet \+ NTTV \+ Telephone Package$/i.test(l));
+ const section=lines.slice(heading+1,end<0?undefined:end);
+ const header=section.findIndex(l=>{const c=l.split('|').map(norm);return c.length===6&&/^S\.?N\.?$/i.test(c[0])&&/^FTTH Package$/i.test(c[1])&&/^1 Month \(Rs\.\)$/i.test(c[2])&&/^3 Months \(Rs\.\)$/i.test(c[3])&&/^12 Months \(Rs\.\)$/i.test(c[4])&&/^Mobile Data per Day/i.test(c[5])});
+ if(header<0)return [];
+ const rows=[];
+ for(let i=header+1;i<section.length;i++){
+  const line=section[i],c=line.split('|').map(norm);
+  if(!line||/^[|\s:-]+$/.test(line))continue;
+  if(!/^\d+\.?$/.test(c[0]))break;
+  if(c.length!==6){if(/Existing Telephone Voice only subscribers/i.test(line))continue;return []}
+  const speed=/^(\d{1,5}) Mbps$/i.exec(c[1]);
+  if(!speed)return [];
+  const prices=c.slice(2,5).map(amount);
+  if(Number(speed[1])<=0||prices.some(x=>x===null))return [];
+  for(let j=0;j<3;j++)rows.push({provider:'Nepal Telecom',speed:Number(speed[1]),months:[1,3,12][j],amount:prices[j],variant:'Internet + Telephone',eligibility:'unspecified',taxBasis:null,basis:'subscription',evidenceLine:heading+i+2});
+ }
+ return rows;
+}
+function cgRows(lines){
+ const start=lines.findIndex(l=>l==='Choose Your Perfect Plan');
+ if(start<0)return [];
+ const context=lines.findIndex((l,i)=>i>start&&i<=start+12&&/^New connections only\s*[·•]\s*Prices include VAT$/i.test(l));
+ if(context<0)return [];
+ const rows=[];
+ for(let i=context+1;i<lines.length;i++){
+  const title=/^Wi-Fi 6\s*[·•]\s*(Internet(?: \+ IPTV)?)(?: Highest speed)?$/i.exec(lines[i]);
+  if(!title)continue;
+  const next=lines.findIndex((l,j)=>j>i&&/^Wi-Fi 6\s*[·•]/i.test(l));
+  const card=lines.slice(i+1,Math.min(i+18,next<0?lines.length:next));
+  const speedIndex=card.findIndex((l,j)=>/^Upload & download up to$/i.test(l)&&/^\d{1,5} Mbps$/i.test(card[j+1]||''));
+  const priceIndex=card.findIndex((l,j)=>/^Price for selected term$/i.test(l)&&/^Rs\.\s+[\d,.]+\s+for\s+\d+\s+months?$/i.test(card[j+1]||''));
+  if(speedIndex<0||priceIndex<0||!card.some(l=>/^Total price inclusive of VAT$/i.test(l)))return [];
+  const speed=Number(card[speedIndex+1].match(/^\d+/)[0]),match=/^Rs\.\s+([\d,.]+)\s+for\s+(\d+)\s+months?$/i.exec(card[priceIndex+1]);
+  const price=amount(match[1]),months=Number(match[2]);
+  if(speed<=0||price===null||!Number.isInteger(months)||months<1||months>120)return [];
+  rows.push({provider:'CGNet',speed,months,amount:price,variant:/IPTV/i.test(title[1])?'Wi-Fi 6 Internet + IPTV':'Wi-Fi 6 Internet',eligibility:'new',taxBasis:'tax inclusive',basis:null,evidenceLine:i+priceIndex+3});
+ }
+ return rows;
+}
+export function extractCandidates({url,text,observedAt}={}){
+ const result={source:url??null,observedAt:observedAt??null,contentHash:null,status:'invalid-input',candidates:[]};
+ if(typeof text!=='string'||!text.trim()||Buffer.byteLength(text)>MAX_BYTES||typeof observedAt!=='string'||!Number.isFinite(Date.parse(observedAt)))return result;
+ result.contentHash=createHash('sha256').update(text).digest('hex');
+ if(url!==NT&&url!==CG)return {...result,status:'unsupported-source'};
+ const lines=text.split(/\r?\n/).map(l=>norm(l).replace(/^#{1,6}\s+/,''));
+ const rows=(url===NT?ntRows:cgRows)(lines);
+ if(!rows.length)return {...result,status:'format-unrecognized'};
+ const unique=new Map();
+ for(const row of rows){
+  const key=JSON.stringify([row.provider,row.speed,row.months,row.variant,row.eligibility,row.basis]);
+  if(unique.has(key)&&unique.get(key).amount!==row.amount)return {...result,status:'ambiguous'};
+  if(!unique.has(key))unique.set(key,row);
+ }
+ if(unique.size>1000)return {...result,status:'invalid-input'};
+ return {...result,status:'review-required',candidates:[...unique.values()].map(row=>({...row,source:url,observedAt,evidenceHash:result.contentHash,status:'candidate',published:false,verifiedAt:null}))};
+}
+async function main(){
+ const [url,file,observedAt]=process.argv.slice(2);
+ if(!url||!file||!observedAt||process.argv.length!==5){console.error('Usage: npm run extract -- <exact-source-url> <local-text-file> <observation-ISO-date>');process.exitCode=2;return}
+ const f=await open(file,'r');let text;
+ try{const b=Buffer.alloc(MAX_BYTES+1);const {bytesRead}=await f.read(b,0,b.length,0);if(bytesRead>MAX_BYTES)throw Error('Input too large');text=b.subarray(0,bytesRead).toString('utf8')}finally{await f.close()}
+ const result=extractCandidates({url,text,observedAt});
+ const out=path.resolve('monitor-output');await mkdir(out,{recursive:true});
+ const destination=path.join(out,'extraction-candidates.json');await writeFile(destination,JSON.stringify(result,null,2)+'\n');
+ console.log(JSON.stringify({status:result.status,candidates:result.candidates.length,file:'monitor-output/extraction-candidates.json'}));
+ if(result.status!=='review-required')process.exitCode=1;
+}
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))main().catch(()=>{console.error('Extraction failed. No catalog changes made.');process.exitCode=1});
