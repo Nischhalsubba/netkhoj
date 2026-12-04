@@ -90,3 +90,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-04 — v0.4 admin work in progress
 - Added test-first contracts requiring unconfigured admin APIs and page to deny access. Work on feature branch only; expected red before implementation. No live DB/hosting changes.
+
+- Red CI 47294203753: 27 existing tests passed, 2 new admin boundary tests failed (unconfigured API returned 404, page exposed asset with 200). Added fail-closed Access JWT verification (jose pinned), protected admin route, same-origin bounded JSON mutations, separate least-privilege admin credential contract, accessible queue/draft/review UI, migration 004 with narrow SECURITY DEFINER admin functions, SQL fixtures, tests and owner handover. Review publication creates revision and audit without changing archive. Public account registration not implemented. No live migrations, credentials, Cloudflare provisioning or publication. CI green verification pending at commit time.
