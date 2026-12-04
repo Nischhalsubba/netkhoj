@@ -9,3 +9,6 @@ Accessibility: axe WCAG A/AA on eight route templates, plus smoke tests in three
 SEO: honest WebSite microdata and Open Graph metadata, no invented Offer, Product, Rating schema or canonical domain. noindex stays enabled. Production indexing requires approved domain and verified data.
 
 Open gates: live pricing and complete active licence reconciliation, provider-authorized address lookup, remaining adapters and source terms, hosted security/rate limits, privacy retention, live migrations, Figma remaining responsive screens/prototypes and independent acceptance. Preview is not production-ready.
+
+## v0.13 targeted regressions
+Add mixed-audience signed JWT rejection for both admin and customer endpoints and deny explicit cross-site moderation mutations before database invocation. Fixture tests use local signing keys, not the production identity service. Six offline extractors; no new verified data. Pending exact-head CI at this entry.

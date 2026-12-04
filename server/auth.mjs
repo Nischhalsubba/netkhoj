@@ -9,6 +9,7 @@ export async function authenticate(request,env,keyset){
  try{
   if(!keyset){if(!keysets.has(issuer)){if(keysets.size>=8)keysets.clear();keysets.set(issuer,createRemoteJWKSet(new URL(issuer+'/cdn-cgi/access/certs'),{timeoutDuration:5000}));}keyset=keysets.get(issuer)}
   const {payload}=await jwtVerify(token,keyset,{issuer,audience,algorithms:['RS256'],requiredClaims:['exp','iat','sub','email'],clockTolerance:5});
+  if(env.NETKHOJ_CUSTOMER_ACCESS_AUD&&[payload.aud].flat().includes(env.NETKHOJ_CUSTOMER_ACCESS_AUD))return null;
   if(typeof payload.email!=='string'||!allowed.includes(payload.email.toLowerCase())||typeof payload.sub!=='string'||!payload.sub||payload.sub.length>200)return null;
   return {subject:payload.sub,email:payload.email};
  }catch{return null}
@@ -21,6 +22,7 @@ export async function authenticateCustomer(request,env,keyset){
  try{
   if(!keyset){if(!keysets.has(issuer)){if(keysets.size>=8)keysets.clear();keysets.set(issuer,createRemoteJWKSet(new URL(issuer+'/cdn-cgi/access/certs'),{timeoutDuration:5000}));}keyset=keysets.get(issuer)}
   const {payload}=await jwtVerify(token,keyset,{issuer,audience,algorithms:['RS256'],requiredClaims:['exp','iat','sub'],clockTolerance:5});
+  if(env.NETKHOJ_ACCESS_AUD&&[payload.aud].flat().includes(env.NETKHOJ_ACCESS_AUD))return null;
   if(typeof payload.sub!=='string'||!payload.sub||payload.sub.length>200)return null;
   const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(issuer+'\n'+payload.sub));return {subject:Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('')};
  }catch{return null}
