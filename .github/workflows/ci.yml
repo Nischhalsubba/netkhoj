@@ -25,7 +25,11 @@ jobs:
       - name: Build public assets
         run: |
           node scripts/build.cjs
-          test "$(find dist -type f | wc -l)" -eq 9
+          test "$(find dist -type f | wc -l)" -eq 38
+          test -f dist/providers/nepal-telecom/index.html
+          test -f dist/coverage.html
+          test ! -e dist/monitor
+          test ! -e dist/server
           test ! -e dist/memory.md
           test ! -e dist/db
       - name: Require project memory update
