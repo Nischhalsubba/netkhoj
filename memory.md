@@ -28,10 +28,14 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 - [ ] Verify imported app in real browsers, mobile viewport and keyboard/accessibility checks.
 - [ ] Verify official ISP prices, dates, eligibility, taxes and source evidence; expand licensed ISP roster.
 - [x] Provision dedicated Neon Free project; apply schema/seed; verify archive parity and reader policies.
-- [ ] Create a restricted non-owner application login and implement/verify a server API compatible with Cloudflare Workers or Pages Functions. Store runtime credentials only as server-side secrets; do not block development on hosting.
-- [ ] Design and implement admin verification workflow, approved public reads and price history.
+- [x] Implement read-only Cloudflare Worker catalog API with parameterized queries, server-only credentials, bounded pagination and explicit archive/verified modes; merged in v0.3 and contract-tested.
+- [ ] Provision restricted runtime login/secret only when owner requests deployment; verify actual Worker-to-Neon runtime connection.
+- [x] Implement owner-only offer review CLI, revision history and publication audit SQL; disposable PostgreSQL tests passed.
+- [ ] Apply db/003_review.sql to dedicated live Neon after explicit database-migration instruction; no live review or publication yet.
+- [ ] Complete authenticated admin GUI, new-offer/provider creation, and remaining product features.
 - [x] Verify Node, static build and PostgreSQL 17 CI jobs (run 47290494957).
-- [ ] Configure required checks where permissions allow; prepare Cloudflare-compatible deployment artifacts. Owner will deploy manually; no automatic hosting changes.
+- [x] Prepare Cloudflare-compatible Worker configuration, security headers and six-asset static build; owner deploys manually.
+- [ ] Browser/Worker end-to-end QA, dependency lockfile and required branch checks. No automatic hosting changes.
 - [ ] Implement verified location coverage, performance metrics, reviews, SEO and change monitoring.
 
 ## Change log
@@ -81,3 +85,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - Test-first local red: five new contract tests failed because features were absent. Remote CI will verify implementation (Node, static asset build, PostgreSQL review fixtures). Local npm registry DNS unavailable; dependency install and full integration verified via CI if successful. No runtime credentials generated or hosting deployed. Continue by checking CI, applying review migration on dedicated DB when appropriate, creating restricted runtime credential, and testing actual Worker with owner-managed deployment. No paid resources.
 
 - v0.3 first CI run 47292654935: all 27 Node tests, pinned dependency import, six-asset build and memory check passed; PostgreSQL job failed because the legacy expiry test fixture inserted two simultaneously published revisions of the same identity, prohibited by the new unique index. Fixed fixture by using a distinct term for expired record. Re-run required; no production data changed.
+
+- Verification rerun 47292767838: both checks and PostgreSQL jobs succeeded; dependency install/import, 27 Node tests, six-asset build, memory guard, archive seed/idempotency/RLS and review revision/expiry/audit fixtures passed. PR #1 squash-merged to main at 4b93cdda4b7b042d581ba4c5be2d77c807a49f76. Read-only API unit tests use injected query boundary, not a real Worker-to-Neon connection. Cloudflare deployment and restricted runtime login remain unconfigured; no live review migration applied. No new paid services. Local npm DNS prevented local dependency install; CI install succeeded. Remaining full application features and browser QA are not complete.
