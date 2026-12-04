@@ -156,3 +156,8 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - Added test-first contracts for offline source-specific extraction of NT internet/telephone table and CGNet new-user cards. Synthetic fixtures only; cached official source structure inspected, no live tariff verification, no publication. Unknown fee/eligibility/tax fields remain unresolved. Red pending.
 
 - Red CI 47308559150: 71 existing tests passed, 8 failed because extraction module absent. Added offline NT regular voice bundle and CGNet new-user Wi-Fi 6 candidate adapters with strict source/format checks, conflict rejection, bounded input and evidence fingerprints; unknown fields remain unknown. CLI produces only local ignored review JSON. Cached source structures inspected, synthetic fixtures used; no current prices verified, no monitoring approval, fetch automation, live database or hosting changes. v0.10.0 CI pending.
+
+- PR #12 merged at 1e67b4ed9c770c4e0853bc596d09e809d20a59c3 after CI 47308795443: 79/79 unit tests, 2/2 browser tests, PostgreSQL and build passed. v0.10 complete for two offline adapters only.
+
+### 2026-12-04 — v0.11 evidence and release readiness
+- Added focused tests and implementation plan; expected red. Current official source retrieval is incomplete/cached, no current price or active licence claims. No external writes or deployment.
