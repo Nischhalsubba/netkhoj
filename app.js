@@ -18,4 +18,5 @@ async function loadMode(next,search=''){
  const saved=C.decodeState(search,D.offers.map(o=>o.id));saved.selected.forEach(id=>selected.add(id));updateDirectory();render();syncURL();
 }
 function start(){const initial=C.decodeState(location.search);for(const id of ['query','speed','months','budget','eligibility','basis','sort'])$(id).value=initial[id];$('mode').addEventListener('change',()=>loadMode($('mode').value));$('share').addEventListener('click',async()=>{syncURL();$('shareURL').hidden=false;$('shareURL').value=location.href;$('shareURL').select();try{await navigator.clipboard.writeText(location.href);$('shareStatus').textContent='Link copied.'}catch{$('shareStatus').textContent='Copy the selected link.'}});loadMode(initial.mode,location.search);calc();}
+window.NetKhojSnapshot=()=>({mode,offers:D.offers.filter(o=>selected.has(o.id)),state:state()});
 start();
