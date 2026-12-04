@@ -10,3 +10,9 @@ test('unknown first payment stays unknown',()=>assert.equal(core.ownership(null,
 test('invalid periods rejected',()=>assert.equal(core.ownership(10,10,0),null));
 test('sort fastest',()=>assert.deepEqual(core.filter(offers,{sort:'speed'}).map(x=>x.id),['b','a','c']));
 test('search matches provider',()=>assert.deepEqual(core.filter(offers,{query:'b'}).map(x=>x.id),['b']));
+test('zero budget is a real ceiling',()=>assert.deepEqual(core.filter(offers,{budget:0}),[]));
+test('negative budget returns no results',()=>assert.deepEqual(core.filter(offers,{budget:-1}),[]));
+test('unlimited budget is represented by null',()=>assert.equal(core.filter(offers,{budget:null}).length,3));
+test('price basis is a strict filter',()=>assert.deepEqual(core.filter([{...offers[0],basis:'subscription'},{...offers[1],basis:'new connection total'}],{basis:'subscription'}).map(x=>x.id),['a']));
+test('invalid speed is excluded',()=>assert.deepEqual(core.filter([{...offers[0],speed:0}],{}),[]));
+test('invalid duration is excluded',()=>assert.deepEqual(core.filter([{...offers[0],months:0}],{}),[]));
