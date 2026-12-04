@@ -1,12 +1,13 @@
 {
   "name": "netkhoj",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "private": true,
   "scripts": {
     "build": "node scripts/build.cjs",
     "test": "node --test tests/*.cjs",
     "review": "node scripts/review-offer.mjs",
-    "monitor": "node scripts/monitor.mjs"
+    "monitor": "node scripts/monitor.mjs",
+    "test:browser": "node --test tests/browser/*.test.mjs"
   },
   "engines": {
     "node": ">=22"
@@ -14,5 +15,8 @@
   "dependencies": {
     "@neondatabase/serverless": "1.1.0",
     "jose": "6.2.19"
+  },
+  "devDependencies": {
+    "playwright": "1.51.1"
   }
 }

@@ -1,0 +1,6 @@
+# Saved comparisons and price tracking — v0.6
+
+- Select one to four plans, name the comparison and save it. Up to 20 named comparisons are stored in localStorage on the current device. Remove any entry individually. Open a saved comparison via its share URL; if an offer revision no longer exists it is not silently substituted.
+- Price checking is manual. It requests the complete verified catalog (bounded to 20 pages) and matches the exact provider, speed, variant, term, eligibility and price basis, not the revision ID. Unknown, ambiguous, expired/not-listed or unavailable results produce no delta. Archived snapshots are historical references only. No user email, geolocation, cross-device sync or notifications are collected/sent.
+- The v0.6 browser test exercises the built static application in headless Chromium at 320, 768, 1024 and 1440 px, local save/reload/remove, unavailable catalog behavior, coverage and provider navigation. It uses a local fixture HTTP server; actual Cloudflare/Neon integration is still a separate verification gate.
+- Run npm install; npm test; npm run build; npx playwright install chromium; npm run test:browser. No hosting deployment performed. Source approval, current prices, accounts and cross-device tracking, consumer review moderation, speed test and real notifications remain pending.

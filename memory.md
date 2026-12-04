@@ -112,3 +112,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-04 — v0.6 local saved comparisons and price tracking
 - Added test-first contracts for saved comparison snapshots, exact plan-identity matching, source separation, unknown prices, ambiguous matches and bounded local storage. Implementation pending; no deployment or live DB writes.
+
+- Red CI 47299565407: 45 passed / 7 failed due missing saved module (one rejection test initially passed because import threw; corrected to load module outside assertions). Added saved.js and saved-ui.js, local snapshots capped at 20, exact verified identity matching and conservative unavailable/ambiguous/historical states, manual check button and remove/open actions. No consumer account or automatic notifications. Added pinned Playwright browser smoke test against local built assets, responsive widths, save/reload/remove and coverage navigation. Build allowlist now 41 files. Green CI pending. No hosting, database or paid changes.

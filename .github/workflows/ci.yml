@@ -25,13 +25,17 @@ jobs:
       - name: Build public assets
         run: |
           node scripts/build.cjs
-          test "$(find dist -type f | wc -l)" -eq 38
+          test "$(find dist -type f | wc -l)" -eq 41
           test -f dist/providers/nepal-telecom/index.html
           test -f dist/coverage.html
           test ! -e dist/monitor
           test ! -e dist/server
           test ! -e dist/memory.md
           test ! -e dist/db
+      - name: Install Chromium for browser smoke tests
+        run: npx playwright install --with-deps chromium
+      - name: Browser smoke tests
+        run: npm run test:browser
       - name: Require project memory update
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
