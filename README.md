@@ -38,3 +38,6 @@ See [monitoring and discovery](docs/monitoring-discovery.md). All sources are di
 
 ## In-app price notifications
 [Opt-in notification handover](docs/price-alerts.md). Automatic publication events; manual private inbox refresh, no email/push delivery.
+
+## Offline candidate extraction
+[Source-specific extraction workflow](docs/source-extraction.md). Two supported snapshot formats; candidate-only output, never automatic publication.
