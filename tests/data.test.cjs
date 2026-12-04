@@ -1,0 +1,4 @@
+const test=require('node:test');const assert=require('node:assert/strict');const data=require('../data.json');
+test('snapshot has 24 providers and 100 unique archived offers',()=>{assert.equal(data.providers.length,24);assert.equal(data.offers.length,100);assert.equal(new Set(data.offers.map(o=>o.id)).size,100);assert.ok(data.offers.every(o=>o.status.startsWith('archived')&&o.verified_at===null))});
+test('provider references and prices are valid',()=>assert.ok(data.offers.every(o=>data.providers.some(p=>p.name===o.isp)&&Number.isFinite(o.price)&&o.price>=0&&Number.isInteger(o.speed)&&o.speed>0&&Number.isInteger(o.months)&&o.months>0)));
+test('NT regular 1, 3 and 12 month plans identify bundled telephone',()=>{const rows=data.offers.filter(o=>o.isp==='Nepal Telecom'&&['Internet only','Internet + telephone'].includes(o.variant)&&o.months!==24);assert.equal(rows.length,15);assert.ok(rows.every(o=>o.variant==='Internet + telephone'))});
