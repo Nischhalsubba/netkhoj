@@ -13,7 +13,7 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 - 2026-12-03: archived Nepal ISP research normalized into 24 provider entries and 100 offers from 11 providers; no live re-verification. Original source workspace is private; public provider links are preserved.
 - 2026-12-04: owner created public GitHub repo; initial README commit 16b466357f4705292fc2898b43fe354b1bab11e3.
 - 2026-12-04: import static MVP, CSV/JSON/JS data, original 10 core tests, prepared SQL schema and regenerated archived seed, implementation notes, memory log and repository instructions. Original local core suite rerun: 10 passed, 0 failed. Dataset checked for 24 providers, 100 unique records, valid provider references, nonnegative prices, positive terms/speeds, unknown verification dates. Public copies omit private source links. SQL not executed; browser QA and remote CI not yet verified.
-- Public repo is source control. Supabase provisioning was rejected by its free-project quota; Neon Free selected by owner. No live database or Vercel deployment confirmed. No authentication/admin UI. No domain registration or paid services.
+- Supabase quota blocker resolved: dedicated Neon Free PostgreSQL 17 database in Singapore on preview branch is provisioned, migrated and seeded (24 providers, 50 distinct plans, 100 archived offers, 11 priced providers). All six tables have RLS; public reader sees zero unapproved/archived offers. No Vercel deployment, server API connection, authentication/admin UI, domain registration or paid services.
 
 ## File map
 - index.html / app.js / core.js: frontend and comparison logic.
@@ -27,9 +27,11 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 ## Next tasks (priority order)
 - [ ] Verify imported app in real browsers, mobile viewport and keyboard/accessibility checks.
 - [ ] Verify official ISP prices, dates, eligibility, taxes and source evidence; expand licensed ISP roster.
-- [ ] Install/connect Neon plugin or provision via Vercel Marketplace Free; create dedicated NetKhoj database only at $0, apply and verify PostgreSQL migrations/RLS, then connect a restricted preview-only reader credential.
+- [x] Provision dedicated Neon Free project; apply schema/seed; verify archive parity and reader policies.
+- [ ] Create non-owner application login and securely store its pooled TLS credential in a Vercel preview project; implement and verify server API. Vercel project creation permission denied; owner must create/import project or grant access.
 - [ ] Design and implement admin verification workflow, approved public reads and price history.
-- [ ] Verify first CI run, configure required checks where permissions allow; review hosting terms and deploy a preview only after QA.
+- [x] Verify Node, static build and PostgreSQL 17 CI jobs (run 47290494957).
+- [ ] Configure required checks where permissions allow; deploy non-commercial preview after Vercel project exists and QA passes.
 - [ ] Implement verified location coverage, performance metrics, reviews, SEO and change monitoring.
 
 ## Change log
@@ -62,3 +64,9 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - GitHub Actions run 47290494957 completed successfully on d92109a6e5d87e91a35cc7ea953b4116f9abed74: browser-core tests, build and memory guard passed; disposable PostgreSQL 17 job applied schema, seeded 24 providers/100 archived offers, checked RLS and publication rules, reran seed and verified counts. This proves the test database, NOT a live Neon import or connection.
 - Vercel Marketplace listed Neon Free, but no installed Neon integration; the Neon plugin requires owner installation/connection. Vercel team project lookup found no netkhoj project. Creating a restricted preview-only Vercel project returned 403 forbidden (no project-creation permission); no authenticated Vercel CLI available. No cloud resources created or charges incurred.
 - Next: connect Neon plugin or manually provision a dedicated Free project, and create/import netkhoj in the approved Vercel Hobby workspace for noncommercial preview. Verify scoped access, use migration-owner URL only for migration, configure restricted reader credential only server-side, verify real database, then implement and test server API. No production launch approved.
+
+### 2026-12-04 — live Neon database migration and verification
+- Neon connected; dedicated PostgreSQL 17 project provisioned in Singapore, default preview branch, fixed 0.25 CU, Free subscription confirmed. No paid upgrade and no existing Supabase projects modified.
+- Resumed from commit 37a99eaf7ed156312a91380c16377e1f21f219a5. Confirmed target database netkhoj initially had zero public base tables and no reader role. Applied all 22 schema statements and 224 seed INSERT statements using separate successful transactions. Counts: 24 ISPs, 50 distinct plans, 100 offers, 11 priced providers, 100 archived records, zero verified or published records. Compared all 100 rows against GitHub data.json for provider, speed, variant, term, price, eligibility, price basis, status, source (zero mismatches and missing rows).
+- Confirmed RLS on all six tables, three SELECT policies, NOLOGIN netkhoj_reader without elevated attributes or write privileges, no read access to the three internal evidence/fee tables. Live role assertion temporarily impersonated netkhoj_reader within an exception-rollback block: zero visible ISPs/plans/offers and no write/log access. Follow-up confirmed temporary role permission rolled back, 100 offers retained, zero published. Positive publication and expiry fixture tests previously passed in disposable PostgreSQL CI; no test fixture published to live database.
+- No runtime login or credentials created, no server API or Vercel deployment verified. Vercel project lookup still returned no netkhoj project; prior 403 on creation remains the independent hosting blocker. Figma canvas and remaining app features pending. Next: obtain/create a noncommercial preview project, configure a restricted runtime connection, then implement server reads and admin review workflow.
