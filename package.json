@@ -1,0 +1,12 @@
+{
+  "name": "netkhoj",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node --test tests/*.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

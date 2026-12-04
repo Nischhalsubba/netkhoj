@@ -13,3 +13,6 @@ Snapshot 2026-12-03; original verification dates unknown. Official links preserv
 
 ## Development
 Read [memory.md](memory.md) and [AGENTS.md](AGENTS.md) first, then update memory.md in every code/config/data change. [Implementation roadmap](docs/implementation-plan.md). Current stack: dependency-free browser MVP. Production proposal: dedicated Supabase/Postgres and Next.js/TypeScript, with Vercel subject to plan eligibility. No paid resources provisioned.
+
+## Preview build
+Run `npm test` and `npm run build` (Node 22+; no dependencies). Only five allowlisted browser assets enter dist/. Serve dist/ for a preview. Vercel config includes noindex and security headers. No commercial release until hosting terms, verified prices and hosted QA are satisfied.

@@ -18,6 +18,12 @@ jobs:
           node-version: '22'
       - name: Run core tests
         run: node --test tests/*.cjs
+      - name: Build public assets
+        run: |
+          node scripts/build.cjs
+          test "$(find dist -type f | wc -l)" -eq 5
+          test ! -e dist/memory.md
+          test ! -e dist/db
       - name: Require project memory update
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
