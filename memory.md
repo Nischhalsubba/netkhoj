@@ -163,3 +163,9 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - Added focused tests and implementation plan; expected red. Current official source retrieval is incomplete/cached, no current price or active licence claims. No external writes or deployment.
 
 - Red CI 47310657296: 80/87 tests passed; seven failed for missing WorldLink adapter, CGNet TV alias, fee-cost function and credential-bearing source URL rejection. Worker auth boundary already passed. Added third adapter, CGNet correction, explicit complete-fee estimator (upfront vs nonrefundable), source URL hardening, Firefox/WebKit smoke expansion and research/release docs. NTA review candidate ledger does not claim active residential providers; all current archived prices unchanged. CI pending. No hosting, live migration, paid resources or publication.
+
+- PR #13 merged at 92a124434ff5cdb1703cd5869838931ee5abd1a6 after CI 47310979467: 87/87 unit tests, 4/4 browser tests across Chromium/Firefox/WebKit (enabled diagnostics Chromium only), PostgreSQL and 51-file build passed. Source audit documented nine unconfirmed NTA licence candidates. No archive mutation or live changes.
+- Figma existing private master was empty; created three discovery frames (1280/768/390), three local main components, code-aligned color and numeric variables. Rechecked bounds after tablet/mobile text fixes and button height correction. This is partial design work, not full design/prototype acceptance. Private file key kept out of public repository.
+
+### 2026-12-04 — dependency resolution and release artifacts
+- Add isolated registry-resolution CI step printing only generated public dependency metadata between delimiters. This permits exact lockfile recovery without secret exposure. No automatic commits, cloud deployment or price publication. Verification pending.

@@ -18,6 +18,9 @@ jobs:
           node-version: '22'
       - name: Install pinned database driver
         run: npm install --ignore-scripts --no-audit --no-fund
+      - name: Export generated lockfile for verification
+        run: |
+          node -e "const l=require('./package-lock.json'); console.log('NETKHOJ_LOCK_START'+Buffer.from(JSON.stringify(l)).toString('base64')+'NETKHOJ_LOCK_END')"
       - name: Check server modules
         run: node -e "import('./server/worker.mjs')"
       - name: Run core tests
