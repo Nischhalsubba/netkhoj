@@ -13,7 +13,7 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 - 2026-12-03: archived Nepal ISP research normalized into 24 provider entries and 100 offers from 11 providers; no live re-verification. Original source workspace is private; public provider links are preserved.
 - 2026-12-04: owner created public GitHub repo; initial README commit 16b466357f4705292fc2898b43fe354b1bab11e3.
 - 2026-12-04: import static MVP, CSV/JSON/JS data, original 10 core tests, prepared SQL schema and regenerated archived seed, implementation notes, memory log and repository instructions. Original local core suite rerun: 10 passed, 0 failed. Dataset checked for 24 providers, 100 unique records, valid provider references, nonnegative prices, positive terms/speeds, unknown verification dates. Public copies omit private source links. SQL not executed; browser QA and remote CI not yet verified.
-- Supabase quota blocker resolved: dedicated Neon Free PostgreSQL 17 database in Singapore on preview branch is provisioned, migrated and seeded (24 providers, 50 distinct plans, 100 archived offers, 11 priced providers). All six tables have RLS; public reader sees zero unapproved/archived offers. No Cloudflare deployment confirmed, server API connection, authentication/admin UI, domain registration or paid services.
+- Supabase quota blocker resolved: dedicated Neon Free PostgreSQL 17 database in Singapore on preview branch is provisioned, migrated and seeded (24 providers, 50 distinct plans, 100 archived offers, 11 priced providers). All six tables have RLS; public reader sees zero unapproved/archived offers. No Cloudflare deployment or real runtime DB connection confirmed; admin code exists but configuration and migrations 003/004 remain pending. No domain registration or paid services.
 
 ## File map
 - index.html / app.js / core.js: frontend and comparison logic.
@@ -25,7 +25,8 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 - scripts/check-memory.sh: check that a code-changing diff includes this file.
 
 ## Next tasks (priority order)
-- [ ] Verify imported app in real browsers, mobile viewport and keyboard/accessibility checks.
+- [x] Chromium fixture smoke tests at 320/768/1024/1440 px; saved comparison reload/remove, coverage navigation and disabled catalog/diagnostics passed.
+- [ ] Complete cross-browser, full accessibility and hosted Worker/Neon QA.
 - [ ] Verify official ISP prices, dates, eligibility, taxes and source evidence; expand licensed ISP roster.
 - [x] Provision dedicated Neon Free project; apply schema/seed; verify archive parity and reader policies.
 - [x] Implement read-only Cloudflare Worker catalog API with parameterized queries, server-only credentials, bounded pagination and explicit archive/verified modes; merged in v0.3 and contract-tested.
@@ -39,7 +40,9 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 - [ ] Browser/Worker end-to-end QA, dependency lockfile and required branch checks. No automatic hosting changes.
 - [x] Implement historical area coverage discovery, static ISP profile pages, source-monitoring code and manual workflow; v0.5 merged, 44 tests and build passed.
 - [ ] Approve eligible sources, establish reviewed baselines, implement source-specific price extraction and notification delivery. No automatic schedule or live provider fetching enabled.
-- [ ] Implement verified address availability, performance metrics/speed tests, customer accounts/reviews, current SEO content and end-to-end browser QA.
+- [x] Device-local saved comparisons and manual exact-plan verified price tracking; v0.6 merged.
+- [x] Opt-in bounded connection diagnostics (disabled by default) implemented and tested; v0.7 merged.
+- [ ] Implement verified address availability, consumer accounts/reviews, notifications, current SEO content and sustained speed measurement if needed.
 
 ## Change log
 Append a dated entry for every code/config/schema/data change in the SAME commit or PR. Record changed files, rationale, verification commands/results, unresolved issues and next action. Do not fabricate test or deployment status. Keep the latest state and next tasks current; preserve prior entries. Never store secrets or private links here.
@@ -123,3 +126,6 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - Test-first contracts for disabled-by-default, no-store, bounded binary transfer endpoints, same-origin uploads, allowed methods and measurement math. Expected red before implementation. No real network load test or hosting changes.
 
 - Red CI 47300805198: 52 existing tests passed; seven new diagnostic tests failed because feature modules were absent. Added server/connection.mjs, connection measurement math, opt-in page and UI with cancellation/timeout, fixed binary transfer sizes, same-origin upload and no persistence. Worker flag defaults disabled; require rate-limit/abuse protections before public enablement. Added unavailable-state browser regression, build allowlist now 45 files, v0.7.0 package/docs. Green CI pending. No live tests, hosting or DB writes, no costs. Short edge estimates are not a sustained speed benchmark.
+
+- Green CI 47301023278: 59/59 Node tests, Chromium fixture smoke, 20 public assets plus 25 provider pages, PostgreSQL and memory guard passed. PR #8 merged at 1e151c62d1e3cdec863b987bf09332f10525dda3. Reused existing branch rather than duplicate its implementation. Diagnostics disabled by default, no live load testing or hosting changes.
+- Added successful-path browser integration test (tests/browser/connection.test.mjs) against the actual diagnostic handler on loopback, checking consent, three pings, exact transfer sequence, numeric results, mobile overflow and stop-button reset. No real internet benchmark. CI pending for this extra test.
