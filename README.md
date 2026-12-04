@@ -15,7 +15,7 @@ Snapshot 2026-12-03; original verification dates unknown. Official links preserv
 Read [memory.md](memory.md) and [AGENTS.md](AGENTS.md) first, then update memory.md in every code/config/data change. [Implementation roadmap](docs/implementation-plan.md). Current stack: dependency-free browser MVP. Production proposal: dedicated Neon PostgreSQL and Next.js/TypeScript, with owner-managed Cloudflare hosting. No paid resources provisioned.
 
 ## Preview build
-Run `npm test` and `npm run build` (Node 22+; install pinned driver with npm install). The build copies 26 allowlisted browser assets and generates 25 directory/profile pages in dist/. Serve dist/ for a preview. The retained vercel.json is legacy and not used on Cloudflare. See Cloudflare Pages or Workers Static Assets documentation; the build now includes _headers and verify the served security headers. No commercial release until hosting terms, verified prices and hosted QA are satisfied.
+Run `npm test` and `npm run build` (Node 22+; install locked dependencies with npm ci). The build copies 26 allowlisted browser assets and generates 25 directory/profile pages in dist/. Serve dist/ for a preview. The retained vercel.json is legacy and not used on Cloudflare. See Cloudflare Pages or Workers Static Assets documentation; the build now includes _headers and verify the served security headers. No commercial release until hosting terms, verified prices and hosted QA are satisfied.
 
 ## Database
 [Neon Free setup and security checklist](docs/neon-setup.md). The dedicated Neon database contains 24 providers, 50 distinct plans and 100 archived offers. All remain unpublished. The current static preview still uses archived data; read-only Worker API is implemented; runtime login/secret and hosted integration are pending. Hosting will be handled manually by the owner on Cloudflare. No database secrets are needed for the current static build.
@@ -40,7 +40,10 @@ See [monitoring and discovery](docs/monitoring-discovery.md). All sources are di
 [Opt-in notification handover](docs/price-alerts.md). Automatic publication events; manual private inbox refresh, no email/push delivery.
 
 ## Offline candidate extraction
-[Source-specific extraction workflow](docs/source-extraction.md). Two supported snapshot formats; candidate-only output, never automatic publication.
+[Source-specific extraction workflow](docs/source-extraction.md). Four supported snapshot formats; candidate-only output, never automatic publication.
 
 ## Release preparation
 [Source audit](docs/source-audit-2026-12-04.md) · [Cloudflare preview checklist](docs/cloudflare-release.md). No production deployment or fresh price publication.
+
+## Preview verification
+See [release security audit](docs/preview-audit.md) and [source recheck](docs/source-recheck-2026-12-04.md). CI creates a downloadable preview archive. No deployment performed.
