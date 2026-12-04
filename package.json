@@ -1,6 +1,6 @@
 {
   "name": "netkhoj",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "scripts": {
     "build": "node scripts/build.cjs",
@@ -11,6 +11,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@neondatabase/serverless": "1.1.0"
+    "@neondatabase/serverless": "1.1.0",
+    "jose": "6.2.19"
   }
 }

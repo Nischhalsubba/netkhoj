@@ -1,0 +1,4 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');
+const origin='https://netkhoj.example';const request=(path,options={})=>new Request(origin+path,options);
+test('admin routes fail closed before configuration',async()=>{const {default:worker}=await import('../server/worker.mjs');for(const path of ['/api/admin/session','/api/admin/offers','/api/admin/publish','/api/admin/drafts']){const r=await worker.fetch(request(path),{});assert.equal(r.status,403);assert.equal(r.headers.get('cache-control'),'no-store')}});
+test('admin page fails closed without identity configuration',async()=>{const {default:worker}=await import('../server/worker.mjs');const r=await worker.fetch(request('/admin.html'),{ASSETS:{fetch:()=>new Response('private page')}});assert.equal(r.status,403)});

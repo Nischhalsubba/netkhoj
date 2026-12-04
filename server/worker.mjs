@@ -1,12 +1,19 @@
 import { neon } from '@neondatabase/serverless';
 import { handleCatalog, notFound } from './catalog.mjs';
+import { authenticate } from './auth.mjs';
+import { handleAdmin } from './admin.mjs';
+function restrictedQuery(url,role){
+ if(!url)return null;
+ try{const p=new URL(url);if(p.username!==role||!['postgres:','postgresql:'].includes(p.protocol)||!p.hostname.endsWith('.neon.tech')||!['require','verify-full','verify-ca'].includes(p.searchParams.get('sslmode')))return null;const sql=neon(url);return (statement,params)=>sql.query(statement,params)}catch{return null}
+}
 export default {async fetch(request,env){
  const path=new URL(request.url).pathname;
- if(path==='/api/catalog'){
-  const url=env.NETKHOJ_READ_DATABASE_URL;
-  let query=null;
-  if(url){try{const parsed=new URL(url);if(parsed.username==='netkhoj_app'&&['postgres:','postgresql:'].includes(parsed.protocol)&&parsed.hostname.endsWith('.neon.tech')&&['require','verify-full','verify-ca'].includes(parsed.searchParams.get('sslmode'))){const sql=neon(url);query=(statement,params)=>sql.query(statement,params)}}catch{}}
-  return handleCatalog(request,query);
+ if(path==='/api/catalog')return handleCatalog(request,restrictedQuery(env.NETKHOJ_READ_DATABASE_URL,'netkhoj_app'));
+ if(path.startsWith('/api/admin/')||['/admin','/admin/','/admin.html'].includes(path)){
+  const identity=await authenticate(request,env);
+  if(path.startsWith('/api/admin/'))return handleAdmin(request,identity,restrictedQuery(env.NETKHOJ_ADMIN_DATABASE_URL,'netkhoj_admin_app'));
+  if(!identity)return new Response('Access denied',{status:403,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
+  const response=await env.ASSETS.fetch(new Request(new URL('/admin.html',request.url),request));const headers=new Headers(response.headers);headers.set('Cache-Control','no-store');return new Response(response.body,{status:response.status,headers});
  }
  if(path.startsWith('/api/'))return notFound();
  return env.ASSETS.fetch(request);
