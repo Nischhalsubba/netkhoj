@@ -41,3 +41,6 @@ See [monitoring and discovery](docs/monitoring-discovery.md). All sources are di
 
 ## Offline candidate extraction
 [Source-specific extraction workflow](docs/source-extraction.md). Two supported snapshot formats; candidate-only output, never automatic publication.
+
+## Release preparation
+[Source audit](docs/source-audit-2026-12-04.md) · [Cloudflare preview checklist](docs/cloudflare-release.md). No production deployment or fresh price publication.

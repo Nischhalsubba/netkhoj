@@ -161,3 +161,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-04 — v0.11 evidence and release readiness
 - Added focused tests and implementation plan; expected red. Current official source retrieval is incomplete/cached, no current price or active licence claims. No external writes or deployment.
+
+- Red CI 47310657296: 80/87 tests passed; seven failed for missing WorldLink adapter, CGNet TV alias, fee-cost function and credential-bearing source URL rejection. Worker auth boundary already passed. Added third adapter, CGNet correction, explicit complete-fee estimator (upfront vs nonrefundable), source URL hardening, Firefox/WebKit smoke expansion and research/release docs. NTA review candidate ledger does not claim active residential providers; all current archived prices unchanged. CI pending. No hosting, live migration, paid resources or publication.

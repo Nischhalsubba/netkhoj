@@ -6,4 +6,13 @@ function filter(offers,f={}){return offers.filter(o=>valid(o.price)&&Number.isIn
 const defaults={query:'',speed:'0',months:'12',budget:'',eligibility:'',basis:'subscription',sort:'monthly',mode:'archive'};
 function decodeState(search,ids=[]){const p=new URLSearchParams(search),state={...defaults};state.query=(p.get('query')||'').slice(0,120);for(const [key,allowed] of Object.entries({speed:['0','50','100','150','200','300','400','500','600'],months:['0','1','3','6','12','24'],eligibility:['','new','renewal','unspecified'],basis:['','subscription','new connection total'],sort:['monthly','total','speed','value'],mode:['archive','verified']})){if(p.has(key)&&allowed.includes(p.get(key)))state[key]=p.get(key)}const b=p.get('budget');if(b!==null&&b!==''&&Number.isFinite(Number(b))&&Number(b)>=0&&Number(b)<=1e9)state.budget=b;const permitted=new Set(ids);state.selected=[...new Set((p.get('selected')||'').split(',').filter(x=>permitted.has(x)))].slice(0,4);return state}
 function encodeState(state){const p=new URLSearchParams();for(const key of Object.keys(defaults))if(state[key]!=null&&state[key]!==defaults[key])p.set(key,state[key]);if(state.selected?.length)p.set('selected',state.selected.slice(0,4).join(','));return p.toString()?'?'+p.toString():''}
-return {monthly,ownership,filter,decodeState,encodeState,defaults};});
+function connectionCost({price,basis,fees,complete=false}={}){
+ const unknown={upfront:null,nonrefundable:null};
+ if(!valid(price)||!['subscription','new connection total'].includes(basis)||complete!==true||!Array.isArray(fees)||fees.length>100)return unknown;
+ let extra=0,refund=0,includedTotal=0;
+ for(const f of fees){if(!f||!valid(f.amount)||typeof f.included!=='boolean'||typeof f.refundable!=='boolean'||(basis==='new connection total'&&!f.included))return unknown;if(f.included)includedTotal+=f.amount;else extra+=f.amount;if(f.refundable)refund+=f.amount}
+ if(includedTotal>price||!Number.isFinite(price+extra)||refund>price+extra)return unknown;
+ const round=n=>Math.round(n*100)/100;
+ return {upfront:round(price+extra),nonrefundable:round(price+extra-refund)};
+}
+return {monthly,ownership,filter,decodeState,encodeState,defaults,connectionCost};});

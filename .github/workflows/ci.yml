@@ -32,8 +32,8 @@ jobs:
           test ! -e dist/server
           test ! -e dist/memory.md
           test ! -e dist/db
-      - name: Install Chromium for browser smoke tests
-        run: npx playwright install --with-deps chromium
+      - name: Install Chromium, Firefox and WebKit for browser smoke tests
+        run: npx playwright install --with-deps chromium firefox webkit
       - name: Browser smoke tests
         run: npm run test:browser
       - name: Require project memory update

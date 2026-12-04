@@ -3,6 +3,7 @@ import {open,writeFile,mkdir} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const NT='https://www.ntc.net.np/tariff/ftth-tariff',CG='https://cgnet.com.np/wifi-six';
+const WL='https://worldlink.com.np/internet-plans/residential-broadband';
 const MAX_BYTES=1048576;
 const norm=s=>s.normalize('NFKC').replace(/\s+/g,' ').trim();
 function amount(s){
@@ -38,7 +39,7 @@ function cgRows(lines){
  if(context<0)return [];
  const rows=[];
  for(let i=context+1;i<lines.length;i++){
-  const title=/^Wi-Fi 6\s*[·•]\s*(Internet(?: \+ IPTV)?)(?: Highest speed)?$/i.exec(lines[i]);
+  const title=/^Wi-Fi 6\s*[·•]\s*(Internet(?: \+ (?:IPTV|TV))?)(?: Highest speed)?$/i.exec(lines[i]);
   if(!title)continue;
   const next=lines.findIndex((l,j)=>j>i&&/^Wi-Fi 6\s*[·•]/i.test(l));
   const card=lines.slice(i+1,Math.min(i+18,next<0?lines.length:next));
@@ -48,7 +49,25 @@ function cgRows(lines){
   const speed=Number(card[speedIndex+1].match(/^\d+/)[0]),match=/^Rs\.\s+([\d,.]+)\s+for\s+(\d+)\s+months?$/i.exec(card[priceIndex+1]);
   const price=amount(match[1]),months=Number(match[2]);
   if(speed<=0||price===null||!Number.isInteger(months)||months<1||months>120)return [];
-  rows.push({provider:'CGNet',speed,months,amount:price,variant:/IPTV/i.test(title[1])?'Wi-Fi 6 Internet + IPTV':'Wi-Fi 6 Internet',eligibility:'new',taxBasis:'tax inclusive',basis:null,evidenceLine:i+priceIndex+3});
+  rows.push({provider:'CGNet',speed,months,amount:price,variant:/\+ (?:IPTV|TV)/i.test(title[1])?'Wi-Fi 6 Internet + IPTV':'Wi-Fi 6 Internet',eligibility:'new',taxBasis:'tax inclusive',basis:null,evidenceLine:i+priceIndex+3});
+ }
+ return rows;
+}
+function worldlinkRows(lines){
+ const context=lines.findIndex(l=>/^TSC is included in Internet Service Charge\. VAT is extra\.$/i.test(l));
+ if(context<0)return [];
+ const start=lines.findIndex((l,i)=>i>context&&/^Plans that suit your needs$/i.test(l));
+ if(start<0)return [];
+ const rows=[];
+ for(let i=start+1;i<lines.length-3;i++){
+  if(/^Still can.t decide/i.test(lines[i]))break;
+  const speed=/^(\d{1,5}) Mbps$/i.exec(lines[i]);
+  if(!speed||lines[i+1]!=='Standard Offer')continue;
+  const value=/^Rs\.\s+([\d,.]+)$/i.exec(lines[i+2]),term=/^for (\d+) Months?$/i.exec(lines[i+3]);
+  if(!value||!term)return [];
+  const price=amount(value[1]),months=Number(term[1]);
+  if(price===null||Number(speed[1])<=0||months<1||months>120)return [];
+  rows.push({provider:'WorldLink',speed:Number(speed[1]),months,amount:price,variant:'Standard Offer',eligibility:'unspecified',taxBasis:'VAT excluded',basis:'subscription',evidenceLine:i+3});
  }
  return rows;
 }
@@ -56,9 +75,9 @@ export function extractCandidates({url,text,observedAt}={}){
  const result={source:url??null,observedAt:observedAt??null,contentHash:null,status:'invalid-input',candidates:[]};
  if(typeof text!=='string'||!text.trim()||Buffer.byteLength(text)>MAX_BYTES||typeof observedAt!=='string'||!Number.isFinite(Date.parse(observedAt)))return result;
  result.contentHash=createHash('sha256').update(text).digest('hex');
- if(url!==NT&&url!==CG)return {...result,status:'unsupported-source'};
+ if(url!==NT&&url!==CG&&url!==WL)return {...result,status:'unsupported-source'};
  const lines=text.split(/\r?\n/).map(l=>norm(l).replace(/^#{1,6}\s+/,''));
- const rows=(url===NT?ntRows:cgRows)(lines);
+ const rows=(url===NT?ntRows:url===CG?cgRows:worldlinkRows)(lines);
  if(!rows.length)return {...result,status:'format-unrecognized'};
  const unique=new Map();
  for(const row of rows){
