@@ -33,8 +33,8 @@ export async function handleAdmin(request,identity,query){
    const rows=await query('select public.admin_create_draft($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11) as id',[name,official,b.speed,variant,b.months,b.amount,eligibility,basis,source,note,identity.subject]);
    return json({id:String(rows[0].id)},201);
   }
-  const seed=text(b.seedKey,100),source=https(b.source),verified=date(b.verifiedAt),expires=b.expiresAt==null?null:date(b.expiresAt),tax=text(b.taxBasis,200),note=text(b.notes,1000),now=Date.now();
-  if(b.confirmed!==true||!seed||!source||!amount(b.amount)||!verified||Date.parse(verified)>now||Date.parse(verified)<now-30*86400000||(b.expiresAt!=null&&(!expires||Date.parse(expires)<=now))||!tax||!note)return json({error:'Confirm fresh evidence, eligibility, term, taxes and publication'},400);
+  const seed=text(b.seedKey,100),source=https(b.source),verified=date(b.verifiedAt),expires=date(b.expiresAt),tax=text(b.taxBasis,200),note=text(b.notes,1000),now=Date.now();
+  if(b.confirmed!==true||!seed||!source||!amount(b.amount)||!verified||Date.parse(verified)>now||Date.parse(verified)<now-30*86400000||(!expires||Date.parse(expires)<=now||Date.parse(expires)>Date.parse(verified)+30*86400000)||tax!=='tax inclusive'||!note)return json({error:'Confirm fresh evidence, eligibility, term, taxes and publication'},400);
   const rows=await query('select public.admin_publish_offer($1,$2,$3,$4,$5,$6,$7,$8) as id',[seed,b.amount,source,verified,expires,tax,identity.subject,note]);
   return json({id:String(rows[0].id)},201);
  }catch{return json({error:'Review rejected or database unavailable'},422)}
