@@ -191,3 +191,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-04 — v0.13 evidence and security
 - Added six test-first contracts for SajiloNet and NepaLink source parsing, explicit unknown fields, mixed-audience JWT rejection and cross-site moderation denial. Scoped plan recorded. No live data or external changes. Red CI pending.
+
+- Red CI 47357733889: 94/98 tests passed; four failures for two missing source adapters and the mixed-audience/cross-site moderation gaps. Added strict SajiloNet and NepaLink parsers, audience separation and cross-site moderation denial; v0.13.0 metadata. Source ledger records conflicting page copies, separate fees and unavailable licence reconciliation. No archive, live DB or hosting change. Figma: ten missing 768px tablet layouts created by adapting existing mobile frames, navigation remapping and validation pending. Green CI pending.

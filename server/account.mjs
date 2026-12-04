@@ -57,7 +57,7 @@ export async function handleModeration(request,identity,query){
   try{return json({reviews:await query('select * from public.admin_pending_reviews()',[])})}catch{return json({error:'Moderation unavailable'},503)}
  }
  if(u.pathname!=='/api/admin/customer-review-decision'||request.method!=='POST')return json({error:'Not found'},404);
- if(request.headers.get('origin')!==u.origin||request.headers.get('x-netkhoj-action')!=='review')return json({error:'Cross-origin action denied'},403);
+ if(request.headers.get('origin')!==u.origin||request.headers.get('x-netkhoj-action')!=='review'||request.headers.get('sec-fetch-site')==='cross-site')return json({error:'Cross-origin action denied'},403);
  const b=await readBody(request);
  if(!b||typeof b.id!=='string'||!/^[1-9]\d{0,17}$/.test(b.id)||!integer(b.version,1,2147483646)||!['approved','rejected'].includes(b.decision)||b.confirmed!==true)return json({error:'Invalid moderation decision'},400);
  try{const rows=await query('select public.admin_moderate_review($1::bigint,$2,$3,$4) as changed',[b.id,b.version,b.decision,identity.subject]);return rows[0]?.changed===true?json({status:b.decision}):json({error:'Review changed; reload queue'},409)}catch{return json({error:'Moderation unavailable'},422)}

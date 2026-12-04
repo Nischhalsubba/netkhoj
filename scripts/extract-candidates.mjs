@@ -5,6 +5,7 @@ import {fileURLToPath} from 'node:url';
 const NT='https://www.ntc.net.np/tariff/ftth-tariff',CG='https://cgnet.com.np/wifi-six';
 const WL='https://worldlink.com.np/internet-plans/residential-broadband';
 const WIFI='https://wifinepal.com.np/plan/';
+const SAJILO='https://sajilonet.com.np/',NEPA='https://www.nepalink.com.np/plans.html';
 const MAX_BYTES=1048576;
 const norm=s=>s.normalize('NFKC').replace(/\s+/g,' ').trim();
 function amount(s){
@@ -89,13 +90,44 @@ function wifiRows(lines){
  }
  return out;
 }
+function sajiloRows(lines){
+ const start=lines.findIndex(l=>/^latest package & pricing$/i.test(l));if(start<0)return [];
+ const rows=[];
+ for(let i=start+1;i<lines.length;i++){
+  if(/^See More Plans$/i.test(lines[i]))break;
+  const title=/^(?:Standard )?(\d{1,5}) Mbps( with IPTV)? (\d{1,5}) Mbps( with IPTV)?$/i.exec(lines[i]);
+  if(!title)continue;
+  if(title[1]!==title[3]||Boolean(title[2])!==Boolean(title[4])||Number(title[1])<=0)return [];
+  const j=lines.findIndex((l,k)=>k>i&&l);if(j<0||!/^Rs\s/i.test(lines[j]))return [];
+  const line=lines[j],pattern=/Rs\s+([\d,.]+)\s+_\{\/(month|3 months|6 months|year)\}/gi;
+  const matches=[...line.matchAll(pattern)];if(!matches.length||line.replace(pattern,'').trim())return [];
+  const terms={month:1,'3 months':3,'6 months':6,year:12};
+  for(const m of matches){const price=amount(m[1]);if(price===null)return [];rows.push({provider:'Sajilo Net',speed:Number(title[1]),months:terms[m[2].toLowerCase()],amount:price,variant:title[2]?'Standard Internet + IPTV':'Standard Internet',eligibility:'unspecified',taxBasis:null,basis:null,evidenceLine:j+1})}
+  i=j;
+ }
+ return rows;
+}
+function nepaRows(lines){
+ const heading=lines.findIndex(l=>/^Residential Plans$/i.test(l));if(heading<0)return [];
+ const start=lines.findIndex((l,i)=>i>heading&&/^FiberHome Plan$/i.test(l));if(start<0||!lines.slice(heading+1,start).some(l=>/Prices are subject to 13% VAT\./i.test(l)))return [];
+ const end=lines.findIndex((l,i)=>i>start&&/^One-time charges\b/i.test(l));if(end<0)return [];
+ const rows=[];
+ for(let i=start+1;i<end;i++){
+  if(!/^FiberHome-(?:Elite|Pro|Max\+|Ultra)$/.test(lines[i]))continue;
+  const card=lines.slice(i+1,end).map((v,j)=>({v,j:i+j+2})).filter(x=>x.v);
+  const speed=/^(\d{1,5}) Mbps$/.exec(card[0]?.v||''),price=/^रू\s+([\d,.]+)\s*\/\s*year$/u.exec(card[1]?.v||'');
+  if(!speed||Number(speed[1])<=0||!price||amount(price[1])===null)return [];
+  rows.push({provider:'NepaLink',speed:Number(speed[1]),months:12,amount:amount(price[1]),variant:lines[i],eligibility:'unspecified',taxBasis:'VAT excluded',basis:'subscription',evidenceLine:card[1].j});
+ }
+ return rows;
+}
 export function extractCandidates({url,text,observedAt}={}){
  const result={source:url??null,observedAt:observedAt??null,contentHash:null,status:'invalid-input',candidates:[]};
  if(typeof text!=='string'||!text.trim()||Buffer.byteLength(text)>MAX_BYTES||typeof observedAt!=='string'||!Number.isFinite(Date.parse(observedAt)))return result;
  result.contentHash=createHash('sha256').update(text).digest('hex');
- if(url!==NT&&url!==CG&&url!==WL&&url!==WIFI)return {...result,status:'unsupported-source'};
+ if(url!==NT&&url!==CG&&url!==WL&&url!==WIFI&&url!==SAJILO&&url!==NEPA&&url!=='https://nepalink.com.np/plans.html')return {...result,status:'unsupported-source'};
  const lines=text.split(/\r?\n/).map(l=>norm(l).replace(/^#{1,6}\s+/,''));
- const rows=(url===NT?ntRows:url===CG?cgRows:url===WL?worldlinkRows:wifiRows)(lines);
+ const rows=(url===NT?ntRows:url===CG?cgRows:url===WL?worldlinkRows:url===WIFI?wifiRows:url===SAJILO?sajiloRows:nepaRows)(lines);
  if(!rows.length)return {...result,status:'format-unrecognized'};
  const unique=new Map();
  for(const row of rows){

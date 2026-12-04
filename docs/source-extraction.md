@@ -20,3 +20,5 @@ Remaining: obtain fresh permitted snapshots, validate adapters against actual cu
 CGNet Internet + TV is also recognized as the IPTV bundle; actual source snapshots remain subject to format validation.
 
 WiFi Nepal: parse only its exact /plan/ listing from permitted text. Explicit renewal label and VAT note are required; first amount remains eligibility/basis unspecified, and bonus cards do not produce a first-payment candidate without clear billing duration/tax evidence. Cached official copy differs materially from archive; no price published or checkout verified.
+
+SajiloNet homepage: repeated-speed standard cards with explicit month/quarter/half-year/year billing; retain unknown eligibility, VAT and fee basis when the active tab is not explicit. IPTV is a separate variant. NepaLink residential plans: annual FiberHome named cards under explicit 13% VAT exclusion; exclude recommendations and separate fee table. Neither adapter verifies checkout or publication eligibility. Six offline formats now supported.
