@@ -18,6 +18,7 @@
     "jose": "6.2.19"
   },
   "devDependencies": {
-    "playwright": "1.51.1"
+    "playwright": "1.51.1",
+    "axe-core": "4.10.3"
   }
 }

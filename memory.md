@@ -171,3 +171,8 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - Add isolated registry-resolution CI step printing only generated public dependency metadata between delimiters. This permits exact lockfile recovery without secret exposure. No automatic commits, cloud deployment or price publication. Verification pending.
 
 - CI 47311488039 passed 87/87 unit, 4/4 browser tests, PostgreSQL and build. Recovered registry-generated lockfile from exact CI job log; verified package roots, registry hosts and integrity fields. Committed real lock, switched CI to npm ci, removed temporary export, added deterministic public asset rebuild verification and downloadable GitHub Actions preview archive/checksum. No deployment. New CI pending.
+
+- PR #14 merged at d1add0eabd91b308dc9fa9b3d8ca9d28b8b13908 after CI 47346108817, locked npm ci, deterministic public asset rebuild and PostgreSQL/browser checks passed. Preview release artifact 15847856963 expires 2026-12-11. Figma: added eight representative desktop screens using existing tokens/components; full mobile variants, prototype wiring and visual acceptance pending.
+
+### 2026-12-04 — v0.12 evidence and accessibility
+- Test-first contracts for WiFi Nepal VAT/renewal extraction, exact renewal matching, reviewed monitor baseline update, conservative address-evidence classification and axe WCAG checks on eight route templates. Added pinned axe-core test dependency; temporarily resolve its lock in CI and permit core test failure solely for red-stage observation. Restore mandatory gates and commit generated lock before merge. No live price or coverage confirmation, no deployment.
