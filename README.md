@@ -35,3 +35,6 @@ See [monitoring and discovery](docs/monitoring-discovery.md). All sources are di
 
 ## Accounts and reviews
 [Customer account and moderation handover](docs/accounts-reviews.md). Separate customer identity configuration and migration 005 required; no external setup performed.
+
+## In-app price notifications
+[Opt-in notification handover](docs/price-alerts.md). Automatic publication events; manual private inbox refresh, no email/push delivery.

@@ -69,7 +69,7 @@ jobs:
           PG_CONTAINER: ${{ job.services.postgres.id }}
         run: |
           set -euo pipefail
-          for sql in db/001_initial.sql db/002_seed.sql db/verify.sql db/003_review.sql db/verify-review.sql db/004_admin.sql db/verify-admin.sql db/005_accounts.sql db/verify-accounts.sql; do
+          for sql in db/001_initial.sql db/002_seed.sql db/verify.sql db/003_review.sql db/verify-review.sql db/004_admin.sql db/verify-admin.sql db/005_accounts.sql db/verify-accounts.sql db/006_alerts.sql db/verify-alerts.sql; do
             docker exec -i "$PG_CONTAINER" psql -X -v ON_ERROR_STOP=1 -U netkhoj_ci -d netkhoj_ci < "$sql"
           done
           # Seed idempotency.

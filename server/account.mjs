@@ -11,7 +11,7 @@ async function readBody(request){
 export async function handleAccount(request,identity,query){
  if(!identity?.subject)return json({error:'Access denied'},403);
  const url=new URL(request.url),action=url.pathname.split('/').pop();
- const method=action==='profile'?'GET':['save','review','delete'].includes(action)?'POST':null;
+ const method=['profile','alerts'].includes(action)?'GET':['save','review','delete','alert-preference'].includes(action)?'POST':null;
  if(!method)return json({error:'Not found'},404);
  if(request.method!==method)return json({error:'Method not allowed'},405,{Allow:method});
  if(typeof query!=='function')return json({error:'Account storage unavailable'},503);
@@ -19,7 +19,12 @@ export async function handleAccount(request,identity,query){
  try{
   const actor=identity.subject;
   if(action==='profile'){const rows=await query('select * from public.account_profile($1)',[actor]);const r=rows[0]||{revision:0,comparisons:[]};return json({revision:Number(r.revision),comparisons:Saved.parseSaved(JSON.stringify(r.comparisons))})}
+  if(action==='alerts'){const rows=await query('select * from public.account_alert_state($1)',[actor]);const row=rows[0]||{enabled:false,notifications:[]};return json({enabled:row.enabled===true,notifications:(Array.isArray(row.notifications)?row.notifications:[]).map(n=>({id:String(n.id),provider:String(n.provider),old_price:Number(n.old_price),new_price:Number(n.new_price),created_at:n.created_at}))})}
   const b=await readBody(request);if(!b)return json({error:'Invalid request'},400);
+  if(action==='alert-preference'){
+   if(typeof b.enabled!=='boolean'||(b.enabled&&b.confirmed!==true))return json({error:'Explicit opt-in required'},400);
+   const rows=await query('select * from public.account_set_alerts($1,$2)',[actor,b.enabled]);return json({enabled:rows[0]?.enabled===true});
+  }
   if(action==='save'){
    if(!integer(b.revision,0,2147483646)||!Array.isArray(b.comparisons)||b.comparisons.length>20)return json({error:'Invalid comparison collection'},400);
    const normalized=Saved.parseSaved(JSON.stringify(b.comparisons));
