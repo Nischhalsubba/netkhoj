@@ -16,12 +16,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install pinned database driver
+        run: npm install --ignore-scripts --no-audit --no-fund
+      - name: Check server modules
+        run: node -e "import('./server/worker.mjs')"
       - name: Run core tests
         run: node --test tests/*.cjs
       - name: Build public assets
         run: |
           node scripts/build.cjs
-          test "$(find dist -type f | wc -l)" -eq 5
+          test "$(find dist -type f | wc -l)" -eq 6
           test ! -e dist/memory.md
           test ! -e dist/db
       - name: Require project memory update
@@ -57,7 +61,7 @@ jobs:
           PG_CONTAINER: ${{ job.services.postgres.id }}
         run: |
           set -euo pipefail
-          for sql in db/001_initial.sql db/002_seed.sql db/verify.sql; do
+          for sql in db/001_initial.sql db/002_seed.sql db/verify.sql db/003_review.sql db/verify-review.sql; do
             docker exec -i "$PG_CONTAINER" psql -X -v ON_ERROR_STOP=1 -U netkhoj_ci -d netkhoj_ci < "$sql"
           done
           # Seed idempotency.

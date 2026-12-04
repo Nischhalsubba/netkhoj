@@ -1,0 +1,11 @@
+# v0.3 code-only handover
+
+Current frontend is static HTML/CSS/JS, not Next.js. Cloudflare Workers is the optional full-stack target; static Pages hosting alone shows archived research and a clear unavailable live-catalog state. No deployment was performed.
+
+- Node 22+: `npm install`, `npm test`, `npm run build`. The build includes six allowlisted public assets (_headers included). Do not serve repository root.
+- Worker entry: server/worker.mjs and wrangler.jsonc. Set a server-only secret NETKHOJ_READ_DATABASE_URL to the pooled TLS URL for a separately created LOGIN role named netkhoj_app, granted netkhoj_reader only (no elevated roles/ownership/BYPASSRLS). Do not use the migration owner. Configure the secret yourself in Cloudflare; never commit it. Run a local Worker smoke test before hosting. No Vercel required.
+- /api/catalog returns only approved current verified offers. Requests with missing credentials fail closed (503); archive remains explicitly separate. A verified catalog with zero published offers is valid.
+- db/003_review.sql and db/verify-review.sql are migration and disposable integration tests. Apply migration using migration-owner connection to the dedicated database only after CI; never rerun 001. The CLI accepts a private JSON file with seedKey, amount (number), source (HTTPS), verifiedAt (ISO date within last 30 days), optional expiresAt, taxBasis, reviewer, notes. Run `npm run review -- path/to/private.json` to validate without DB writes, then explicitly use --apply only after checking evidence and confirming original speed, term, eligibility and basis. It publishes a new revision, preserves archive and superseded revision, and writes an audit log. Unknown eligibility is rejected. This is an owner CLI, not an authenticated web admin dashboard. Never upload review JSON or owner secrets to git.
+- No production publication until evidence verified and hosted security/browser tests pass. Current prices are NOT newly verified. Full account/admin UI, performance measurements, reviews and licensed-provider coverage remain outstanding.
+
+References: https://developers.cloudflare.com/workers/static-assets/binding/ and https://neon.com/docs/serverless/serverless-driver.
