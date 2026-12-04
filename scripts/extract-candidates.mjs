@@ -4,6 +4,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const NT='https://www.ntc.net.np/tariff/ftth-tariff',CG='https://cgnet.com.np/wifi-six';
 const WL='https://worldlink.com.np/internet-plans/residential-broadband';
+const WIFI='https://wifinepal.com.np/plan/';
 const MAX_BYTES=1048576;
 const norm=s=>s.normalize('NFKC').replace(/\s+/g,' ').trim();
 function amount(s){
@@ -71,13 +72,30 @@ function worldlinkRows(lines){
  }
  return rows;
 }
+function wifiRows(lines){
+ const start=lines.findIndex(l=>l==='Plans');if(start<0)return [];
+ const out=[];
+ for(let i=start+1;i<lines.length;i++){
+  if(/^Contact Address$/i.test(lines[i]))break;
+  const term=/^(\d{1,5})\s*Mbps\s*\/\s*(\d{1,3})\s*Months?$/i.exec(lines[i]);if(!term)continue;
+  const speed=Number(term[1]),months=Number(term[2]);if(speed<1||months<1||months>120)return [];
+  const next=lines.findIndex((x,j)=>j>i&&(/^\d{1,5}\s*Mbps\s*\/\s*\d{1,3}\s*Months?$/i.test(x)||/^Contact Address$/i.test(x)));
+  const card=lines.slice(i+1,Math.min(i+20,next<0?lines.length:next)).map((x,j)=>({x,line:i+j+2})).filter(x=>x.x&&x.x!=='##');
+  const price=card.find(x=>/^Rs\.\s+[\d,.]+$/.test(x.x)),renew=card.find(x=>/^Renewal Charges\s*(?:\|\s*)?Rs\.\s+[\d,.]+$/i.test(x.x));
+  const firstVAT=card.some(x=>/^including VAT\.?$/i.test(x.x)),renewVAT=card.some(x=>x.x.normalize('NFKC')==='बिना कुनै थप शुल्क (भ्याट सहित)'.normalize('NFKC'));
+  const base={provider:'WiFi Nepal',speed,months,variant:'Advertised internet package'};
+  if(price&&firstVAT&&!card.some(x=>/bonus/i.test(x.x))){const n=amount(price.x.replace(/^Rs\.\s+/,''));if(n===null)return [];out.push({...base,amount:n,eligibility:'unspecified',taxBasis:'tax inclusive',basis:null,evidenceLine:price.line})}
+  if(renew&&renewVAT){const n=amount(renew.x.replace(/^Renewal Charges\s*(?:\|\s*)?Rs\.\s+/i,''));if(n===null)return [];out.push({...base,amount:n,eligibility:'renewal',taxBasis:'tax inclusive',basis:'subscription',evidenceLine:renew.line})}
+ }
+ return out;
+}
 export function extractCandidates({url,text,observedAt}={}){
  const result={source:url??null,observedAt:observedAt??null,contentHash:null,status:'invalid-input',candidates:[]};
  if(typeof text!=='string'||!text.trim()||Buffer.byteLength(text)>MAX_BYTES||typeof observedAt!=='string'||!Number.isFinite(Date.parse(observedAt)))return result;
  result.contentHash=createHash('sha256').update(text).digest('hex');
- if(url!==NT&&url!==CG&&url!==WL)return {...result,status:'unsupported-source'};
+ if(url!==NT&&url!==CG&&url!==WL&&url!==WIFI)return {...result,status:'unsupported-source'};
  const lines=text.split(/\r?\n/).map(l=>norm(l).replace(/^#{1,6}\s+/,''));
- const rows=(url===NT?ntRows:url===CG?cgRows:worldlinkRows)(lines);
+ const rows=(url===NT?ntRows:url===CG?cgRows:url===WL?worldlinkRows:wifiRows)(lines);
  if(!rows.length)return {...result,status:'format-unrecognized'};
  const unique=new Map();
  for(const row of rows){

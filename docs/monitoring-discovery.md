@@ -10,3 +10,6 @@ Run `npm run monitor` (Node 22) or manually dispatch "ISP source observation (ma
 
 ## Remaining
 Source-specific price extraction, scheduled monitoring, automatic notification delivery, provider-specific current SEO content, customer accounts, reviews and speed testing remain pending. Browser smoke testing and hosted verification are separate gates.
+
+## Explicit baseline review
+Use `npm run review:source -- monitor-output/report.json <exact-source-url> <observed-sha256> --reviewed-content` only after actually reviewing content. Requires a nonexpired source approval, a recent successful observation, and exact prior fingerprint match. Writes a local ignored reviewed-baseline candidate; never writes the committed baseline or catalog automatically. All original monitoring entries remain disabled unless permissions are verified.

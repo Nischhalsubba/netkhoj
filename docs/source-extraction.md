@@ -18,3 +18,5 @@ The date above is an example; supply the actual observation timestamp. Output is
 Remaining: obtain fresh permitted snapshots, validate adapters against actual current layout, extend to more providers, review and publish only verified evidence. Historical archive remains unchanged.
 
 CGNet Internet + TV is also recognized as the IPTV bundle; actual source snapshots remain subject to format validation.
+
+WiFi Nepal: parse only its exact /plan/ listing from permitted text. Explicit renewal label and VAT note are required; first amount remains eligibility/basis unspecified, and bonus cards do not produce a first-payment candidate without clear billing duration/tax evidence. Cached official copy differs materially from archive; no price published or checkout verified.

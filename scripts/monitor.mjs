@@ -31,6 +31,17 @@ export async function monitorSources(entries,previous={},options={}){
  }
  return {results,baseline};
 }
+export function acceptObservation(prior,obs,review){
+ if(!prior||typeof prior!=='object'||Array.isArray(prior)||!obs||!review||review.confirmed!==true||!['changed','baseline'].includes(obs.status))throw Error('Explicit review of a successful observation required');
+ const u=new URL(obs.url);if(u.protocol!=='https:'||u.username||u.password||u.port)throw Error('Invalid source');
+ const hash=/^[a-f0-9]{64}$/;
+ const observed=Date.parse(obs.observedAt),reviewed=Date.parse(review.reviewedAt);
+ if(!hash.test(obs.observedHash||'')||![observed,reviewed].every(Number.isFinite)||reviewed<observed||reviewed-observed>90*day)throw Error('Invalid observation evidence');
+ const existing=prior[obs.url];
+ if(obs.status==='changed'&&(!existing||existing.hash!==obs.previousHash||!hash.test(existing.hash)||!Number.isFinite(Date.parse(existing.observedAt))||Date.parse(existing.observedAt)>observed))throw Error('Baseline changed; review again');
+ if(obs.status==='baseline'&&existing)throw Error('Baseline already exists');
+ return {...prior,[obs.url]:{hash:obs.observedHash,observedAt:obs.observedAt}};
+}
 async function main(){
  const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
  const read=async file=>JSON.parse(await readFile(path.join(root,file),'utf8'));

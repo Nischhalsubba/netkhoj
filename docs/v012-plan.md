@@ -1,0 +1,3 @@
+# v0.12 scoped release plan
+
+Implement conservative evidence handling and actual a11y checks, not a full production launch. WiFi Nepal public cached listing is a candidate source only; exclude bonus first-connection amounts when tax/basis unclear. Match renewals by exact plan identity and data status. Require explicit reviewed observation fingerprint before baseline acceptance. Classify only fresh, exact-address provider-confirmed evidence; do not collect or store address or claim live verification. Add honest WebSite microdata and preserve noindex. Run axe-core on eight route templates and fix observed violations, then rerun all mandatory CI; do not merge red-stage changes. Keep Figma and remaining external data gaps documented.

@@ -15,4 +15,11 @@ function connectionCost({price,basis,fees,complete=false}={}){
  const round=n=>Math.round(n*100)/100;
  return {upfront:round(price+extra),nonrefundable:round(price+extra-refund)};
 }
-return {monthly,ownership,filter,decodeState,encodeState,defaults,connectionCost};});
+function matchRenewal(first,offers){
+ const none={status:'not-listed'};
+ if(!first||first.eligibility!=='new'||!['subscription','new connection total'].includes(first.basis)||!valid(first.price)||!Array.isArray(offers)||!['archived','archived calculated','verified'].includes(first.status))return none;
+ const matches=offers.filter(o=>o&&o.eligibility==='renewal'&&o.basis==='subscription'&&o.status===first.status&&o.isp===first.isp&&o.speed===first.speed&&o.variant===first.variant&&o.months===first.months&&valid(o.price));
+ if(matches.length!==1)return matches.length?{status:'ambiguous'}:none;
+ return {status:'matched',offer:matches[0]};
+}
+return {monthly,ownership,filter,decodeState,encodeState,defaults,connectionCost,matchRenewal};});

@@ -1,6 +1,6 @@
 {
   "name": "netkhoj",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "private": true,
   "scripts": {
     "build": "node scripts/build.cjs",
@@ -8,7 +8,8 @@
     "review": "node scripts/review-offer.mjs",
     "monitor": "node scripts/monitor.mjs",
     "test:browser": "node --test tests/browser/*.test.mjs",
-    "extract": "node scripts/extract-candidates.mjs"
+    "extract": "node scripts/extract-candidates.mjs",
+    "review:source": "node scripts/review-source.mjs"
   },
   "engines": {
     "node": ">=22"
@@ -18,6 +19,7 @@
     "jose": "6.2.19"
   },
   "devDependencies": {
-    "playwright": "1.51.1"
+    "playwright": "1.51.1",
+    "axe-core": "4.10.3"
   }
 }
