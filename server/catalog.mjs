@@ -5,7 +5,7 @@ where r.published and r.evidence_status='verified' and r.verified_at is not null
 order by r.id limit $1 offset $2`;
 const headers={'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','X-Robots-Tag':'noindex, nofollow'};
 function json(body,status=200,extra={}){return new Response(JSON.stringify(body),{status,headers:{...headers,...extra}})}
-const httpURL=v=>{try{const u=new URL(v);return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}};
+const httpURL=v=>{try{const u=new URL(v);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password?u.href:null}catch{return null}};
 const bound=(v,fallback,max)=>v!==null&&/^\d+$/.test(v)?Math.min(max,Number(v)):fallback;
 export async function handleCatalog(request,query){
  if(request.method!=='GET')return json({error:'Method not allowed'},405,{Allow:'GET'});

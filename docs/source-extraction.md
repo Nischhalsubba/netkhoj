@@ -5,7 +5,7 @@ The extractor accepts a locally obtained, permitted plain-text snapshot (not raw
 Supported sources:
 - Nepal Telecom FTTH tariff: regular Internet + Telephone table with explicit monthly, quarterly and annual columns. Other variants (TV, existing-voice special, multi-year, business) are intentionally excluded. Tax and eligibility remain unresolved; amounts are subscription only.
 - CGNet Wi-Fi 6: Internet and Internet + IPTV cards with explicit new-user, VAT-inclusive, speed, term and total-price context. Exact checkout fee basis remains unresolved.
-- All other formats and URLs are unsupported, including WorldLink at this stage.
+- WorldLink residential standard listing: explicitly VAT-excluded subscription candidates, with unknown customer eligibility and no checkout gross-up. Other variants and sources remain unsupported.
 
 The official page structures were inspected on 2026-12-04 using retrieved copies crawled approximately three months earlier. This is NOT fresh tariff verification or a live DOM integration. Tests contain synthetic prices. A changed or ambiguous format yields no candidates rather than guessed prices. 
 
@@ -16,3 +16,5 @@ npm run extract -- https://www.ntc.net.np/tariff/ftth-tariff /path/to/permitted-
 The date above is an example; supply the actual observation timestamp. Output is an ignored local JSON file in monitor-output/. Each candidate contains source URL, observation time, input fingerprint, line number and unpublished status. It is not an accepted admin publication payload. Independently review the original source, current price, term, plan variant, eligibility, tax, fees, expiry, and any restrictions before entering a reviewed offer in the existing admin workflow. Never publish directly from extraction output. Do not commit raw provider snapshots or private records. No automated fetch or schedule added.
 
 Remaining: obtain fresh permitted snapshots, validate adapters against actual current layout, extend to more providers, review and publish only verified evidence. Historical archive remains unchanged.
+
+CGNet Internet + TV is also recognized as the IPTV bundle; actual source snapshots remain subject to format validation.
