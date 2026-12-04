@@ -29,8 +29,13 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 - [ ] Verify official ISP prices, dates, eligibility, taxes and source evidence; expand licensed ISP roster.
 - [ ] Decide production stack, then provision a dedicated Supabase project with explicit organization and nonzero cost approval as applicable; apply and test migrations/RLS.
 - [ ] Design and implement admin verification workflow, approved public reads and price history.
-- [ ] Configure CI and required checks where permissions allow; review hosting terms and deploy a preview only after QA.
+- [ ] Verify first CI run, configure required checks where permissions allow; review hosting terms and deploy a preview only after QA.
 - [ ] Implement verified location coverage, performance metrics, reviews, SEO and change monitoring.
 
 ## Change log
 Append a dated entry for every code/config/schema/data change in the SAME commit or PR. Record changed files, rationale, verification commands/results, unresolved issues and next action. Do not fabricate test or deployment status. Keep the latest state and next tasks current; preserve prior entries. Never store secrets or private links here.
+
+### 2026-12-04 — CI and memory guard
+- Imported MVP on main at 3204f19485ee4bc5ab1a43253c27163835ca7b66. Read back all 15 files, checked data counts, archive status, and absence of private Notion URLs.
+- Added .github/workflows/ci.yml to run the Node test suite and enforce memory.md updates for code/config/data changes in each push to main or pull request diff. The guard was exercised in a temporary git repository: missing memory update rejected; code plus memory accepted; docs-only accepted; initial push handled. Remote CI execution and required branch protection not yet verified.
+- Next: inspect first workflow run, then continue browser/data QA and database approval.
