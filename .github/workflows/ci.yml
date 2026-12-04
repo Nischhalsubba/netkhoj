@@ -16,11 +16,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Install pinned database driver
-        run: npm install --ignore-scripts --no-audit --no-fund
-      - name: Export generated lockfile for verification
-        run: |
-          node -e "const l=require('./package-lock.json'); console.log('NETKHOJ_LOCK_START'+Buffer.from(JSON.stringify(l)).toString('base64')+'NETKHOJ_LOCK_END')"
+      - name: Install locked dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Check server modules
         run: node -e "import('./server/worker.mjs')"
       - name: Run core tests
@@ -39,6 +36,11 @@ jobs:
         run: npx playwright install --with-deps chromium firefox webkit
       - name: Browser smoke tests
         run: npm run test:browser
+      - name: Verify deterministic public assets
+        run: |
+          find dist -type f -print0 | sort -z | xargs -0 sha256sum > /tmp/netkhoj-assets.sha256
+          npm run build
+          sha256sum -c /tmp/netkhoj-assets.sha256
       - name: Require project memory update
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
@@ -49,6 +51,21 @@ jobs:
             BASE="$(git merge-base "$BASE" "$HEAD")"
           fi
           bash scripts/check-memory.sh "$BASE" "$HEAD"
+      - name: Package Cloudflare preview (no deployment)
+        run: |
+          mkdir -p release
+          git archive --format=tar --prefix=netkhoj/ HEAD > /tmp/netkhoj-source.tar
+          tar -xf /tmp/netkhoj-source.tar -C release
+          cp -R dist release/netkhoj/dist
+          tar --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner -C release -cf - netkhoj | gzip -n > release/netkhoj-cloudflare-preview.tar.gz
+          sha256sum release/netkhoj-cloudflare-preview.tar.gz > release/netkhoj-cloudflare-preview.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: netkhoj-cloudflare-preview
+          path: |
+            release/netkhoj-cloudflare-preview.tar.gz
+            release/netkhoj-cloudflare-preview.sha256
+          retention-days: 7
   postgres:
     runs-on: ubuntu-24.04
     services:

@@ -169,3 +169,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-04 — dependency resolution and release artifacts
 - Add isolated registry-resolution CI step printing only generated public dependency metadata between delimiters. This permits exact lockfile recovery without secret exposure. No automatic commits, cloud deployment or price publication. Verification pending.
+
+- CI 47311488039 passed 87/87 unit, 4/4 browser tests, PostgreSQL and build. Recovered registry-generated lockfile from exact CI job log; verified package roots, registry hosts and integrity fields. Committed real lock, switched CI to npm ci, removed temporary export, added deterministic public asset rebuild verification and downloadable GitHub Actions preview archive/checksum. No deployment. New CI pending.
