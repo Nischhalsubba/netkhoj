@@ -26,7 +26,9 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 
 ## Next tasks (priority order)
 - [x] Chromium fixture smoke tests at 320/768/1024/1440 px; saved comparison reload/remove, coverage navigation and disabled catalog/diagnostics passed.
-- [ ] Complete cross-browser, full accessibility and hosted Worker/Neon QA.
+- [x] Local cross-browser smoke tests: Chromium, Firefox and WebKit; bounded diagnostics Chromium.
+- [x] Automated axe WCAG A/AA checks on eight route templates, Chromium, passed in v0.12.
+- [ ] Manual screen-reader/keyboard, authenticated states, additional breakpoints and hosted Worker/Neon QA.
 - [ ] Verify official ISP prices, dates, eligibility, taxes and source evidence; expand licensed ISP roster.
 - [x] Provision dedicated Neon Free project; apply schema/seed; verify archive parity and reader policies.
 - [x] Implement read-only Cloudflare Worker catalog API with parameterized queries, server-only credentials, bounded pagination and explicit archive/verified modes; merged in v0.3 and contract-tested.
@@ -37,16 +39,20 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 - [ ] Apply db/004_admin.sql after 003 when live migrations authorized; owner configures Cloudflare Access and separate admin runtime secret.
 - [x] Verify Node, static build and PostgreSQL 17 CI jobs (run 47290494957).
 - [x] Prepare Cloudflare-compatible Worker configuration, security headers and allowlisted static build; owner deploys manually.
-- [ ] Browser/Worker end-to-end QA, dependency lockfile and required branch checks. No automatic hosting changes.
+- [x] Commit genuine registry lockfile, use npm ci, verify deterministic asset rebuild and generate downloadable Cloudflare preview artifact.
+- [ ] Hosted Worker end-to-end QA and branch protection configuration. No automatic hosting changes.
 - [x] Implement historical area coverage discovery, static ISP profile pages, source-monitoring code and manual workflow; v0.5 merged, 44 tests and build passed.
-- [ ] Approve eligible sources, establish reviewed baselines and implement source-specific price extraction. No automatic schedule or live provider fetching enabled.
+- [x] Offline candidate extraction for Nepal Telecom, CGNet, WorldLink and WiFi Nepal; source fingerprint review CLI, exact renewal matching and preview-safe metadata.
+- [ ] Approve eligible sources, establish reviewed baselines, validate live source formats and expand remaining ISP adapters. No automatic schedule or live provider fetching enabled.
 - [x] Device-local saved comparisons and manual exact-plan verified price tracking; v0.6 merged.
 - [x] Opt-in bounded connection diagnostics (disabled by default) implemented and tested; v0.7 merged.
 - [x] Implement private customer account comparison sync, separate signed identity validation, account deletion and moderated customer reviews; v0.8 merged and CI passed.
 - [x] Implement opt-in automatic in-app price change notifications from actual verified revision publication events; v0.9 merged and CI passed.
 - [ ] Live migrations 005/006 and customer identity/runtime secret setup require owner authorization/configuration. Email/push delivery is not implemented; in-app notifications do not use any external messaging vendor.
-- [ ] Verify address-level availability, official current pricing/eligibility and complete provider coverage with source evidence; retain noindex until release approved. Sustained speed tests are distinct from implemented bounded diagnostics.
-- [ ] Complete Figma canvas and production design handover separately; code has no claim of a complete native design file or framework migration.
+- [x] Address evidence shape/freshness validator and official coverage enquiry links (no addresses collected; not provider authentication).
+- [ ] Obtain authoritative exact-address confirmation/integration, independently verify current prices/eligibility and active residential coverage; retain noindex until release approved. Sustained speed tests are distinct from implemented bounded diagnostics.
+- [x] Figma representative screens: 11 desktop, 11 mobile, 1 tablet; 3 reusable main components and code-aligned tokens; 200 stored navigation actions and desktop/mobile starting points.
+- [ ] Remaining tablet states, comprehensive component variants, form/state prototype interactions, playback and full visual/accessibility acceptance; no framework migration claim.
 
 ## Change log
 Append a dated entry for every code/config/schema/data change in the SAME commit or PR. Record changed files, rationale, verification commands/results, unresolved issues and next action. Do not fabricate test or deployment status. Keep the latest state and next tasks current; preserve prior entries. Never store secrets or private links here.
@@ -178,3 +184,7 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - Test-first contracts for WiFi Nepal VAT/renewal extraction, exact renewal matching, reviewed monitor baseline update, conservative address-evidence classification and axe WCAG checks on eight route templates. Added pinned axe-core test dependency; temporarily resolve its lock in CI and permit core test failure solely for red-stage observation. Restore mandatory gates and commit generated lock before merge. No live price or coverage confirmation, no deployment.
 
 - Red CI 47346738289: 87/92 unit tests, 4/5 browser tests (new WebSite microdata absent), PostgreSQL passed. Recovered genuine axe-core lock; compared dependencies by key rather than JSON key ordering. Implemented WiFi Nepal candidate adapter, exact renewal lookup, source-review CLI, address evidence shape/freshness classifier, provider enquiry links, FUP label, preview metadata, accessible labels/table scopes. Restored mandatory locked installs and test gates; v0.12.0. Source recheck and audit added. Figma added eight representative desktop layouts and fixed nested button height after visual inspection. Green CI pending. No live changes, paid resources or publication.
+
+- Green CI 47347700051 (8c485ccf9ca032f8b27416f817d954aa360a3ec3): 92/92 unit tests, 5/5 browser tests (including axe on eight route templates), PostgreSQL migrations/permissions, locked npm install, 51-file deterministic rebuild and memory guard passed. PR #15 merged at 6544c2107bdb5391099a0c847d7bf667e36da9b2. Preview artifact 15847924044 expires 2026-12-11; includes source, lockfile, Cloudflare config, dist and checksum. No live deployment or migration.
+- Figma final structural check: 23 top-level screen frames (11 desktop, 11 mobile, 1 tablet), three existing main components, no overlapping screen bounds, 200/200 intended native navigation actions read back, 2 prototype starting points. Inspected comparison and mobile calculator screenshots; corrected oversized nested button and rejected self-link. Playback, complete state interactions and comprehensive tablet/variant QA remain open. Private Figma file key deliberately omitted from public repository. No paid generation.
+- Source recheck ledger includes four draft adapter formats, FUP policy and NTA register observations; official sources returned conflicting crawl dates, no current retail prices, active licence roster or precise premises availability verified/published. All 100 archived offers unchanged, all source-monitor approvals remain disabled. See docs/preview-audit.md and docs/source-recheck-2026-12-04.md. Stable v0.12 preview is not production-ready.
