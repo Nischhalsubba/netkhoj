@@ -55,9 +55,9 @@ begin
  if not new.published or new.evidence_status<>'verified' or new.verified_at is null or new.amount_npr is null or new.tax_basis is distinct from 'tax inclusive'
  or new.eligibility not in ('new','renewal') or new.effective_until is null or new.effective_until<=now() or (new.effective_from is not null and new.effective_from>now()) then return new; end if;
  insert into public.account_notifications(subject,offer_id,old_price,new_price)
- select w.subject,new.id,old.amount_npr,new.amount_npr from public.account_watches w join public.offer_revisions old on old.id=w.baseline_offer
+ select w.subject,new.id,prior.amount_npr,new.amount_npr from public.account_watches w join public.offer_revisions prior on prior.id=w.baseline_offer
  where w.plan_id=new.plan_id and w.duration_months=new.duration_months and w.eligibility=new.eligibility and w.price_basis=new.price_basis
- and old.id<>new.id and old.amount_npr<>new.amount_npr
+ and prior.id<>new.id and prior.amount_npr<>new.amount_npr
  on conflict(subject,offer_id) do nothing;
  update public.account_watches w set baseline_offer=new.id where w.plan_id=new.plan_id and w.duration_months=new.duration_months and w.eligibility=new.eligibility and w.price_basis=new.price_basis;
  delete from public.account_notifications n using (

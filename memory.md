@@ -143,3 +143,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - Added test-first API contracts for opt-in, private notification reads and opt-out. Plan: derive watches from actual verified database revisions referenced by synced comparisons; generate deduplicated notifications on reviewed future publication; no emails, polling schedule, archive-derived prices, or new resources. Red pending.
 
 - Red CI 47304323776: 68 passed, 3 failed (new alert routes returned 404). Added authenticated private inbox/preference routes, SQL migration 006 opt-in watch derivation from actual verified revision IDs, publication-triggered deduplicated price deltas, 100-entry cap and cascading opt-out/deletion. Account UI and disposable SQL fixture test added. No email/push, no live changes. Green CI pending.
+
+- CI 47304550617 exposed ambiguous PL/pgSQL trigger OLD versus SQL alias old. Renamed joined revision alias to prior; rerun full checks. No live DB changes.
