@@ -129,3 +129,10 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 - Green CI 47301023278: 59/59 Node tests, Chromium fixture smoke, 20 public assets plus 25 provider pages, PostgreSQL and memory guard passed. PR #8 merged at 1e151c62d1e3cdec863b987bf09332f10525dda3. Reused existing branch rather than duplicate its implementation. Diagnostics disabled by default, no live load testing or hosting changes.
 - Added successful-path browser integration test (tests/browser/connection.test.mjs) against the actual diagnostic handler on loopback, checking consent, three pings, exact transfer sequence, numeric results, mobile overflow and stop-button reset. No real internet benchmark. CI pending for this extra test.
+
+- PR #9 passed CI 47303170037 (enabled diagnostic loopback and existing browser tests), merged at 44bc0b287890afd1bec26038da0323c264b05d98. No hosted load test.
+
+### 2026-12-04 — v0.8 account and review foundations
+- Remaining implementation plan and account API contracts added on isolated feature branch; expected red. Plan uses separate customer Access audience and restricted account RPC role, optimistic sync and moderated reviews. No external identity setup or live database mutation.
+
+- Red CI 47303683865: 59/67 Node tests passed; eight new account contracts failed because module absent. Implemented separate customer Access audience authentication, private account sync with revision checks, account deletion, pending user review submission, admin moderation and sanitized public read; migration 005 with restricted RPC grants and disposable SQL tests. Added account/reviews pages and moderation UI. Externally managed identity selected; no live registration configured. No live data/migration/hosting actions. Build 51 files, green CI pending. Notification delivery, source verification, public SEO and hosted QA remain outstanding.

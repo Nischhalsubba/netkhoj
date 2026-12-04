@@ -25,7 +25,7 @@ jobs:
       - name: Build public assets
         run: |
           node scripts/build.cjs
-          test "$(find dist -type f | wc -l)" -eq 45
+          test "$(find dist -type f | wc -l)" -eq 51
           test -f dist/providers/nepal-telecom/index.html
           test -f dist/coverage.html
           test ! -e dist/monitor
@@ -69,7 +69,7 @@ jobs:
           PG_CONTAINER: ${{ job.services.postgres.id }}
         run: |
           set -euo pipefail
-          for sql in db/001_initial.sql db/002_seed.sql db/verify.sql db/003_review.sql db/verify-review.sql db/004_admin.sql db/verify-admin.sql; do
+          for sql in db/001_initial.sql db/002_seed.sql db/verify.sql db/003_review.sql db/verify-review.sql db/004_admin.sql db/verify-admin.sql db/005_accounts.sql db/verify-accounts.sql; do
             docker exec -i "$PG_CONTAINER" psql -X -v ON_ERROR_STOP=1 -U netkhoj_ci -d netkhoj_ci < "$sql"
           done
           # Seed idempotency.
