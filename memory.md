@@ -32,7 +32,8 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 - [ ] Provision restricted runtime login/secret only when owner requests deployment; verify actual Worker-to-Neon runtime connection.
 - [x] Implement owner-only offer review CLI, revision history and publication audit SQL; disposable PostgreSQL tests passed.
 - [ ] Apply db/003_review.sql to dedicated live Neon after explicit database-migration instruction; no live review or publication yet.
-- [ ] Complete authenticated admin GUI, new-offer/provider creation, and remaining product features.
+- [x] Implement admin GUI, signed admin identity, new ISP/plan/offer draft creation and reviewed publication; v0.4 merged, 34 Node tests and PostgreSQL admin/reader permission fixtures passed.
+- [ ] Apply db/004_admin.sql after 003 when live migrations authorized; owner configures Cloudflare Access and separate admin runtime secret. Public registration, automated monitoring, notifications, customer reviews, location availability, speed tests and SEO remain pending.
 - [x] Verify Node, static build and PostgreSQL 17 CI jobs (run 47290494957).
 - [x] Prepare Cloudflare-compatible Worker configuration, security headers and six-asset static build; owner deploys manually.
 - [ ] Browser/Worker end-to-end QA, dependency lockfile and required branch checks. No automatic hosting changes.
@@ -92,3 +93,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - Added test-first contracts requiring unconfigured admin APIs and page to deny access. Work on feature branch only; expected red before implementation. No live DB/hosting changes.
 
 - Red CI 47294203753: 27 existing tests passed, 2 new admin boundary tests failed (unconfigured API returned 404, page exposed asset with 200). Added fail-closed Access JWT verification (jose pinned), protected admin route, same-origin bounded JSON mutations, separate least-privilege admin credential contract, accessible queue/draft/review UI, migration 004 with narrow SECURITY DEFINER admin functions, SQL fixtures, tests and owner handover. Review publication creates revision and audit without changing archive. Public account registration not implemented. No live migrations, credentials, Cloudflare provisioning or publication. CI green verification pending at commit time.
+
+- Green CI 47294633082 completed both jobs successfully: 34/34 Node tests, nine public assets build, memory guard, PostgreSQL schema/seed/idempotency, revision and admin draft/publication/least-privilege assertions. PR #2 squash-merged at 2da9aa4e1ecc1064601747debf521838eb01d863. No actual hosted Access JWT/Worker connection or browser UI QA, no live migration 003/004, no public accounts. No credentials, data publication or hosting writes. Next code focus: verified-source monitoring workflow, user-facing discovery features and end-to-end browser tests. Owner handles deployment.
