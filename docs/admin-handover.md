@@ -8,3 +8,5 @@ Cloudflare Access is selected for administrative identity only. Public user regi
 - SQL function grants and RLS are exercised in disposable PostgreSQL CI; actual Access and Worker-to-Neon runtime smoke tests require your manual environment. No commercial/public release until data and hosted security verified. User accounts, monitoring, reviews, coverage, speed testing and SEO remain separate features.
 
 Reference: https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/
+
+Publication requires tax-inclusive price and expiry within 30 days of verified evidence (including the owner CLI after migration 004). Drafts may retain unknown amount or eligibility, but cannot be published until confirmed. Revalidate and publish a new revision before expiry.

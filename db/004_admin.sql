@@ -6,7 +6,7 @@ create or replace function public.publish_reviewed_offer(p_seed_key text,p_amoun
 returns bigint language plpgsql security invoker set search_path=pg_catalog,public as $$
 declare original public.offer_revisions%rowtype; new_id bigint;
 begin
- if p_amount is null or p_amount<0 or p_amount>9999999999.99 or p_source is null or p_source !~ '^https://[^[:space:]]+$' or p_verified_at is null or p_verified_at>now() or p_verified_at<now()-interval '30 days' or (p_expires is not null and p_expires<=now()) or nullif(btrim(p_tax_basis),'') is null or nullif(btrim(p_reviewer),'') is null or nullif(btrim(p_notes),'') is null then raise exception 'Invalid review evidence'; end if;
+ if p_amount is null or p_amount<0 or p_amount>9999999999.99 or p_source is null or p_source !~ '^https://[^[:space:]]+$' or p_verified_at is null or p_verified_at>now() or p_verified_at<now()-interval '30 days' or (p_expires is null or p_expires<=now() or p_expires>p_verified_at+interval '30 days') or p_tax_basis is distinct from 'tax inclusive' or nullif(btrim(p_reviewer),'') is null or nullif(btrim(p_notes),'') is null then raise exception 'Invalid review evidence'; end if;
  select * into strict original from public.offer_revisions where seed_key=p_seed_key and evidence_status in ('archived','archived calculated','draft') and not published;
  if original.eligibility='unspecified' then raise exception 'Confirm customer eligibility before publication'; end if;
  perform 1 from public.plans where id=original.plan_id for update;
