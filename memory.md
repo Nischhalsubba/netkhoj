@@ -121,3 +121,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-04 — v0.7 bounded connection diagnostics
 - Test-first contracts for disabled-by-default, no-store, bounded binary transfer endpoints, same-origin uploads, allowed methods and measurement math. Expected red before implementation. No real network load test or hosting changes.
+
+- Red CI 47300805198: 52 existing tests passed; seven new diagnostic tests failed because feature modules were absent. Added server/connection.mjs, connection measurement math, opt-in page and UI with cancellation/timeout, fixed binary transfer sizes, same-origin upload and no persistence. Worker flag defaults disabled; require rate-limit/abuse protections before public enablement. Added unavailable-state browser regression, build allowlist now 45 files, v0.7.0 package/docs. Green CI pending. No live tests, hosting or DB writes, no costs. Short edge estimates are not a sustained speed benchmark.

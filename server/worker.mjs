@@ -2,12 +2,14 @@ import { neon } from '@neondatabase/serverless';
 import { handleCatalog, notFound } from './catalog.mjs';
 import { authenticate } from './auth.mjs';
 import { handleAdmin } from './admin.mjs';
+import { handleConnection } from './connection.mjs';
 function restrictedQuery(url,role){
  if(!url)return null;
  try{const p=new URL(url);if(p.username!==role||!['postgres:','postgresql:'].includes(p.protocol)||!p.hostname.endsWith('.neon.tech')||!['require','verify-full','verify-ca'].includes(p.searchParams.get('sslmode')))return null;const sql=neon(url);return (statement,params)=>sql.query(statement,params)}catch{return null}
 }
 export default {async fetch(request,env){
  const path=new URL(request.url).pathname;
+ if(path.startsWith('/api/connection/'))return handleConnection(request,env);
  if(path==='/api/catalog')return handleCatalog(request,restrictedQuery(env.NETKHOJ_READ_DATABASE_URL,'netkhoj_app'));
  if(path.startsWith('/api/admin/')||['/admin','/admin/','/admin.html','/admin.js','/admin.css'].includes(path)){
   const identity=await authenticate(request,env);
