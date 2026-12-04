@@ -9,11 +9,11 @@ function restrictedQuery(url,role){
 export default {async fetch(request,env){
  const path=new URL(request.url).pathname;
  if(path==='/api/catalog')return handleCatalog(request,restrictedQuery(env.NETKHOJ_READ_DATABASE_URL,'netkhoj_app'));
- if(path.startsWith('/api/admin/')||['/admin','/admin/','/admin.html'].includes(path)){
+ if(path.startsWith('/api/admin/')||['/admin','/admin/','/admin.html','/admin.js','/admin.css'].includes(path)){
   const identity=await authenticate(request,env);
   if(path.startsWith('/api/admin/'))return handleAdmin(request,identity,restrictedQuery(env.NETKHOJ_ADMIN_DATABASE_URL,'netkhoj_admin_app'));
   if(!identity)return new Response('Access denied',{status:403,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
-  const response=await env.ASSETS.fetch(new Request(new URL('/admin.html',request.url),request));const headers=new Headers(response.headers);headers.set('Cache-Control','no-store');return new Response(response.body,{status:response.status,headers});
+  const response=await env.ASSETS.fetch(new Request(new URL(['/admin.js','/admin.css'].includes(path)?path:'/admin.html',request.url),request));const headers=new Headers(response.headers);headers.set('Cache-Control','no-store');return new Response(response.body,{status:response.status,headers});
  }
  if(path.startsWith('/api/'))return notFound();
  return env.ASSETS.fetch(request);
