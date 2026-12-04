@@ -13,7 +13,7 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 - 2026-12-03: archived Nepal ISP research normalized into 24 provider entries and 100 offers from 11 providers; no live re-verification. Original source workspace is private; public provider links are preserved.
 - 2026-12-04: owner created public GitHub repo; initial README commit 16b466357f4705292fc2898b43fe354b1bab11e3.
 - 2026-12-04: import static MVP, CSV/JSON/JS data, original 10 core tests, prepared SQL schema and regenerated archived seed, implementation notes, memory log and repository instructions. Original local core suite rerun: 10 passed, 0 failed. Dataset checked for 24 providers, 100 unique records, valid provider references, nonnegative prices, positive terms/speeds, unknown verification dates. Public copies omit private source links. SQL not executed; browser QA and remote CI not yet verified.
-- Supabase quota blocker resolved: dedicated Neon Free PostgreSQL 17 database in Singapore on preview branch is provisioned, migrated and seeded (24 providers, 50 distinct plans, 100 archived offers, 11 priced providers). All six tables have RLS; public reader sees zero unapproved/archived offers. No Cloudflare deployment or real runtime DB connection confirmed; admin code exists but configuration and migrations 003/004 remain pending. No domain registration or paid services.
+- Supabase quota blocker resolved: dedicated Neon Free PostgreSQL 17 database in Singapore on preview branch is provisioned, migrated and seeded (24 providers, 50 distinct plans, 100 archived offers, 11 priced providers). All six tables have RLS; public reader sees zero unapproved/archived offers. No Cloudflare deployment or real runtime DB connection confirmed; admin/account/review/alert code exists, but configuration and live migrations 003–006 remain pending. No domain registration or paid services.
 
 ## File map
 - index.html / app.js / core.js: frontend and comparison logic.
@@ -34,15 +34,19 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 - [x] Implement owner-only offer review CLI, revision history and publication audit SQL; disposable PostgreSQL tests passed.
 - [ ] Apply db/003_review.sql to dedicated live Neon after explicit database-migration instruction; no live review or publication yet.
 - [x] Implement admin GUI, signed admin identity, new ISP/plan/offer draft creation and reviewed publication; v0.4 merged, 34 Node tests and PostgreSQL admin/reader permission fixtures passed.
-- [ ] Apply db/004_admin.sql after 003 when live migrations authorized; owner configures Cloudflare Access and separate admin runtime secret. Public registration, automated monitoring, notifications, customer reviews, location availability, speed tests and SEO remain pending.
+- [ ] Apply db/004_admin.sql after 003 when live migrations authorized; owner configures Cloudflare Access and separate admin runtime secret.
 - [x] Verify Node, static build and PostgreSQL 17 CI jobs (run 47290494957).
-- [x] Prepare Cloudflare-compatible Worker configuration, security headers and six-asset static build; owner deploys manually.
+- [x] Prepare Cloudflare-compatible Worker configuration, security headers and allowlisted static build; owner deploys manually.
 - [ ] Browser/Worker end-to-end QA, dependency lockfile and required branch checks. No automatic hosting changes.
 - [x] Implement historical area coverage discovery, static ISP profile pages, source-monitoring code and manual workflow; v0.5 merged, 44 tests and build passed.
-- [ ] Approve eligible sources, establish reviewed baselines, implement source-specific price extraction and notification delivery. No automatic schedule or live provider fetching enabled.
+- [ ] Approve eligible sources, establish reviewed baselines and implement source-specific price extraction. No automatic schedule or live provider fetching enabled.
 - [x] Device-local saved comparisons and manual exact-plan verified price tracking; v0.6 merged.
 - [x] Opt-in bounded connection diagnostics (disabled by default) implemented and tested; v0.7 merged.
-- [ ] Implement verified address availability, consumer accounts/reviews, notifications, current SEO content and sustained speed measurement if needed.
+- [x] Implement private customer account comparison sync, separate signed identity validation, account deletion and moderated customer reviews; v0.8 merged and CI passed.
+- [x] Implement opt-in automatic in-app price change notifications from actual verified revision publication events; v0.9 merged and CI passed.
+- [ ] Live migrations 005/006 and customer identity/runtime secret setup require owner authorization/configuration. Email/push delivery is not implemented; in-app notifications do not use any external messaging vendor.
+- [ ] Verify address-level availability, official current pricing/eligibility and complete provider coverage with source evidence; retain noindex until release approved. Sustained speed tests are distinct from implemented bounded diagnostics.
+- [ ] Complete Figma canvas and production design handover separately; code has no claim of a complete native design file or framework migration.
 
 ## Change log
 Append a dated entry for every code/config/schema/data change in the SAME commit or PR. Record changed files, rationale, verification commands/results, unresolved issues and next action. Do not fabricate test or deployment status. Keep the latest state and next tasks current; preserve prior entries. Never store secrets or private links here.
@@ -145,3 +149,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - Red CI 47304323776: 68 passed, 3 failed (new alert routes returned 404). Added authenticated private inbox/preference routes, SQL migration 006 opt-in watch derivation from actual verified revision IDs, publication-triggered deduplicated price deltas, 100-entry cap and cascading opt-out/deletion. Account UI and disposable SQL fixture test added. No email/push, no live changes. Green CI pending.
 
 - CI 47304550617 exposed ambiguous PL/pgSQL trigger OLD versus SQL alias old. Renamed joined revision alias to prior; rerun full checks. No live DB changes.
+
+- Green CI 47304730134 at head 6f64b1e7533691c9c7c82721655ffdc6bbeb4111: 71/71 Node tests, 2/2 Chromium browser tests, PostgreSQL migrations/seed/permission and alert fixtures, build (26 public assets + 25 provider pages = 51 files), memory guard all passed. PR #11 merged at bec0cb5215fc8ce7d4b2e942d607c66b9c5268a1. In-app notifications are opt-in, tied to actual reviewed revision publication, deduplicated and privately stored; email/push not implemented. No hosting changes, live migration, provider fetch or paid resource. Main remains a preview codebase; verified source extraction, fresh data, cross-browser/accessibility checks, reproducible lockfile, runtime configuration and hosted QA are outstanding.
