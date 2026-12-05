@@ -208,3 +208,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-05 — admin privacy and Websurfer evidence
 - Test-first contracts: deny cross-site admin writes, parse only consistent positive Websurfer activation totals, clear private queue/form data on moderation access denial and retry via fresh session. CI pending. Websurfer retrieved page contains zero placeholders and contradictory values; no retail data imported. No live changes.
+
+- Red CI 47467399366: 99/101 unit tests, Websurfer unsupported and cross-site admin draft accepted (201). Temporarily continue the core step ONLY on this unmerged red-test branch to observe the browser failure. Restore mandatory gates before any merge.
