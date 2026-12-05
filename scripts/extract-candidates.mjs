@@ -6,6 +6,7 @@ const NT='https://www.ntc.net.np/tariff/ftth-tariff',CG='https://cgnet.com.np/wi
 const WL='https://worldlink.com.np/internet-plans/residential-broadband';
 const WIFI='https://wifinepal.com.np/plan/';
 const SAJILO='https://sajilonet.com.np/',NEPA='https://www.nepalink.com.np/plans.html';
+const WEB='https://www.websurfer.com.np/home_package';
 const MAX_BYTES=1048576;
 const norm=s=>s.normalize('NFKC').replace(/\s+/g,' ').trim();
 function amount(s){
@@ -121,13 +122,35 @@ function nepaRows(lines){
  }
  return rows;
 }
+function websurferRows(lines){
+ const rows=[];
+ const header=/^(\d{1,5}) Mbps Net only activation (Monthly|Quaterly|Quarterly|Yearly)$/i;
+ const terms={monthly:1,quaterly:3,quarterly:3,yearly:12};
+ for(let i=0;i<lines.length;i++){
+  const h=header.exec(lines[i]);if(!h)continue;
+  const end=lines.findIndex((l,j)=>j>i&&/^\d{1,5} Mbps\b.*(?:activation|Net only)/i.test(l));
+  const block=lines.slice(i+1,end<0?undefined:end);
+  const speed=Number(h[1]),months=terms[h[2].toLowerCase()];
+  const tax=block.findIndex(l=>l==='Includes TSC and VAT');
+  const now=block.findIndex(l=>l==='Price Now');
+  if(tax<1||now<1||speed<1)continue;
+  const price=amount((/^Rs\.\s*([\d,.]+)$/.exec(block[tax-1])||[])[1]||'');
+  const current=amount((/^Rs\.\s*([\d,.]+)$/.exec(block[now-1])||[])[1]||'');
+  const totals=block.map((l,j)=>({m:/^Total You Pay Rs\.\s*([\d,.]+) for (\d{1,5}) Mbps Net only activation (Monthly|Quaterly|Quarterly|Yearly)\. Includes everything\.$/i.exec(l),j})).filter(x=>x.m);
+  if(price===null||price<=0||current!==price||totals.length!==1||!block.includes(speed+' Mbps'))continue;
+  const {m,j}=totals[0];
+  if(amount(m[1])!==price||Number(m[2])!==speed||terms[m[3].toLowerCase()]!==months)continue;
+  rows.push({provider:'Websurfer',speed,months,amount:price,variant:'Net only activation',eligibility:'unspecified',taxBasis:'tax inclusive',basis:'new connection total',evidenceLine:i+j+2});
+ }
+ return rows;
+}
 export function extractCandidates({url,text,observedAt}={}){
  const result={source:url??null,observedAt:observedAt??null,contentHash:null,status:'invalid-input',candidates:[]};
  if(typeof text!=='string'||!text.trim()||Buffer.byteLength(text)>MAX_BYTES||typeof observedAt!=='string'||!Number.isFinite(Date.parse(observedAt)))return result;
  result.contentHash=createHash('sha256').update(text).digest('hex');
- if(url!==NT&&url!==CG&&url!==WL&&url!==WIFI&&url!==SAJILO&&url!==NEPA&&url!=='https://nepalink.com.np/plans.html')return {...result,status:'unsupported-source'};
+ if(url!==NT&&url!==CG&&url!==WL&&url!==WIFI&&url!==SAJILO&&url!==NEPA&&url!==WEB&&url!=='https://websurfer.com.np/home_package'&&url!=='https://nepalink.com.np/plans.html')return {...result,status:'unsupported-source'};
  const lines=text.split(/\r?\n/).map(l=>norm(l).replace(/^#{1,6}\s+/,''));
- const rows=(url===NT?ntRows:url===CG?cgRows:url===WL?worldlinkRows:url===WIFI?wifiRows:url===SAJILO?sajiloRows:nepaRows)(lines);
+ const rows=(url===NT?ntRows:url===CG?cgRows:url===WL?worldlinkRows:url===WIFI?wifiRows:url===SAJILO?sajiloRows:url===WEB||url==='https://websurfer.com.np/home_package'?websurferRows:nepaRows)(lines);
  if(!rows.length)return {...result,status:'format-unrecognized'};
  const unique=new Map();
  for(const row of rows){

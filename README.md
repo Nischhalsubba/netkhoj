@@ -3,13 +3,13 @@
 Independent internet service provider comparison platform for Nepal. Early development; not a live price service.
 
 ## Run locally
-Open index.html in a browser or run `python -m http.server 8000` and visit http://localhost:8000. No packages needed. Run `node --test tests/*.cjs`.
+Open index.html in a browser or run `python -m http.server 8000` and visit http://localhost:8000. No runtime packages are needed for archived browsing. Install locked development/server dependencies using `npm ci --ignore-scripts` before running `npm test` and `npm run build`.
 
 ## Features
 Search/filter archived offers by provider, speed, contract term, budget, eligibility and price basis; sort and compare up to four; ownership calculator; ISP directory and source links. 24 providers, 100 archived offer records, 11 providers with documented pricing.
 
 ## Data and safety
-Snapshot 2026-12-03; original verification dates unknown. Official links preserved but not independently refreshed. Unknown prices are not zero. Coverage leads are not address verification. No live rankings or guaranteed checkout totals. Noindex until public data verified. Database migrations applied to the dedicated Neon Free preview database; archived seed and RLS verified. Do not commit credentials or private source links.
+Snapshot 2026-12-03; original verification dates unknown. Official links preserved but not independently refreshed. Unknown prices are not zero. Coverage leads are not address verification. No live rankings or guaranteed checkout totals. Noindex until public data verified. Initial schema/seed applied to the dedicated Neon Free preview database; archived seed and RLS verified. Later migrations 003–006 remain unapplied. Do not commit credentials or private source links.
 
 ## Development
 Read [memory.md](memory.md) and [AGENTS.md](AGENTS.md) first, then update memory.md in every code/config/data change. [Implementation roadmap](docs/implementation-plan.md). Current stack: dependency-free browser MVP. Production proposal: dedicated Neon PostgreSQL and Next.js/TypeScript, with owner-managed Cloudflare hosting. No paid resources provisioned.
@@ -28,7 +28,7 @@ Admin console code: [v0.4 admin handover](docs/admin-handover.md). Runtime confi
 See [monitoring and discovery](docs/monitoring-discovery.md). All sources are disabled until approved; use manual monitoring only. Provider pages and coverage leads are historical, not live verification.
 
 ## Saved comparisons
-[Local saved comparisons and price tracking](docs/saved-comparisons.md). Manual verification only, no account or notifications.
+[Local saved comparisons and price tracking](docs/saved-comparisons.md). Local snapshots plus optional account synchronization and in-app notifications when configured.
 
 ## Connection diagnostics
 [Opt-in bounded connection test](docs/connection-test.md), disabled by default. No hosted speed claims.
@@ -40,7 +40,7 @@ See [monitoring and discovery](docs/monitoring-discovery.md). All sources are di
 [Opt-in notification handover](docs/price-alerts.md). Automatic publication events; manual private inbox refresh, no email/push delivery.
 
 ## Offline candidate extraction
-[Source-specific extraction workflow](docs/source-extraction.md). Four supported snapshot formats; candidate-only output, never automatic publication.
+[Source-specific extraction workflow](docs/source-extraction.md). Seven supported snapshot formats; candidate-only output, never automatic publication.
 
 ## Release preparation
 [Source audit](docs/source-audit-2026-12-04.md) · [Cloudflare preview checklist](docs/cloudflare-release.md). No production deployment or fresh price publication.

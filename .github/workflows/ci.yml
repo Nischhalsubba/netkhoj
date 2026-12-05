@@ -21,7 +21,6 @@ jobs:
       - name: Check server modules
         run: node -e "import('./server/worker.mjs')"
       - name: Run core tests
-        continue-on-error: true
         run: node --test tests/*.cjs
       - name: Build public assets
         run: |

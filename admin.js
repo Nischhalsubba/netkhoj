@@ -1,12 +1,34 @@
 'use strict';
-const $=id=>document.getElementById(id);let offset=0,next=null;const status=s=>$('status').textContent=s;
-async function api(path,data){const r=await fetch('/api/admin/'+path,{method:data?'POST':'GET',credentials:'same-origin',headers:data?{'Content-Type':'application/json','X-NetKhoj-Action':'review'}:{Accept:'application/json'},body:data?JSON.stringify(data):undefined});if(!r.ok)throw Error(r.status===403?'Access denied or not configured.':r.status===503?'Admin database unavailable.':'Request rejected. Check evidence and try again.');return r.json()}
+const $=id=>document.getElementById(id);let offset=0,next=null,accessEpoch=0,authenticated=false,checkingAccess=false;const status=s=>$('status').textContent=s;
+function clearAdminState(){
+ const hadFocus=$('workspace').contains(document.activeElement);
+ accessEpoch++;authenticated=false;offset=0;next=null;
+ $('workspace').hidden=true;$('rows').replaceChildren();$('moderationRows').replaceChildren();
+ $('moderationStatus').textContent='';$('selected').textContent='';$('draft').reset();$('review').reset();
+ $('reviewSection').hidden=true;$('more').hidden=true;$('session').textContent='Not signed in';
+ $('retryAdmin').hidden=false;$('retryAdmin').disabled=false;
+ if(hadFocus)$('retryAdmin').focus();
+}
+async function api(path,data){
+ const epoch=accessEpoch;
+ if(path!=='session'&&!authenticated)throw Error('Access denied or not configured.');
+ const r=await fetch('/api/admin/'+path,{method:data?'POST':'GET',credentials:'same-origin',cache:'no-store',headers:data?{'Content-Type':'application/json','X-NetKhoj-Action':'review'}:{Accept:'application/json'},body:data?JSON.stringify(data):undefined});
+ if(epoch!==accessEpoch)throw Error('Access changed; retry sign-in.');
+ if(r.status===401||r.status===403){clearAdminState();status('Access denied or not configured.');throw Error('Access denied or not configured.')}
+ if(!r.ok)throw Error(r.status===503?'Admin database unavailable.':'Request rejected. Check evidence and try again.');
+ const result=await r.json();
+ if(epoch!==accessEpoch)throw Error('Access changed; retry sign-in.');
+ return result;
+}
+window.NetKhojAdminRequest=api;
 const cell=(tr,v)=>{const td=document.createElement('td');td.textContent=v??'Unavailable';tr.append(td);return td};
 function choose(o){const f=$('review');f.reset();f.elements.seedKey.value=o.seed_key;f.elements.amount.value=o.amount??'';f.elements.source.value=o.source;$('selected').textContent=o.provider+' · '+o.speed+' Mbps · '+o.months+' months · '+o.eligibility+' · '+o.basis;$('reviewSection').hidden=false;f.elements.amount.focus()}
-async function load(){status('Loading review queue…');$('refresh').disabled=true;$('more').disabled=true;try{const d=await api('offers?offset='+offset);const rows=$('rows');rows.replaceChildren();for(const o of d.offers){const tr=document.createElement('tr');cell(tr,o.provider+' / '+o.speed+' Mbps / '+o.variant);cell(tr,o.months);cell(tr,o.amount);cell(tr,o.eligibility+' / '+o.basis);cell(tr,o.status);const td=cell(tr,'');const b=document.createElement('button');b.type='button';b.textContent=o.eligibility==='unspecified'?'Eligibility unknown':'Review';b.disabled=o.eligibility==='unspecified';b.addEventListener('click',()=>choose(o));td.append(b);rows.append(tr)}next=d.nextOffset;$('more').hidden=next===null;status(d.offers.length?d.offers.length+' records loaded.':'No review records on this page.')}catch(e){status(e.message)}finally{$('refresh').disabled=false;$('more').disabled=false}}
+async function load(){status('Loading review queue…');$('refresh').disabled=true;$('more').disabled=true;try{const d=await api('offers?offset='+offset);const rows=$('rows');rows.replaceChildren();for(const o of d.offers){const tr=document.createElement('tr');cell(tr,o.provider+' / '+o.speed+' Mbps / '+o.variant);cell(tr,o.months);cell(tr,o.amount);cell(tr,o.eligibility+' / '+o.basis);cell(tr,o.status);const td=cell(tr,'');const b=document.createElement('button');b.type='button';b.textContent=o.eligibility==='unspecified'?'Eligibility unknown':'Review';b.disabled=o.eligibility==='unspecified';b.addEventListener('click',()=>choose(o));td.append(b);rows.append(tr)}next=d.nextOffset;$('more').hidden=next===null;status(d.offers.length?d.offers.length+' records loaded.':'No review records on this page.');return true}catch(e){if(authenticated)status(e.message);return false}finally{$('refresh').disabled=false;$('more').disabled=false}}
 function formData(form){return Object.fromEntries(new FormData(form))}
-function submit(form,action,transform){form.addEventListener('submit',async e=>{e.preventDefault();const button=form.querySelector('button[type=submit]');button.disabled=true;try{const d=transform(formData(form));await api(action,d);form.reset();$('reviewSection').hidden=true;offset=0;await load();status(action==='drafts'?'Unpublished draft saved.':'Verified revision published.')}catch(e){status(e.message)}finally{button.disabled=false}})}
+function submit(form,action,transform){form.addEventListener('submit',async e=>{e.preventDefault();const button=form.querySelector('button[type=submit]');button.disabled=true;try{const d=transform(formData(form));await api(action,d);form.reset();$('reviewSection').hidden=true;offset=0;if(await load())status(action==='drafts'?'Unpublished draft saved.':'Verified revision published.')}catch(e){if(authenticated)status(e.message)}finally{button.disabled=false}})}
 submit($('draft'),'drafts',d=>({...d,speed:Number(d.speed),months:Number(d.months),amount:d.amount===''?null:Number(d.amount)}));
 submit($('review'),'publish',d=>({...d,amount:Number(d.amount),verifiedAt:new Date(d.verifiedAt).toISOString(),expiresAt:d.expiresAt?new Date(d.expiresAt).toISOString():null,confirmed:d.confirmed==='on'}));
 $('refresh').onclick=()=>{offset=0;load()};$('more').onclick=()=>{if(next!==null){offset=next;load()}};$('cancel').onclick=()=>{$('reviewSection').hidden=true;$('refresh').focus()};
-(async()=>{try{const session=await api('session');$('session').textContent=session.email;$('workspace').hidden=false;await load()}catch(e){status(e.message);$('session').textContent='Not signed in'}})();
+async function startAdmin(){if(checkingAccess)return;checkingAccess=true;const retryFocused=document.activeElement===$('retryAdmin');$('retryAdmin').disabled=true;try{const session=await api('session');authenticated=true;$('session').textContent=session.email;$('workspace').hidden=false;$('retryAdmin').hidden=true;const loaded=await load();if(loaded&&retryFocused)$('refresh').focus()}catch(e){clearAdminState();status(e.message)}finally{checkingAccess=false;$('retryAdmin').disabled=false}}
+$('retryAdmin').onclick=startAdmin;
+startAdmin();
