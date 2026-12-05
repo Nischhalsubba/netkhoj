@@ -12,3 +12,6 @@ Open gates: live pricing and complete active licence reconciliation, provider-au
 
 ## v0.13 targeted regressions
 Add mixed-audience signed JWT rejection for both admin and customer endpoints and deny explicit cross-site moderation mutations before database invocation. Fixture tests use local signing keys, not the production identity service. Six offline extractors; no new verified data. Pending exact-head CI at this entry.
+
+## Authenticated account fixture
+Loopback Chromium uses the real account handler, with simulated identity and a narrowly scoped storage-query fixture. The test exercises skip-link keyboard navigation, axe, 390px bounds, consent, review submission, and 403 session expiry. The first run caught stale private UI state; the denial handler now clears the cloud snapshot, notifications and unsent review form, hides the workspace, and provides retry. Live identity, manual assistive technology and hosted QA are still required.
