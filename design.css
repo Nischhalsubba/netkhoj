@@ -23,3 +23,15 @@ main{padding-top:14px}.page-title h1{font-size:25px}.page-title>.text-link{margi
 .plan{padding-block:12px}.mobile-label{position:static;width:auto;height:auto;margin:0 0 3px;overflow:visible;clip:auto;white-space:normal}
 .plan-terms .mobile-label{display:block!important;position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
 }
+
+/* At wide viewports show all five plan fields on one row; tablet keeps search first. */
+@media(min-width:1101px){
+.filter-rail .plan-filters{grid-template-columns:repeat(5,minmax(0,1fr))}
+.filter-rail .catalog-control{margin:2px 0 10px}
+.filter-rail .advanced-filters>summary{min-height:32px;padding:5px 0}
+}
+@media(min-width:761px) and (max-width:1000px){
+.filter-rail:has(.advanced-filters:not([open])){grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:end}
+.filter-rail:has(.advanced-filters:not([open])) .advanced-filters>summary{min-height:44px;padding:11px 0}
+.filter-rail .plan-filters{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
