@@ -205,3 +205,6 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-05 — v0.13.1 merge verification
 - Exact-head CI 47359084059 at 9baa3e76fc4a94e1c6df299ca03663d333000daf: 98/98 unit/API tests and 6/6 browser tests, including authenticated account session-expiry regression, PostgreSQL, locked install, deterministic 51-file build and packaging all passed. PR #17 squash-merged at a54a51e6488fea832488d3082ae59ef13fc88759. Read-back confirms main package version 0.13.1. Audited PRs #1–17: 16 merged, #3 closed without merge (superseded), zero open PRs. Preview artifact 15853936202 from passing PR head expires 2026-12-11. Main post-merge CI to be checked separately. Live identity and manual screen-reader/hosted testing remain pending. No deployment, paid resources, live migration or price changes.
+
+### 2026-12-05 — admin privacy and Websurfer evidence
+- Test-first contracts: deny cross-site admin writes, parse only consistent positive Websurfer activation totals, clear private queue/form data on moderation access denial and retry via fresh session. CI pending. Websurfer retrieved page contains zero placeholders and contradictory values; no retail data imported. No live changes.
