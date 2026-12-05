@@ -24,5 +24,6 @@ if(typeof document!=='undefined'&&document.getElementById('providerCatalog')){
  function save(){try{sessionStorage.setItem(key,JSON.stringify([...selected]))}catch{}render()}
  for(const b of buttons)b.addEventListener('click',()=>{const id=b.dataset.offerId;if(!valid.has(id))return;if(selected.has(id))selected.delete(id);else selected.add(id);save()});
  document.getElementById('providerClear').addEventListener('click',()=>{selected.clear();save();(buttons[0]||catalog.querySelector('a'))?.focus()});
+ const information=document.querySelector('.provider-information'),compact=matchMedia('(max-width:760px)');if(information){information.open=!compact.matches;compact.addEventListener('change',e=>{information.open=!e.matches})}
  restore();render();window.addEventListener('pageshow',e=>{if(e.persisted){restore();render()}})
 }
