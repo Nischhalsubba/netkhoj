@@ -19,7 +19,7 @@ export async function handleAdmin(request,identity,query){
  if(!expected)return json({error:'Not found'},404);
  if(request.method!==expected)return json({error:'Method not allowed'},405,{Allow:expected});
  if(typeof query!=='function')return json({error:'Admin database unavailable'},503);
- if(expected==='POST'&&(request.headers.get('origin')!==url.origin||request.headers.get('x-netkhoj-action')!=='review'))return json({error:'Cross-origin action denied'},403);
+ if(expected==='POST'&&(request.headers.get('origin')!==url.origin||request.headers.get('x-netkhoj-action')!=='review'||request.headers.get('sec-fetch-site')==='cross-site'))return json({error:'Cross-origin action denied'},403);
  try{
   if(expected==='GET'){
    const v=url.searchParams.get('offset')||'0',offset=/^\d+$/.test(v)?Math.min(10000,Number(v)):0;

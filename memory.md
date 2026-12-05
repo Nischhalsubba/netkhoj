@@ -1,6 +1,6 @@
 # NetKhoj — Project memory
 
-Last updated: 2026-12-04 (Asia/Kathmandu)
+Last updated: 2026-12-05 (Asia/Kathmandu)
 Repository: Nischhalsubba/netkhoj | main | public (owner approved)
 
 ## Resume here
@@ -42,7 +42,7 @@ Independent Nepal residential ISP comparison platform. Free discovery; transpare
 - [x] Commit genuine registry lockfile, use npm ci, verify deterministic asset rebuild and generate downloadable Cloudflare preview artifact.
 - [ ] Hosted Worker end-to-end QA and branch protection configuration. No automatic hosting changes.
 - [x] Implement historical area coverage discovery, static ISP profile pages, source-monitoring code and manual workflow; v0.5 merged, 44 tests and build passed.
-- [x] Offline candidate extraction for Nepal Telecom, CGNet, WorldLink, WiFi Nepal, SajiloNet and NepaLink; source fingerprint review CLI, exact renewal matching and preview-safe metadata.
+- [x] Offline candidate extraction for Nepal Telecom, CGNet, WorldLink, WiFi Nepal, SajiloNet, NepaLink and Websurfer (candidate-only); source fingerprint review CLI, exact renewal matching and preview-safe metadata.
 - [ ] Approve eligible sources, establish reviewed baselines, validate live source formats and expand remaining ISP adapters. No automatic schedule or live provider fetching enabled.
 - [x] Device-local saved comparisons and manual exact-plan verified price tracking; v0.6 merged.
 - [x] Opt-in bounded connection diagnostics (disabled by default) implemented and tested; v0.7 merged.
@@ -201,7 +201,11 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - Figma read-back: 37 screen frames (11 per device plus four illustrative states), 3 component sets/12 variants nonoverlapping, 304 stored valid navigation actions, six flow starts, zero screen overlaps and zero visible descendant overflow. Tablet calculator screenshot checked. No actual player playback; full interactive states and complete component inventory remain partial.
 
 ### 2026-12-05 — v0.13.1 merge verification
-- Exact-head CI 47359084059 at 9baa3e76fc4a94e1c6df299ca03663d333000daf: 98/98 unit/API tests and 6/6 browser tests, including authenticated account session-expiry regression, PostgreSQL, locked install, deterministic 51-file build and packaging all passed. PR #17 squash-merged at a54a51e6488fea832488d3082ae59ef13fc88759. Read-back confirms main package version 0.13.1. Audited PRs #1–17: 16 merged, closed without merge: #3, no open PRs. Superseded branches preserved. Main post-merge CI to be checked separately; live identity and manual screen-reader/hosted testing remain pending. No deployment, paid resources, live migration or price changes.
+- Exact-head CI 47359084059 at 9baa3e76fc4a94e1c6df299ca03663d333000daf: 98/98 unit/API tests and 6/6 browser tests, including authenticated account session-expiry regression, PostgreSQL, locked install, deterministic 51-file build and packaging all passed. PR #17 squash-merged at a54a51e6488fea832488d3082ae59ef13fc88759. Read-back confirms main package version 0.13.1. Audited PRs #1–17: 16 merged, #3 closed without merge (superseded), zero open PRs. Preview artifact 15853936202 from passing PR head expires 2026-12-11. Post-merge main CI 47466066534 passed both jobs. Live identity and manual screen-reader/hosted testing remain pending. No deployment, paid resources, live migration or price changes.
 
-### 2026-12-05 — v0.13.1 merge verification
-- Exact-head CI 47359084059 at 9baa3e76fc4a94e1c6df299ca03663d333000daf: 98/98 unit/API tests and 6/6 browser tests, including authenticated account session-expiry regression, PostgreSQL, locked install, deterministic 51-file build and packaging all passed. PR #17 squash-merged at a54a51e6488fea832488d3082ae59ef13fc88759. Read-back confirms main package version 0.13.1. Audited PRs #1–17: 16 merged, #3 closed without merge (superseded), zero open PRs. Preview artifact 15853936202 from passing PR head expires 2026-12-11. Main post-merge CI to be checked separately. Live identity and manual screen-reader/hosted testing remain pending. No deployment, paid resources, live migration or price changes.
+### 2026-12-05 — admin privacy and Websurfer evidence
+- Test-first contracts: deny cross-site admin writes, parse only consistent positive Websurfer activation totals, clear private queue/form data on moderation access denial and retry via fresh session. CI pending. Websurfer retrieved page contains zero placeholders and contradictory values; no retail data imported. No live changes.
+
+- Red CI 47467399366: 99/101 unit tests, Websurfer unsupported and cross-site admin draft accepted (201). Temporarily continue the core step ONLY on this unmerged red-test branch to observe the browser failure. Restore mandatory gates before any merge.
+
+- Red browser CI 47467492216: moderation 403 left workspace visible (timeout); existing browser tests passed, PostgreSQL passed. v0.14: shared admin request handling clears both queues, identity and unsent forms on 401/403, rejects stale request generations, offers retry; explicit cross-site admin writes rejected. Added seventh offline Websurfer adapter, rejects zero/mismatched totals, no price import. Restored mandatory core test gate. Reconciled duplicate v0.13.1 log, README and source docs. Figma added Form field and Feedback sets, eight new variants (20 total across five sets); further visual/state audit pending. CI pending; no live resource changes.
