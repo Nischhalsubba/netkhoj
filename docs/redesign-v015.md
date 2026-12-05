@@ -10,3 +10,5 @@ Ink #172b29, muted #4d625e, accent #006747, canvas #f5f7f4, border #d7dfda, surf
 
 ## Verification
 Preserve comparison/filter/share/saved/calculator/coverage/diagnostics functionality; run existing cross-browser, authenticated and axe regression suite. Additional layout assertions cover desktop rail, mobile stacked flow, visible source/price basis and utility navigation. Figma source remains separately tracked until visual alignment and actual playback are verified.
+
+Mobile refinement: provider search remains visible; advanced filters are a native disclosure, collapsed on small screens and open on larger widths. Browser tests now assert opening, closing and responsive restoration in all three engines. CI emits two synthetic public-catalog viewport screenshots for visual review, with no identity or private data.

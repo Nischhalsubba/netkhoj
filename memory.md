@@ -217,3 +217,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-05 — v0.15 visual redesign
 - Owner rejected previous visual quality. Audited existing discovery Figma screenshot and code. Redesigned core discovery layout, native utility navigation, research summary, filter rail, grouped price/evidence card anatomy, comparison tray and secondary-page style foundations; eliminated competing inline stylesheet. Existing feature IDs, data, security, noindex and provider uncertainty retained. No external assets/dependencies or live changes. v0.15 exact-head CI pending; Figma alignment tracked separately. See docs/redesign-v015.md.
+
+- Initial redesign CI 47468584399 passed 101 unit/API, 7 browser, PostgreSQL and reproducible build. Figma discovery reflow revealed excessive mobile filter height; added native responsive advanced-filter disclosure with always-visible provider search, three-engine behavior assertions and public archive viewport screenshot capture. New exact-head checks pending; no deployment or data changes.
