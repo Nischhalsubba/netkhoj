@@ -36,6 +36,13 @@ jobs:
         run: npx playwright install --with-deps chromium firefox webkit
       - name: Browser smoke tests
         run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: netkhoj-v017-visual-qa
+          path: qa-renders/
+          if-no-files-found: warn
+          retention-days: 7
       - name: Verify deterministic public assets
         run: |
           find dist -type f -print0 | sort -z | xargs -0 sha256sum > /tmp/netkhoj-assets.sha256
