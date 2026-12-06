@@ -1,12 +1,12 @@
 # NetKhoj
 
-Independent internet service provider comparison platform for Nepal. Early development; not a live price service.
+Independent internet service provider comparison platform for Nepal. v0.17 preview candidate, not a released or live price service.
 
 ## Run locally
 Open index.html in a browser or run `python -m http.server 8000` and visit http://localhost:8000. No runtime packages are needed for archived browsing. Install locked development/server dependencies using `npm ci --ignore-scripts` before running `npm test` and `npm run build`.
 
 ## Features
-Search/filter archived offers by provider, speed, contract term, budget, eligibility and price basis; sort and compare up to four; ownership calculator; ISP directory and source links. 24 providers, 100 archived offer records, 11 providers with documented pricing.
+Search/filter archived offers by provider, speed, contract term, budget, eligibility and price basis; group by provider, speed or price basis/band; select multiple durations and compare any documented package; account-compatible saved snapshots remain limited to four offers; ownership calculator; ISP directory and source links. 24 providers, 100 archived offer records, 11 providers with documented pricing.
 
 ## Data and safety
 Snapshot 2026-12-03; original verification dates unknown. Official links preserved but not independently refreshed. Unknown prices are not zero. Coverage leads are not address verification. No live rankings or guaranteed checkout totals. Noindex until public data verified. Initial schema/seed applied to the dedicated Neon Free preview database; archived seed and RLS verified. Later migrations 003–006 remain unapplied. Do not commit credentials or private source links.
@@ -40,10 +40,13 @@ See [monitoring and discovery](docs/monitoring-discovery.md). All sources are di
 [Opt-in notification handover](docs/price-alerts.md). Automatic publication events; manual private inbox refresh, no email/push delivery.
 
 ## Offline candidate extraction
-[Source-specific extraction workflow](docs/source-extraction.md). Seven supported snapshot formats; candidate-only output, never automatic publication.
+[Source-specific extraction workflow](docs/source-extraction.md). Eight supported snapshot formats; candidate-only output, never automatic publication.
 
 ## Release preparation
 [Source audit](docs/source-audit-2026-12-04.md) · [Cloudflare preview checklist](docs/cloudflare-release.md). No production deployment or fresh price publication.
 
 ## Preview verification
 See [release security audit](docs/preview-audit.md) and [source recheck](docs/source-recheck-2026-12-04.md). CI creates a downloadable preview archive. No deployment performed.
+
+## v0.17 acceptance
+See [preview acceptance checklist](docs/v017-acceptance.md). The branch version is a candidate; owner approval, actual assistive-technology testing, branding clearance and hosted readiness remain separate gates.

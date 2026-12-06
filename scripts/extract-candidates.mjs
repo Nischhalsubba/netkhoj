@@ -144,13 +144,38 @@ function websurferRows(lines){
  }
  return rows;
 }
+// Classic Tech detail pages state a monthly rate but not a reliable term total.
+// Restrict to inspected residential detail routes; do not infer billing or checkout cost.
+function classicSource(url){
+ try{const u=new URL(url);if(u.origin!=='https://classic.com.np'||u.username||u.password||u.search||u.hash)return null;
+ const path=decodeURIComponent(u.pathname).replace(/\/$/,'');
+ const known={'/छिटो-125mbps-12-months':[125,12],'/residential-internet/छिटो-125mbps-12-months':[125,12],'/residential-internet/तिब्र-200mbps-12-months':[200,12]};
+ return known[path]||null;
+ }catch{return null}
+}
+function classicRows(lines,expected){
+ const start=lines.findIndex(l=>/^Plan Charges$/i.test(l));
+ const end=lines.findIndex((l,i)=>i>start&&/^One Time Setup Charges$/i.test(l));
+ const terms=lines.findIndex((l,i)=>i>end&&/^Terms and Conditions$/i.test(l));
+ if(start<0||end<0||terms<0||!lines.slice(terms+1,terms+8).some(l=>/^(?:\d+\.\s*)?Above mentioned internet price is exclusive of 13% VAT\.?$/i.test(l)))return [];
+ const fields=lines.slice(start+1,end);
+ const collect=(pattern)=>fields.map((l,i)=>({match:pattern.exec(l),line:start+i+2})).filter(x=>x.match);
+ const speeds=collect(/^Plan Speed\s*(?:\|\s*)?(\d{1,5})\s*Mbps$/i);
+ const durations=collect(/^Subscription\s*(?:\|\s*)?(\d{1,3})\s*Months?$/i);
+ const prices=collect(/^Plan Price\s*(?:\|\s*)?Rs\.\s*([\d,.]+)\s*\/\s*month$/i);
+ if(speeds.length!==1||durations.length!==1||prices.length!==1)return [];
+ const speed=Number(speeds[0].match[1]),months=Number(durations[0].match[1]),monthly=amount(prices[0].match[1]);
+ if(speed!==expected[0]||months!==expected[1]||monthly===null||monthly<=0)return [];
+ return [{provider:'Classic Tech',speed,months,amount:null,advertisedMonthlyRate:monthly,variant:'Residential Internet',eligibility:'unspecified',taxBasis:'VAT excluded',basis:null,evidenceLine:prices[0].line}];
+}
 export function extractCandidates({url,text,observedAt}={}){
  const result={source:url??null,observedAt:observedAt??null,contentHash:null,status:'invalid-input',candidates:[]};
  if(typeof text!=='string'||!text.trim()||Buffer.byteLength(text)>MAX_BYTES||typeof observedAt!=='string'||!Number.isFinite(Date.parse(observedAt)))return result;
  result.contentHash=createHash('sha256').update(text).digest('hex');
- if(url!==NT&&url!==CG&&url!==WL&&url!==WIFI&&url!==SAJILO&&url!==NEPA&&url!==WEB&&url!=='https://websurfer.com.np/home_package'&&url!=='https://nepalink.com.np/plans.html')return {...result,status:'unsupported-source'};
+ const classic=classicSource(url);
+ if(!classic&&url!==NT&&url!==CG&&url!==WL&&url!==WIFI&&url!==SAJILO&&url!==NEPA&&url!==WEB&&url!=='https://websurfer.com.np/home_package'&&url!=='https://nepalink.com.np/plans.html')return {...result,status:'unsupported-source'};
  const lines=text.split(/\r?\n/).map(l=>norm(l).replace(/^#{1,6}\s+/,''));
- const rows=(url===NT?ntRows:url===CG?cgRows:url===WL?worldlinkRows:url===WIFI?wifiRows:url===SAJILO?sajiloRows:url===WEB||url==='https://websurfer.com.np/home_package'?websurferRows:nepaRows)(lines);
+ const rows=classic?classicRows(lines,classic):(url===NT?ntRows:url===CG?cgRows:url===WL?worldlinkRows:url===WIFI?wifiRows:url===SAJILO?sajiloRows:url===WEB||url==='https://websurfer.com.np/home_package'?websurferRows:nepaRows)(lines);
  if(!rows.length)return {...result,status:'format-unrecognized'};
  const unique=new Map();
  for(const row of rows){

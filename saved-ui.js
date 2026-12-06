@@ -7,7 +7,7 @@
  function persist(next){if(!storageOK)return false;try{localStorage.setItem(key,JSON.stringify(next));entries=next;return true}catch{status.textContent='Could not save changes in this browser.';return false}}
  const labels={decreased:'Verified price decreased',increased:'Verified price increased',unchanged:'Verified price unchanged','historical-reference':'Historical reference only','not-listed':'No comparable verified offer',ambiguous:'Multiple matching offers; review manually',unavailable:'Verified catalog unavailable'};
  function render(){
-  list.replaceChildren();if(!entries.length){list.append(el('p','No saved comparisons yet. Select up to four offers, name the comparison and save it.'));return}
+  list.replaceChildren();if(!entries.length){list.append(el('p','No saved comparisons yet. Select one to four offers for an account-compatible saved snapshot, name it and save it.'));return}
   for(const entry of entries){
    const card=el('article');card.className='saved-card';const h=el('h3',entry.name);card.append(h,el('p',(entry.mode==='archive'?'Archived reference':'Verified snapshot')+' · Saved '+new Date(entry.savedAt).toLocaleDateString()));
    const rows=el('ul');for(const offer of entry.offers){const line=el('li');line.append(el('span',offer.isp+' · '+offer.speed+' Mbps · '+offer.months+' months · '+offer.eligibility+' · '+offer.basis+' — '+money(offer.price)));
