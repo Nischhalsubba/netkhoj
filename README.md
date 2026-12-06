@@ -1,6 +1,6 @@
 # NetKhoj
 
-Independent internet service provider comparison platform for Nepal. v0.17 preview candidate, not a released or live price service.
+Independent internet service provider comparison platform for Nepal. v0.18 comparison-first preview candidate, not a released or live price service.
 
 ## Run locally
 Open index.html in a browser or run `python -m http.server 8000` and visit http://localhost:8000. No runtime packages are needed for archived browsing. Install locked development/server dependencies using `npm ci --ignore-scripts` before running `npm test` and `npm run build`.
