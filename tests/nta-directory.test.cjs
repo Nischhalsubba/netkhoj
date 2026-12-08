@@ -25,3 +25,13 @@ test('expiry notice is licence-specific and stays outside catalog',()=>{
  assert.equal(notice.event,'expired');
  assert.equal(d.providers.some(p=>p.name==='Infocom Pvt. Ltd.'),false);
 });
+
+test('official cancellation evidence and newer quoted packages are rendered separately without promoting unverified offers',async()=>{
+ const {additionalEvidence}=await import('../scripts/discovery.mjs'),e=require('../research/isp-evidence.json');
+ assert.equal(e.cancellations.length,9);assert.equal(new Set(e.cancellations.map(x=>x.source)).size,9);
+ assert.equal(e.cancellations.find(x=>x.brand==='Nepal Wireless').effectiveDate,'2081/11/19 BS');
+ assert.equal(e.cancellations.find(x=>x.brand==='Dolfin Net Communication Pvt. Ltd.').license,'Fi. Ja. 1-166');
+ assert.ok(e.cancellations.every(x=>x.currentValidity===null));
+ assert.equal(e.newerPricingObservations.length,5);assert.ok(e.newerPricingObservations.every(x=>x.taxInclusive===true&&x.eligibility==='new'&&x.validUntil===null&&x.installation===null&&x.renewal===null&&x.fup===null));
+ const html=additionalEvidence(e);assert.equal((html.match(/<cds-table-row>/g)||[]).length,14);assert.ok(html.includes('Not verified checkout quotations'));assert.ok(html.includes('6,620'));assert.equal(d.offers.length,100);
+});
