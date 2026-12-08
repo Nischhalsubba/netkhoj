@@ -1,7 +1,7 @@
 'use strict';const $=id=>document.getElementById(id), archive=window.DATA,C=window.NetKhoj,selected=new Set(), money=n=>n==null?'NA':'Rs. '+n.toLocaleString('en-NP',{maximumFractionDigits:2,minimumFractionDigits:0});let D=archive,mode='archive';const esc=s=>String(s??'Unknown').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const readNumber=id=>$(id).value.trim()===''?null:Number($(id).value);let pageIndex=0;const PAGE_SIZE=25;
 
 let highlighted=false;
-const mark=name=>'<span class="provider-mark" aria-hidden="true">'+esc(name.trim().split(/\s+/).length>1?name.trim().split(/\s+/).map(s=>s[0]).join('').slice(0,3).toUpperCase():name.slice(0,3).toUpperCase())+'</span>';
+const mark=name=>window.NetKhojDiscovery.providerMark(name);
 const selectedTerms=()=>$('months').value==='0'?null:$('months').value==='none'?[]:$('months').value.split(',').map(Number);
 function updateDurationSummary(){const active=selectedTerms();$('durationPicker').textContent=active===null?'All durations':active.length?active.length+' selected: '+active.join(', ')+' mo':'No durations';}
 function durationOptions(){const terms=[...new Set(D.offers.map(o=>o.months).filter(n=>Number.isInteger(n)&&n>0))].sort((a,b)=>a-b),active=selectedTerms();$('durationOptions').innerHTML=terms.map(n=>'<label class="duration-chip"><input type="checkbox" value="'+n+'" '+(active===null||active.includes(n)?'checked':'')+' aria-label="'+n+' '+(n===1?'month':'months')+'"><span class="duration-value">'+n+'m</span><span class="duration-state" aria-hidden="true">'+(active===null||active.includes(n)?'On':'Off')+'</span></label>').join('');updateDurationSummary();}
@@ -38,7 +38,7 @@ function safeURL(value){try{const u=new URL(value);return ['https:','http:'].inc
 let generation=0;
 async function loadMode(next,search=''){
  const token=++generation;const remembered=(()=>{try{return sessionStorage.getItem('netkhoj.selection.'+next)}catch{return null}})();pageIndex=0;mode=next;$('mode').value=next;selected.clear();
- if(next==='archive'){D=archive;$('dataNotice').textContent='Archived · 3 Dec 2026 · not live quotations · confirm taxes, fees and eligibility. Neutral ISP initials.';$('liveStatus').textContent='Archived research';$('liveStatus').hidden=true;}
+ if(next==='archive'){D=archive;$('dataNotice').textContent='Archived · 3 Dec 2026 · not live quotations · confirm taxes, fees and eligibility. Provider marks identify providers only; no affiliation implied.';$('liveStatus').textContent='Archived research';$('liveStatus').hidden=true;}
  else{
  D={providers:[],offers:[]};durationOptions();$('liveStatus').hidden=false;$('dataNotice').textContent='Verified catalog: only approved and currently effective offers. Coverage leads are not address confirmation.';$('liveStatus').textContent='Loading verified catalog…';updateDirectory();render();
  try{let offset=0,pages=0;const offers=[],providers=new Map();do{const response=await fetch('/api/catalog?limit=100&offset='+offset,{headers:{Accept:'application/json'}});if(!response.ok)throw Error('Catalog unavailable');const result=await response.json();if(result.source!=='verified'||!Array.isArray(result.offers)||!Array.isArray(result.providers))throw Error('Invalid catalog');offers.push(...result.offers);result.providers.forEach(p=>providers.set(p.name,p));offset=result.nextOffset;if(++pages>=20&&offset!==null)throw Error('Catalog page limit');}while(offset!==null);

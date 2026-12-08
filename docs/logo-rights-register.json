@@ -14,7 +14,13 @@
       "permittedUses": null,
       "validUntil": null,
       "publicMark": "neutral-initials",
-      "policyLead": "https://www.ntc.net.np/post/important-notice-about-logo"
+      "policyLead": "https://www.ntc.net.np/post/important-notice-about-logo",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://www.ntc.net.np/post/important-notice-about-logo",
+        "finding": "Official notice requests prior written consent; retain neutral mark."
+      }
     },
     {
       "provider": "WorldLink",
@@ -28,7 +34,14 @@
       "permittedUses": null,
       "validUntil": null,
       "publicMark": "neutral-initials",
-      "policyLead": "https://worldlink.com.np/a-fresh-identity-worldlink-new-logo/"
+      "policyLead": "https://worldlink.com.np/a-fresh-identity-worldlink-new-logo/",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://worldlink.com.np/a-fresh-identity-worldlink-new-logo/",
+        "finding": "Official post dated 2026-08-06 documents refreshed identity unveiled after March 2025 milestone; historical 2020 Commons logo not accepted as current.",
+        "secondary": "https://commons.wikimedia.org/wiki/File:Worldlink_Logo.svg"
+      }
     },
     {
       "provider": "Vianet",
@@ -42,7 +55,14 @@
       "permittedUses": null,
       "validUntil": null,
       "publicMark": "neutral-initials",
-      "policyLead": "https://www.vianet.com.np/logos/"
+      "policyLead": "https://www.vianet.com.np/logos/",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://www.vianet.com.np/logos/",
+        "finding": "Official brand-assets page lists logo sizes and PDF; public availability does not establish the required reuse scope. Direct image retrieval unavailable.",
+        "secondary": "https://commons.wikimedia.org/wiki/File:Vianetlogo.png"
+      }
     },
     {
       "provider": "DishHome",
@@ -55,7 +75,14 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://commons.wikimedia.org/wiki/File:DishHome_Logo.svg",
+        "finding": "Commons index marks a 2020 logo as public domain for copyright; current identity and trademark scope unverified.",
+        "secondary": "https://dishhome.com.np/pages/termsandcondition"
+      }
     },
     {
       "provider": "Classic Tech",
@@ -68,7 +95,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://classic.com.np/residential",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "Subisu",
@@ -81,7 +114,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://commons.wikimedia.org/wiki/File:Subisu_Logo.svg",
+        "finding": "Commons index marks a 2020 logo as public domain for copyright; full source and current identity/mark-use terms not verified."
+      }
     },
     {
       "provider": "Websurfer",
@@ -94,7 +133,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://websurfer.com.np/home_package",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "WiFi Nepal",
@@ -107,7 +152,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://wifinepal.com.np/plan/",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "TechMinds",
@@ -120,7 +171,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://www.techminds.com.np/",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "CGNet",
@@ -133,7 +190,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://cgnet.com.np/wifi-six",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "Sajilo Net",
@@ -146,7 +209,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://sajilonet.com.np/packages",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "Fiberworld",
@@ -159,7 +228,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://fiberworld.net.np/",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "Broadlink",
@@ -172,7 +247,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://broadlink.com.np/broad-fiber/",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "Konnect Nepal",
@@ -185,7 +266,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://konnectnepal.com/home-plans/",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "Everest Wireless",
@@ -198,7 +285,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://ewnet.com.np/packages",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "Arrownet",
@@ -211,7 +304,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://arrownet.com.np/tariff",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "Pokhara Internet",
@@ -224,7 +323,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://pokharainternet.com.np/resident/",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "SmartLink",
@@ -237,7 +342,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://smartlinkisp.com.np/",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "Firstlink",
@@ -250,7 +361,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://firstlink.net.np/",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "Chitrawan Unique Net",
@@ -263,7 +380,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://chitrawanunique.net.np/plans",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "Alisha Link",
@@ -276,7 +399,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://alishalink.com.np/",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "NepaLink",
@@ -289,7 +418,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://nepalink.com.np/plans.html",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "Next Geekers",
@@ -302,7 +437,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://www.nextgeekers.com.np/plans",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     },
     {
       "provider": "iZone",
@@ -315,7 +456,13 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials"
+      "publicMark": "neutral-initials",
+      "localAsset": null,
+      "assetSha256": null,
+      "sourceReview": {
+        "source": "https://izone.net.np/",
+        "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
+      }
     }
   ]
 }

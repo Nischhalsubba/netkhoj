@@ -43,3 +43,16 @@ test('Figma filter and tools surfaces preserve selected offers and keyboard acce
  await page.locator('.utility-nav summary').click();await page.getByRole('heading',{name:'More tools',exact:true}).waitFor();await page.getByRole('button',{name:'Back to plans',exact:true}).click();assert.equal(await page.locator('.utility-nav').evaluate(e=>e.open),false);
  await page.goto(base+'/providers/');assert.equal(await page.locator('header nav a').count(),1);assert.equal(await page.locator('.isp-row').count(),24);
 }));
+
+test('provider logo renderer uses local images with working error fallback',{timeout:60000},async()=>withBrowser(async(page,base)=>{
+ const pixel=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aR1sAAAAASUVORK5CYII=','base64');
+ await page.route('**/assets/logos/alisha-link.png',route=>route.fulfill({status:200,contentType:'image/png',body:pixel}));
+ await page.route('**/assets/logos/broadlink.png',route=>route.fulfill({status:404,body:'not found'}));
+ await page.goto(base+'/?selected=o086#plans');await page.locator('#cards article').first().waitFor();
+ await page.evaluate(()=>{globalThis.NetKhojLogoAssets={'Alisha Link':'/assets/logos/alisha-link.png','Broadlink':'/assets/logos/broadlink.png'};document.querySelector('#query').dispatchEvent(new Event('input',{bubbles:true}))});
+ const success=page.locator('#cards img[src="/assets/logos/alisha-link.png"]').first(),failure=page.locator('#cards img[src="/assets/logos/broadlink.png"]').first();
+ await success.waitFor({state:'visible'});await page.waitForFunction(()=>{const i=document.querySelector('#cards img[src="/assets/logos/alisha-link.png"]');return i?.complete&&i.naturalWidth>0});
+ await page.waitForFunction(()=>document.querySelector('#cards img[src="/assets/logos/broadlink.png"]')?.hidden===true);
+ assert.equal(await failure.locator('..').locator('.provider-initials').isVisible(),true);assert.equal(await success.getAttribute('alt'),'');
+ await page.locator('#tray a[href="#compare"]').click();assert.equal(await page.locator('#comparison img[src="/assets/logos/alisha-link.png"]').count(),1);
+}));
