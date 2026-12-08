@@ -1,4 +1,5 @@
 import {createHash} from 'node:crypto';
+import {VIANET_SOURCE,vianetRows} from './vianet-candidates.mjs';
 import {open,writeFile,mkdir} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -173,9 +174,9 @@ export function extractCandidates({url,text,observedAt}={}){
  if(typeof text!=='string'||!text.trim()||Buffer.byteLength(text)>MAX_BYTES||typeof observedAt!=='string'||!Number.isFinite(Date.parse(observedAt)))return result;
  result.contentHash=createHash('sha256').update(text).digest('hex');
  const classic=classicSource(url);
- if(!classic&&url!==NT&&url!==CG&&url!==WL&&url!==WIFI&&url!==SAJILO&&url!==NEPA&&url!==WEB&&url!=='https://websurfer.com.np/home_package'&&url!=='https://nepalink.com.np/plans.html')return {...result,status:'unsupported-source'};
+ if(!classic&&url!==VIANET_SOURCE&&url!==NT&&url!==CG&&url!==WL&&url!==WIFI&&url!==SAJILO&&url!==NEPA&&url!==WEB&&url!=='https://websurfer.com.np/home_package'&&url!=='https://nepalink.com.np/plans.html')return {...result,status:'unsupported-source'};
  const lines=text.split(/\r?\n/).map(l=>norm(l).replace(/^#{1,6}\s+/,''));
- const rows=classic?classicRows(lines,classic):(url===NT?ntRows:url===CG?cgRows:url===WL?worldlinkRows:url===WIFI?wifiRows:url===SAJILO?sajiloRows:url===WEB||url==='https://websurfer.com.np/home_package'?websurferRows:nepaRows)(lines);
+ const rows=url===VIANET_SOURCE?vianetRows(lines):classic?classicRows(lines,classic):(url===NT?ntRows:url===CG?cgRows:url===WL?worldlinkRows:url===WIFI?wifiRows:url===SAJILO?sajiloRows:url===WEB||url==='https://websurfer.com.np/home_package'?websurferRows:nepaRows)(lines);
  if(!rows.length)return {...result,status:'format-unrecognized'};
  const unique=new Map();
  for(const row of rows){
