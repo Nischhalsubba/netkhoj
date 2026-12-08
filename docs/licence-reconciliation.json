@@ -2,7 +2,7 @@
   "reviewedOn": "2026-12-08",
   "source": "https://nta.gov.np/license",
   "registerReportedInternetWithEmail": 103,
-  "scope": "Name match in retrieved register; not proof of active residential service, renewal, or absence of cancellation. No public directory expansion.",
+  "scope": "NTA directory name snapshot: 103 Internet with Email entries; one separate Rural ISP record. Listings and archived-brand matches do not establish current licence validity, active residential service, coverage or retail price. Historical events are licence-specific.",
   "providers": [
     {
       "provider": "Nepal Telecom",
@@ -888,6 +888,31 @@
       "archivedBrand": null,
       "activeResidentialVerified": false,
       "licenceValidityVerified": false
+    }
+  ],
+  "registerReportedRuralISP": 1,
+  "ruralRegisterNames": [
+    {
+      "name": "Everest Link Pvt. Ltd.",
+      "licenceNumber": "Rural Internet-09",
+      "issuedDateAD": "2015-01-27",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false,
+      "source": "https://nta.gov.np/license",
+      "note": "Separate from Everest Wireless Network Pvt. Ltd.; do not infer shared identity or address coverage."
+    }
+  ],
+  "historicalExpiryNotices": [
+    {
+      "name": "Infocom Pvt. Ltd.",
+      "licenceNumber": "Fi. Ja. 1-09",
+      "issuedDateBS": "2056/03/15",
+      "expiryDateBS": "2081/03/14",
+      "noticeDateBS": "2081/04/27",
+      "event": "expired",
+      "source": "https://www.nta.gov.np/content/i-iil-a-b-a",
+      "note": "NTA states the provider did not wish to continue and this licence term ended under section 25(1). This is a licence-specific expiry, not proof of current corporate status or absence of reissue."
     }
   ]
 }
