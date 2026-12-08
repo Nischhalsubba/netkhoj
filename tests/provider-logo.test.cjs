@@ -22,3 +22,18 @@ test('directory and provider pages share logo renderer and do not add unauthoriz
  const a=directoryPage(data.providers,data.offers,allowed),b=providerPage(p,[],allowed);
  for(const h of [a,b]){assert.match(h,/<img[^>]+src="\/assets\/logos\/vianet.png"/);assert.doesNotMatch(h,/src="\/assets\/logos\/nepal-telecom.png"/);}
 });
+
+test('build includes only locally reviewed, fingerprinted raster assets',()=>{
+ const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),crypto=require('node:crypto');
+ const {approvedLogos}=require('../scripts/logo-assets.cjs');
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'netkhoj-logo-'));
+ try{
+  const rel='assets/logos/vianet.png',bytes=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aR1sAAAAASUVORK5CYII=','base64');
+  fs.mkdirSync(path.join(root,'assets/logos'),{recursive:true});fs.writeFileSync(path.join(root,rel),bytes);
+  const row={provider:'Vianet',permissionStatus:'approved',publicMark:'official-logo',assetUrl:'https://example.org/official.png',evidenceUrl:'https://example.org/terms',permittedUses:['public-web-identification'],validUntil:null,localAsset:rel,assetSha256:crypto.createHash('sha256').update(bytes).digest('hex')};
+  const map=r=>approvedLogos(root,{providers:[r]},[{name:'Vianet'}],'2026-12-08');
+  assert.deepEqual(map(row),{'Vianet':'/assets/logos/vianet.png'});
+  for(const patch of [{permissionStatus:'not-established'},{publicMark:'neutral-initials'},{permittedUses:['private-review']},{evidenceUrl:null},{localAsset:'../vianet.png'},{assetSha256:'0'.repeat(64)},{validUntil:'2026-12-07'}])assert.deepEqual(map({...row,...patch}),{});
+  fs.unlinkSync(path.join(root,rel));assert.deepEqual(map(row),{});
+ }finally{fs.rmSync(root,{recursive:true,force:true})}
+});
