@@ -213,6 +213,13 @@
       "detail": "NTA lists Beni-08, Myagdi. Residential service and coverage not verified.",
       "source": "https://www.nta.gov.np/license",
       "availability": "unconfirmed"
+    },
+    {
+      "provider": "E-link Net Pvt. Ltd.",
+      "scope": "renewal-record address",
+      "detail": "Annual report lists Itahari-6, Sunsari. Registered address is not proof of residential service coverage.",
+      "availability": "unconfirmed",
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22"
     }
   ],
   "rawPricing": [
@@ -620,5 +627,276 @@
       "validThrough": "2022-12-31",
       "notes": "Expired promotional evidence, not current price."
     }
+  ],
+  "annualReport": {
+    "fiscalYearBS": "2082/83",
+    "reportedEndOfYearCounts": {
+      "internetWithEmail": 100,
+      "ruralInternet": 1
+    },
+    "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+    "printedPages": "18–19 (events); introduction (counts)",
+    "verification": "Indexed text extraction; PDF page-image retrieval unavailable. Counts are period-end aggregates, not a December 2026 roster.",
+    "limitation": "Executive summary and detailed table differ in fiscal-year/count wording; rely on the detailed event table and explicit end-of-year count, not the executive-summary tally."
+  },
+  "licenseEvents": [
+    {
+      "event": "issued",
+      "legalName": "Vianet Communications Ltd.",
+      "registeredAddress": "Jawalakhel-4, Lalitpur",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "cancelled",
+      "legalName": "Vianet Communication Limited",
+      "registeredAddress": "Jawalakhel, Lalitpur",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "cancelled",
+      "legalName": "Gandaki Communication Pvt. Ltd.",
+      "registeredAddress": "Pokhara, Kaski",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "cancelled",
+      "legalName": "Airson Internet Pvt. Ltd.",
+      "registeredAddress": "Pokhara-14, Kaski",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "cancelled",
+      "legalName": "Kriti Darshan Media Pvt. Ltd.",
+      "registeredAddress": "Dharan-2, Sunsari",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "cancelled",
+      "legalName": "T.P. Link Network Pvt. Ltd.",
+      "registeredAddress": "Pokhara-8, Kaski",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "cancelled",
+      "legalName": "Simple Media Network Pvt. Ltd.",
+      "registeredAddress": "Chakupat-22, Lalitpur",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": "Licence transferred from Radius Communications Pvt. Ltd. on 2072/03/22 BS"
+    },
+    {
+      "event": "cancelled",
+      "legalName": "Goreto Communication Pvt. Ltd.",
+      "registeredAddress": "Pokhara-8, Kaski",
+      "service": "Rural Internet E-mail",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": "Rural Internet E-mail"
+    },
+    {
+      "event": "cancelled",
+      "legalName": "Mercantile Communications Pvt. Ltd.",
+      "registeredAddress": "Durbar Marg, Kathmandu",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "cancelled",
+      "legalName": "Himalayan Online Services Pvt. Ltd.",
+      "registeredAddress": "Durbar Marg, Kathmandu",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "renewed",
+      "legalName": "Wi Fi H.D. Nepal Pvt. Ltd.",
+      "registeredAddress": "Baluwatar-4, Kathmandu",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "renewed",
+      "legalName": "Acme Technical Institute Pvt. Ltd.",
+      "registeredAddress": "Sunwal-1, Nawalparasi",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "renewed",
+      "legalName": "Ncell Axiata Limited",
+      "registeredAddress": "Lainchaur, Kathmandu",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "renewed",
+      "legalName": "P.D.S. Server Network Pvt. Ltd.",
+      "registeredAddress": "Padampur-4, Chitwan",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "renewed",
+      "legalName": "Chitrawan Unique Net Pvt. Ltd.",
+      "registeredAddress": "Bharatpur-2, Chitwan",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "renewed",
+      "legalName": "Sajilo Net Pvt. Ltd.",
+      "registeredAddress": "Banasthali-16, Kathmandu",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "renewed",
+      "legalName": "Pals Network Pvt. Ltd.",
+      "registeredAddress": "Butwal, Rupandehi",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "renewed",
+      "legalName": "Nepalink Communications Pvt. Ltd.",
+      "registeredAddress": "Kankai-3, Jhapa",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    },
+    {
+      "event": "renewed",
+      "legalName": "E-link Net Pvt. Ltd.",
+      "registeredAddress": "Itahari-6, Sunsari",
+      "service": "Internet with Email",
+      "licenseId": null,
+      "exactEventDate": null,
+      "currentValidity": null,
+      "expiry": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22",
+      "notes": null
+    }
+  ],
+  "amendments": [
+    {
+      "formerName": "Subisu Cablenet Ltd.",
+      "amendedName": "Subisu Ltd.",
+      "fiscalYearBS": "2082/83",
+      "currentValidity": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22"
+    },
+    {
+      "formerName": "TechMinds Network Pvt. Ltd.",
+      "amendedName": "TechMinds Network Ltd.",
+      "fiscalYearBS": "2082/83",
+      "currentValidity": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22"
+    },
+    {
+      "formerName": "Wi Fi H.D. Nepal Pvt. Ltd.",
+      "amendedName": "Kisan Net Pvt. Ltd.",
+      "fiscalYearBS": "2082/83",
+      "currentValidity": null,
+      "source": "https://nta.gov.np/uploads/contents/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%20%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%B8%E0%A4%9E%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4.pdf#page=22"
+    }
+  ],
+  "reconciliationWarnings": [
+    "Vianet: both issuance and cancellation recorded in the same fiscal year; reconcile licence identifiers before determining current status.",
+    "HONS: domain-linked licence record and Himalayan Online Services cancellation need identifier-level reconciliation.",
+    "Wi Fi H.D. Nepal / Kisan Net: regulator name amendment; do not equate with Wifi Nepal brand without independent evidence.",
+    "Nepalink Communications / NepaLink: possible identity match; verify before merging.",
+    "NTA reports 100 internet-with-email and one rural internet licence in force at FY 2082/83 end; not a current complete roster."
   ]
 }
