@@ -15,6 +15,7 @@
     "node": ">=22"
   },
   "dependencies": {
+    "@carbon/icons": "11.93.0",
     "@carbon/themes": "11.87.0",
     "@carbon/web-components": "2.67.0",
     "@ibm/plex-sans": "2.0.0",
