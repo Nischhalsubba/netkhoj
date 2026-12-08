@@ -87,6 +87,7 @@
  };
  // Local evidence is scoped by district and official local-level code.
  // A district claim never implies serviceability in every municipality.
+ const officialCoverageAudit=typeof module==='object'&&module.exports?require('./research/reconciled-tariffs-2026-12-08.json').officialCoverageAudit:(globalThis.NetKhojOfficialCoverage||{counts:[],observations:[]});
  const scopedCoverage=[
   {provider:'Subisu',district:'Lalitpur',localCodes:['30802'],kind:'area',source:'https://subisu.net.np/blog-detail/top-5-benefits-of-using-optical-fiber-internet-in-nepal',note:'Provider historical FTTH statement names Lalitpur; confirm current service at the address.',observedOn:'2026-12-08'},
   {provider:'Subisu',allDistricts:true,kind:'area',source:'https://subisu.net.np/about-us',note:'Provider claims presence in all 77 districts; not municipality or address availability.',observedOn:'2026-12-08'},
@@ -98,6 +99,10 @@
   {provider:'WiFi Nepal',district:'Lalitpur',localCodes:['30802'],kind:'branch',source:'https://wifinepal.com.np/contact/',note:'Provider office at Lagankhel; office alone is not coverage.',observedOn:'2026-12-08'},
   {provider:'Broadlink',district:'Lalitpur',localCodes:['30802'],kind:'branch',source:'https://broadlink.com.np/contact/',note:'Provider contact office in Sanepa; office alone is not coverage.',observedOn:'2026-12-08'}
  ];
+ function officialMatches(provider,meta){
+ if(!meta)return [];
+ return (officialCoverageAudit.observations||[]).filter(e=>e.provider===provider&&(meta.kind==='district'?e.district===meta.name:meta.kind==='province'?geoRows.some(r=>r.district===e.district&&r.province===meta.name):meta.kind==='local'?e.district===meta.row.district&&e.localities.some(l=>norm(l)!==norm(e.district)&&norm(l)===norm(meta.name)):meta.kind==='legacy'?e.localities.some(l=>norm(l)!==norm(e.district)&&norm(l)===norm(meta.name)):false));
+ }
  function scopedMatches(provider,meta){
   if(!meta)return [];
   return scopedCoverage.filter(e=>e.provider===provider&&(
@@ -116,7 +121,7 @@
   for(const p of providers){
    const source=regionalSources[p.name],area=String(p.coverage||'').split(/[,;]/).map(x=>x.trim()).filter(x=>accepted.has(norm(x)));
    const observed=source?.areas.filter(x=>accepted.has(norm(x)))||[];
-   const scoped=scopedMatches(p.name,meta),specific=scoped.find(x=>x.kind==='area');
+   const scoped=[...scopedMatches(p.name,meta),...officialMatches(p.name,meta)],specific=scoped.find(x=>x.kind==='area');
    if(specific){result.push({provider:p.name,kind:'area',areas:[specific.district||meta.name],source:specific.source,note:specific.note,scope:meta.kind,observedOn:specific.observedOn});continue;}
    if(source?.kind==='area'&&observed.length){result.push({provider:p.name,kind:'area',areas:observed,source:source.source,note:source.note||'Published service area; exact address not confirmed'});continue;}
    if(area.length){result.push({provider:p.name,kind:'area',areas:area,source:p.source,note:'Archived coverage record; exact address not confirmed'});continue;}
@@ -126,7 +131,7 @@
   return result;
  }
 
- return {coverageLeads,slug,addressEvidence,providerMark,regionalMatches,locationOptions,locationLabel,locationFilter,canonicalRegion,scopedCoverage,geographyCounts:geography.counts||{},geoOptions};
+ return {coverageLeads,slug,addressEvidence,providerMark,regionalMatches,locationOptions,locationLabel,locationFilter,canonicalRegion,scopedCoverage,officialCoverageAudit,geographyCounts:geography.counts||{},geoOptions};
 });
 
 /* Shared archive shortlist on generated provider catalog pages. No verified-mode writes. */
