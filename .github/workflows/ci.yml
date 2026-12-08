@@ -25,7 +25,9 @@ jobs:
       - name: Build public assets
         run: |
           node scripts/build.cjs
-          test "$(find dist -type f ! -path 'dist/assets/logos/*' | wc -l)" -eq 53
+          test "$(find dist -type f ! -path 'dist/assets/logos/*' | wc -l)" -eq 58
+          test -s dist/assets/fonts/IBMPlexSans-Regular.woff2
+          test -s dist/assets/fonts/LICENSE.txt
           test -s dist/carbon-foundations.css
           test -s dist/carbon-components.js
           node -e 'const fs=require("node:fs"),assert=require("node:assert/strict"),path=require("node:path"),{approvedLogos}=require("./scripts/logo-assets.cjs");const urls=Object.values(approvedLogos(process.cwd(),require("./docs/logo-rights-register.json"),require("./data.json").providers));const dir="dist/assets/logos";assert.deepEqual(fs.existsSync(dir)?fs.readdirSync(dir).sort():[],urls.map(u=>path.basename(u)).sort());for(const u of urls)assert.deepEqual(fs.readFileSync("dist"+u),fs.readFileSync("."+u));'
