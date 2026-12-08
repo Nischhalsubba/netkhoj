@@ -344,3 +344,18 @@ button,summary,input,select,a{touch-action:manipulation}
 }
 @media(max-width:360px){#plans .provider-group>.flat-offer .flat-monthly strong{font-size:19px}#plans .provider-group>.flat-offer .flat-identity h4{font-size:15px}#plans .duration-options .duration-chip{padding:0 4px;gap:2px}#plans .filter-plan-action,#plans .advanced-filters>summary{padding-inline:8px}}
 @media(prefers-reduced-motion:reduce){#plans .provider-group,#plans .flat-action button{transition:none}}
+
+/* Tighten the card action row and keep the price legible at 320px. */
+@media(min-width:761px){#plans .filter-rail{padding:14px}}
+#plans .provider-group>.flat-offer .flat-action{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#plans .provider-group>.flat-offer .flat-action>button{flex:1 1 120px;width:auto;order:2}
+#plans .provider-group>.flat-offer .flat-action>.package-options{display:flex;flex:1 1 140px;padding:0;order:1}
+#plans .provider-group>.flat-offer .flat-action>.package-options button{width:auto;flex:1;min-width:0;color:var(--accent-dark);background:var(--surface);border:1px solid var(--control-border);font-size:13px;line-height:1.3;padding:7px 10px}
+#plans .provider-group>.flat-offer .flat-action>.package-options button:hover{background:var(--md-sys-color-primary-container)}
+#plans .provider-group>.flat-offer .flat-monthly .monthly-unit{font-size:.56em;font-weight:600;letter-spacing:0;white-space:nowrap}
+@media(max-width:760px){
+ #plans .provider-group>.flat-offer.plan{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-areas:"provider provider provider monthly monthly monthly" "speed speed term term payment payment" "action action action action action action"}
+ #plans .provider-group>.flat-offer .flat-action>button{flex-basis:92px}
+ #plans .provider-group>.flat-offer .flat-action>.package-options{flex-basis:124px}
+ #plans .provider-group>.flat-offer .flat-action>.package-options button{font-size:12px;padding-inline:8px}
+}
