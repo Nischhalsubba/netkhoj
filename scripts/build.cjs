@@ -8,9 +8,16 @@ fs.rmSync(output, {recursive: true, force: true});
 fs.mkdirSync(output);
 for (const name of assets) fs.copyFileSync(path.join(root, name), path.join(output, name));
 const carbon = require('@carbon/themes');
-const tokenEntries = Object.entries(carbon.white).filter(([,v])=>typeof v==='string').sort(([a],[b])=>a.localeCompare(b));
+const whiteTokens = {...carbon.white};
+for(const name of ['buttonTokens','tagTokens','notificationTokens','statusTokens','contentSwitcherTokens']){
+ for(const [key,entry] of Object.entries(carbon[name]||{})){
+  const value=typeof entry==='string'?entry:entry?.whiteTheme??entry?.white;
+  if(typeof value==='string')whiteTokens[key]=value;
+ }
+}
+const tokenEntries = Object.entries(whiteTokens).filter(([,v])=>typeof v==='string').sort(([a],[b])=>a.localeCompare(b));
 const themeCSS = ':root{'+tokenEntries.map(([k,v])=>'--cds-'+carbon.formatTokenName(k)+':'+v+';').join('')+'}\n';
-if(!themeCSS.includes('--cds-text-primary:')||!themeCSS.includes('--cds-button-primary:'))throw Error('Carbon theme missing required tokens');
+if(!themeCSS.includes('--cds-text-primary:')||!themeCSS.includes('--cds-button-primary:'))throw Error('Carbon theme missing required tokens: '+Object.keys(whiteTokens).join(', '));
 fs.writeFileSync(path.join(output,'carbon-foundations.css'),themeCSS);
 const addTheme=file=>{const markup=fs.readFileSync(file,'utf8');if(!markup.includes('</head>'))throw Error('Missing head in '+file);fs.writeFileSync(file,markup.replace('</head>','<link rel="stylesheet" href="/carbon-foundations.css"></head>'))};
 for(const name of assets.filter(n=>n.endsWith('.html')))addTheme(path.join(output,name));
