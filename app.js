@@ -38,7 +38,7 @@ function safeURL(value){try{const u=new URL(value);return ['https:','http:'].inc
 let generation=0;
 async function loadMode(next,search=''){
  const token=++generation;const remembered=(()=>{try{return sessionStorage.getItem('netkhoj.selection.'+next)}catch{return null}})();pageIndex=0;mode=next;$('mode').value=next;selected.clear();
- if(next==='archive'){D=archive;$('dataNotice').textContent='Archived · 3 Dec 2026 · not live quotations · confirm taxes, fees and eligibility. Neutral ISP initials.';$('liveStatus').textContent='Archived research';$('liveStatus').hidden=true;}
+ if(next==='archive'){D=archive;$('dataNotice').textContent='Archived · 3 Dec 2026 · not live quotations · confirm taxes, fees and eligibility. Provider marks identify providers only; no affiliation implied.';$('liveStatus').textContent='Archived research';$('liveStatus').hidden=true;}
  else{
  D={providers:[],offers:[]};durationOptions();$('liveStatus').hidden=false;$('dataNotice').textContent='Verified catalog: only approved and currently effective offers. Coverage leads are not address confirmation.';$('liveStatus').textContent='Loading verified catalog…';updateDirectory();render();
  try{let offset=0,pages=0;const offers=[],providers=new Map();do{const response=await fetch('/api/catalog?limit=100&offset='+offset,{headers:{Accept:'application/json'}});if(!response.ok)throw Error('Catalog unavailable');const result=await response.json();if(result.source!=='verified'||!Array.isArray(result.offers)||!Array.isArray(result.providers))throw Error('Invalid catalog');offers.push(...result.offers);result.providers.forEach(p=>providers.set(p.name,p));offset=result.nextOffset;if(++pages>=20&&offset!==null)throw Error('Catalog page limit');}while(offset!==null);
