@@ -17,3 +17,5 @@ const ariaAttrs=['aria-label','aria-pressed','aria-expanded','aria-controls'];
 function syncButtonAria(host){if(!host.matches('cds-button'))return;Promise.resolve(host.updateComplete).then(()=>{const inner=host.shadowRoot?.querySelector('[part=button]');if(!inner)return;for(const key of ariaAttrs){if(host.hasAttribute(key))inner.setAttribute(key,host.getAttribute(key));else inner.removeAttribute(key)}});}
 const watch=new MutationObserver(records=>{for(const r of records){if(r.type==='attributes')syncButtonAria(r.target);else for(const n of r.addedNodes){if(n.nodeType!==1)continue;syncButtonAria(n);n.querySelectorAll('cds-button').forEach(syncButtonAria)}}});
 watch.observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:ariaAttrs});document.querySelectorAll('cds-button').forEach(syncButtonAria);
+
+import '@carbon/web-components/es/components/accordion/index.js';

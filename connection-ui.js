@@ -16,5 +16,5 @@
   }catch{reset();status(controller.signal.aborted?'Test stopped or timed out. No complete result.':'Connection test unavailable. It may be disabled or the connection failed.')}
   finally{clearTimeout(timeout);running=null;$('startTest').disabled=!$('consent').checked;$('stopTest').disabled=true}
  }
- $('consent').onchange=()=>{if(!$('consent').checked&&running)running.abort();$('startTest').disabled=!!running||!$('consent').checked};$('startTest').onclick=measure;$('stopTest').onclick=()=>running?.abort();
+ $('consent').addEventListener('cds-checkbox-changed',()=>{if(!$('consent').checked&&running)running.abort();$('startTest').disabled=!!running||!$('consent').checked});$('startTest').onclick=measure;$('stopTest').onclick=()=>running?.abort();
 })();
