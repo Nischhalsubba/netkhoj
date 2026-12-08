@@ -10,7 +10,7 @@ import {handleConnection} from '../../server/connection.mjs';
 test('enabled diagnostic performs only the consented bounded transfers through the real handler',async()=>{
  const calls=[],root=path.resolve('dist');
  const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css'};
- const assets=new Set(['/connection.html','/connection.js','/connection-ui.js','/connection.css','/discovery.css']);
+ const assets=new Set(['/connection.html','/connection.js','/connection-ui.js','/connection.css','/discovery.css','/carbon-components.js','/carbon-foundations.css']);
  let base, browser;
  const server=createServer(async(req,res)=>{
   try{
@@ -35,10 +35,10 @@ test('enabled diagnostic performs only the consented bounded transfers through t
   const page=await browser.newPage({viewport:{width:320,height:800}});
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto(base+'/connection.html');
-  assert.equal(await page.locator('#startTest').isDisabled(),true);
+  assert.equal(await page.locator('cds-button#startTest button').isDisabled(),true);
   assert.equal(calls.length,0);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true);
-  await page.locator('#consent').check();
+  await page.locator('cds-checkbox#consent label').click();assert.equal(await page.locator('cds-checkbox#consent input').isChecked(),true);
   await page.locator('#startTest').click();
   await page.getByText('Test complete. These short-transfer estimates are not an ISP speed guarantee.',{exact:true}).waitFor({timeout:50000});
   assert.deepEqual(calls,[{method:'GET',path:'/api/connection/ping'},{method:'GET',path:'/api/connection/ping'},{method:'GET',path:'/api/connection/ping'},{method:'GET',path:'/api/connection/download'},{method:'POST',path:'/api/connection/upload'}]);
@@ -46,9 +46,9 @@ test('enabled diagnostic performs only the consented bounded transfers through t
    const value=await page.locator('#'+id).textContent();
    assert.match(value,new RegExp('^\\d[\\d,.]* '+unit+'$'));
   }
-  assert.equal(await page.locator('#stopTest').isDisabled(),true);
-  await page.locator('#consent').uncheck();
-  assert.equal(await page.locator('#startTest').isDisabled(),true);
+  assert.equal(await page.locator('cds-button#stopTest button').isDisabled(),true);
+  await page.locator('cds-checkbox#consent label').click();assert.equal(await page.locator('cds-checkbox#consent input').isChecked(),false);
+  assert.equal(await page.locator('cds-button#startTest button').isDisabled(),true);
   assert.deepEqual(errors,[]);
  }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve))}
 });
