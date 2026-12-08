@@ -26,8 +26,8 @@ function render(){
  const offers=providerMode?C.providerChoices(scoped,preferred,$('sort').value):group==='none'?scoped:C.packageGroups(scoped,group).flatMap(g=>g.rows);
  const count=offers.length,pages=Math.max(1,Math.ceil(count/PAGE_SIZE));pageIndex=Math.min(pageIndex,pages-1);
  const shown=offers.slice(pageIndex*PAGE_SIZE,(pageIndex+1)*PAGE_SIZE);
- $('count').textContent=providerMode?count+' ISPs · '+scoped.length+(mode==='archive'?' matching archived offers':' matching verified offers'):count+(mode==='archive'?' archived offers':' verified offers');
- $('filterSummary').textContent=(providerMode?'Lowest monthly equivalent per ISP; mixed terms and eligibility are not checkout quotes. ':'')+(region?'Recorded areas'+($('branchLeads').checked?' and unconfirmed branch leads':' only')+'; confirm service at your address. '+(count?'':'No matching priced providers; unknown coverage is excluded.'):(count?'':'No offers match these filters.'));
+ $('count').textContent=providerMode?count+(count===1?' ISP · ':' ISPs · ')+scoped.length+(mode==='archive'?' matching archived offers':' matching verified offers'):count+(mode==='archive'?' archived offers':' verified offers');
+ $('filterSummary').textContent=(providerMode?'Lowest monthly equivalent · terms and eligibility may differ. ':'')+(region?'Recorded areas'+($('branchLeads').checked?' and unconfirmed branch leads':' only')+'; confirm service at your address. '+(count?'':'No matching priced providers; unknown coverage is excluded.'):(count?'':'No offers match these filters.'));
  $('budgetLabel').textContent=$('budgetBasis').value==='monthly'?'Monthly budget (NPR)':'Max term payment (NPR)';
  $('pagination').hidden=pages<=1;$('prevPage').disabled=pageIndex===0;$('nextPage').disabled=pageIndex>=pages-1;$('pageRange').textContent=count?(providerMode?'Showing ISPs ':'Showing packages ')+(pageIndex*PAGE_SIZE+1)+'–'+Math.min(count,(pageIndex+1)*PAGE_SIZE)+' of '+count:'';
  $('cards').innerHTML=shown.length&&!providerMode?shown.map(o=>renderRow(o)).join(''):'<div class="empty">No matching offers. Pricing or area evidence may be unavailable. Change filters or browse all ISPs.</div>';
