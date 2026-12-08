@@ -67,3 +67,5 @@ document.addEventListener('keydown',e=>{const field=e.target.closest?.('[data-se
 function mountOfficialIcon(host,descriptor){if(!host||host.querySelector('[slot=icon]'))return;const make=node=>{const el=document.createElementNS('http://www.w3.org/2000/svg',node.elem);for(const [key,value] of Object.entries(node.attrs||{}))el.setAttribute(key,String(value));for(const child of node.content||[])el.append(make(child));return el};const svg=make(descriptor);svg.setAttribute('slot','icon');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');host.append(svg)}
 function initIcons(){mountOfficialIcon(document.getElementById('clear'),Close16)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initIcons,{once:true});else initIcons();
+
+import '@carbon/web-components/es/components/toggle-tip/index.js';

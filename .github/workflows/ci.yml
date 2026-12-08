@@ -39,6 +39,8 @@ jobs:
           test ! -e dist/db
       - name: Install Chromium, Firefox and WebKit for browser smoke tests
         run: npx playwright install --with-deps chromium firefox webkit
+      - name: Capture Carbon visual previews independently of smoke tests
+        run: node scripts/visual-capture.mjs
       - name: Browser smoke tests
         run: npm run test:browser
       - uses: actions/upload-artifact@v4
