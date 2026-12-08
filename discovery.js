@@ -48,13 +48,13 @@
  for(const [key,g] of geoOptions){
   if(g.kind==='local'){
    const r=g.row,local=r.localEn||(r.code==='30608'?'Kathmandu':r.localNe),unique=r.localEn?localNames.get(norm(r.localEn))===1:r.code==='30608';
-   const value=unique&&legacySet.has(norm(local))?legacyNames.find(n=>norm(n)===norm(local)):key;
+   const value=unique&&legacySet.has(norm(local))&&!geoRows.some(x=>norm(x.province)===norm(local))?legacyNames.find(n=>norm(n)===norm(local)):key;
    aliases.set(norm(key),value);
    locationMeta.set(value,{value,kind:'local',name:local,label:local+(r.localEn||r.code==='30608'?' '+localType(r):'')+' · '+r.district+' District',row:r});
   }else{
    const value=key,label=g.name+(g.kind==='district'?' District':' Province');
    locationMeta.set(value,{value,kind:g.kind,name:g.name,label});
-   if(!geoRows.some(r=>norm(r.localEn)===norm(g.name))&&g.name!=='Kathmandu')aliases.set(norm(g.name),value);
+   if(g.kind==='province'||(!geoRows.some(r=>norm(r.localEn)===norm(g.name))&&g.name!=='Kathmandu'))aliases.set(norm(g.name),value);
   }
  }
  for(const name of legacyNames)if(!locationMeta.has(name)&&!aliases.has(norm(name)))locationMeta.set(name,{value:name,kind:'legacy',name,label:name+(name==='Kathmandu Valley'?' · Region':' · Recorded service area')});
@@ -101,7 +101,7 @@
  ];
  function officialMatches(provider,meta){
  if(!meta)return [];
- return (officialCoverageAudit.observations||[]).filter(e=>e.provider===provider&&(meta.kind==='district'?e.district===meta.name:meta.kind==='province'?geoRows.some(r=>r.district===e.district&&r.province===meta.name):meta.kind==='local'?e.district===meta.row.district&&e.localities.some(l=>norm(l)!==norm(e.district)&&norm(l)===norm(meta.name)):meta.kind==='legacy'?e.localities.some(l=>norm(l)!==norm(e.district)&&norm(l)===norm(meta.name)):false));
+ return (officialCoverageAudit.observations||[]).filter(e=>e.provider===provider&&(meta.kind==='district'?e.district===meta.name:meta.kind==='province'?geoRows.some(r=>r.district===e.district&&r.province===meta.name):meta.kind==='local'?e.district===meta.row.district&&(e.localCodes?.includes(meta.row.code)||e.localities.some(l=>norm(l)!==norm(e.district)&&norm(l)===norm(meta.name))):meta.kind==='legacy'?e.localities.some(l=>norm(l)!==norm(e.district)&&norm(l)===norm(meta.name)):false));
  }
  function scopedMatches(provider,meta){
   if(!meta)return [];

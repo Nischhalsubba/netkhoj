@@ -4402,8 +4402,8 @@
         "reportedDistrictCount": 75,
         "scope": "Consumer charter aggregate",
         "source": "https://worldlink.com.np/worldlink-consumer-charter/",
-        "note": "Named 75 district list not retrieved",
-        "namedDistrictCount": 0,
+        "note": "Named historical service-guarantee branch district subset and Jumla FTTH launch; full 75 identities not confirmed.",
+        "namedDistrictCount": 19,
         "observedOn": "2026-12-08",
         "addressVerified": false
       },
@@ -4464,6 +4464,86 @@
         "source": "https://sajilonet.com.np/contact-us",
         "note": "Partial outlet extraction",
         "namedDistrictCount": 2,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "reportedDistrictCount": null,
+        "scope": "14 named serving districts; 20+ cities claimed",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "District scope only",
+        "namedDistrictCount": 14,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "reportedDistrictCount": null,
+        "scope": "Named branch districts",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Conflicting Rajbiraj/Kanchanpur listing excluded",
+        "namedDistrictCount": 30,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Konnect Nepal",
+        "reportedDistrictCount": 23,
+        "scope": "Provider aggregate; one named office",
+        "source": "https://konnectnepal.com/",
+        "note": "Named 23 district list not exposed",
+        "namedDistrictCount": 1,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "reportedDistrictCount": null,
+        "scope": "30+ districts claimed; 120 municipalities listed on map",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Only retrieved entries with explicit medium retained; incomplete list",
+        "namedDistrictCount": 22,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "TechMinds",
+        "reportedDistrictCount": null,
+        "scope": "Named office districts",
+        "source": "https://www.techminds.com.np/contact-us",
+        "note": "Branch only",
+        "namedDistrictCount": 2,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "SmartLink",
+        "reportedDistrictCount": null,
+        "scope": "Named office district",
+        "source": "https://smartlinkisp.com.np/",
+        "note": "National claim unenumerated",
+        "namedDistrictCount": 1,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Arrownet",
+        "reportedDistrictCount": null,
+        "scope": "32 zones claimed; not districts",
+        "source": "https://arrownet.com.np/tariff",
+        "note": "Office evidence only",
+        "namedDistrictCount": 1,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Next Geekers",
+        "reportedDistrictCount": null,
+        "scope": "27+ areas claimed; Kathmandu named",
+        "source": "https://www.nextgeekers.com.np/coverage",
+        "note": "Full list inaccessible",
+        "namedDistrictCount": 1,
         "observedOn": "2026-12-08",
         "addressVerified": false
       }
@@ -7179,8 +7259,2472 @@
         "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
         "observedOn": "2026-12-08",
         "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Jhapa",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Sarlahi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Morang",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Nawalparasi West",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Nawalparasi East",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Kailali",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Kathmandu",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Sunsari",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Bara",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Rupandehi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Udayapur",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Kaski",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Lamjung",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Fiberworld",
+        "district": "Kapilbastu",
+        "localities": [],
+        "kind": "area",
+        "source": "https://fiberworld.net.np/coverage",
+        "note": "Official serving-district list; not a municipality or premises check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Lalitpur",
+        "localities": [
+          "Lagankhel",
+          "Gwarko"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Kathmandu",
+        "localities": [
+          "Kalanki",
+          "Basundhara",
+          "Jorpati",
+          "Battisputali"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Bhaktapur",
+        "localities": [
+          "Radhe Radhe"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Kavrepalanchok",
+        "localities": [
+          "Banepa"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Morang",
+        "localities": [
+          "Biratnagar",
+          "Biratchowk"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Sunsari",
+        "localities": [
+          "Itahari",
+          "Dharan"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Jhapa",
+        "localities": [
+          "Damak",
+          "Birtamod"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Mahottari",
+        "localities": [
+          "Jaleshwor",
+          "Bardibas"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Udayapur",
+        "localities": [
+          "Gaighat"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Parsa",
+        "localities": [
+          "Birgunj"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Dhanusha",
+        "localities": [
+          "Janakpur"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Rautahat",
+        "localities": [
+          "Garuda"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Bara",
+        "localities": [
+          "Simara",
+          "Kalaiya"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Siraha",
+        "localities": [
+          "Lahan",
+          "Mirchaiya"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Sarlahi",
+        "localities": [
+          "Hariwon"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Tanahu",
+        "localities": [
+          "Damauli",
+          "Dumre",
+          "Shuklagandhaki"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Kaski",
+        "localities": [
+          "Lekhnath",
+          "Pokhara"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Syangja",
+        "localities": [
+          "Waling"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Chitwan",
+        "localities": [
+          "Bharatpur",
+          "Tandi"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Rupandehi",
+        "localities": [
+          "Bhairahawa",
+          "Manigram",
+          "Butwal",
+          "Murgiya"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Nawalparasi East",
+        "localities": [
+          "Kawasoti"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Makwanpur",
+        "localities": [
+          "Hetauda"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Nawalparasi West",
+        "localities": [
+          "Sunwal"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Banke",
+        "localities": [
+          "Nepalgunj",
+          "Kohalpur"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Surkhet",
+        "localities": [
+          "Birendranagar"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Kanchanpur",
+        "localities": [
+          "Mahendranagar"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Kailali",
+        "localities": [
+          "Dhangadhi",
+          "Attariya",
+          "Lamki"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Dang",
+        "localities": [
+          "Ghorahi",
+          "Tulsipur",
+          "Lamahi"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Bardiya",
+        "localities": [
+          "Gulariya"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WiFi Nepal",
+        "district": "Kapilbastu",
+        "localities": [
+          "Bangai"
+        ],
+        "kind": "branch",
+        "source": "https://wifinepal.com.np/branches/",
+        "note": "Official branch directory, repeated listings deduplicated; service availability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Kaski",
+        "localities": [
+          "Amarsinghchowk",
+          "Bagar",
+          "Lekhnath",
+          "Mahendrapool"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Kathmandu",
+        "localities": [
+          "Balaju",
+          "Baluwatar",
+          "Bansbari",
+          "Battisputali",
+          "Bouddha",
+          "Dhungedhara",
+          "Kalimati",
+          "Koteshwor",
+          "Kapan",
+          "Kirtipur",
+          "New Baneshwor",
+          "Pepsicola",
+          "Satungal",
+          "Sitapaila",
+          "Kaldhara",
+          "Thali"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Morang",
+        "localities": [
+          "Biratnagar"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Parsa",
+        "localities": [
+          "Birgunj"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Kavrepalanchok",
+        "localities": [
+          "Banepa"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Rupandehi",
+        "localities": [
+          "Bhairahawa",
+          "Butwal",
+          "Manigram"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Jhapa",
+        "localities": [
+          "Birtamode",
+          "Damak"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Chitwan",
+        "localities": [
+          "Tandi"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Dang",
+        "localities": [
+          "Lamahi",
+          "Tulsipur"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Sunsari",
+        "localities": [
+          "Dharan",
+          "Itahari"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Lalitpur",
+        "localities": [
+          "Dholahiti",
+          "Dhobighat",
+          "Imadol",
+          "Manbhawan"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Kailali",
+        "localities": [
+          "Dhangadhi"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Tanahu",
+        "localities": [
+          "Damauli"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Bhaktapur",
+        "localities": [
+          "Gatthaghar",
+          "Sallaghari"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Makwanpur",
+        "localities": [
+          "Hetauda"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Dhanusha",
+        "localities": [
+          "Janakpur"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Banke",
+        "localities": [
+          "Kohalpur",
+          "Nepalgunj"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Surkhet",
+        "localities": [
+          "Surkhet"
+        ],
+        "kind": "area",
+        "source": "https://worldlink.com.np/worldlink-paisa-firta/",
+        "note": "Historical eligible service-guarantee branch locations; no current package/address guarantee.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "district": "Jumla",
+        "localities": [],
+        "kind": "area",
+        "source": "https://worldlink.com.np/high-speed-internet-launched-at-jumla/",
+        "note": "Historical FTTH launch; current address not confirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Konnect Nepal",
+        "district": "Morang",
+        "localities": [
+          "Biratnagar"
+        ],
+        "kind": "branch",
+        "source": "https://konnectnepal.com/home-plans/",
+        "note": "Official contact address, not proof of service coverage.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "TechMinds",
+        "district": "Lalitpur",
+        "localities": [
+          "Nakhhu"
+        ],
+        "kind": "branch",
+        "source": "https://www.techminds.com.np/contact-us",
+        "note": "Official corporate and mailing locations, not proof of address service.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "TechMinds",
+        "district": "Chitwan",
+        "localities": [
+          "Bharatpur"
+        ],
+        "kind": "branch",
+        "source": "https://www.techminds.com.np/contact-us",
+        "note": "Official corporate and mailing locations, not proof of address service.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "SmartLink",
+        "district": "Kathmandu",
+        "localities": [
+          "Tinkune"
+        ],
+        "kind": "branch",
+        "source": "https://smartlinkisp.com.np/",
+        "note": "Official contact address; broad national claim not enumerated.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Arrownet",
+        "district": "Kathmandu",
+        "localities": [],
+        "kind": "branch",
+        "source": "https://arrownet.com.np/tariff",
+        "note": "Official contact address; 32 zones claim is not a district count.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Next Geekers",
+        "district": "Kathmandu",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.nextgeekers.com.np/plans/30-mbps",
+        "note": "Official plan describes service in Kathmandu; detailed coverage list unavailable.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Dailekh",
+        "localities": [
+          "Aathabis",
+          "Bhagawatimai",
+          "Bhairabi",
+          "Chamunda Bindrasaini",
+          "Dullu",
+          "Dungeshwor",
+          "Gurans",
+          "Mahabu",
+          "Narayan",
+          "Naumule"
+        ],
+        "localCodes": [
+          "60605",
+          "60609",
+          "60603",
+          "60606",
+          "60607",
+          "60610",
+          "60611",
+          "60602",
+          "60608",
+          "60601"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Dolpa",
+        "localities": [
+          "Kaike"
+        ],
+        "localCodes": [
+          "60107"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Humla",
+        "localities": [
+          "Adanchuli",
+          "Chankheli",
+          "Kharpunath",
+          "Namkha",
+          "Sarkegad"
+        ],
+        "localCodes": [
+          "60306",
+          "60301",
+          "60302",
+          "60304",
+          "60305"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Jajarkot",
+        "localities": [
+          "Barekot",
+          "Bheri",
+          "Chhedagad",
+          "Junichande",
+          "Kushe",
+          "Nalgad"
+        ],
+        "localCodes": [
+          "60701",
+          "60706",
+          "60704",
+          "60703",
+          "60702",
+          "60707"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Jumla",
+        "localities": [
+          "Chandannath",
+          "Guthichaur",
+          "Hima",
+          "Kankasundari",
+          "Patarasi",
+          "Sinja",
+          "Tatopani",
+          "Tila"
+        ],
+        "localCodes": [
+          "60404",
+          "60405",
+          "60408",
+          "60402",
+          "60401",
+          "60403",
+          "60406",
+          "60407"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Kalikot",
+        "localities": [
+          "Khandachakra",
+          "Mahawai",
+          "Narharinath",
+          "Pachaljharana",
+          "Palata",
+          "Raskot",
+          "Sanni Triveni",
+          "Shubha Kalika"
+        ],
+        "localCodes": [
+          "60506",
+          "60508",
+          "60505",
+          "60502",
+          "60501",
+          "60503",
+          "60504",
+          "60509"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Mugu",
+        "localities": [
+          "Khatyad",
+          "Soru"
+        ],
+        "localCodes": [
+          "60204",
+          "60203"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Salyan",
+        "localities": [
+          "Bagchaur",
+          "Darma",
+          "Kalimati",
+          "Kumakh",
+          "Siddha Kumakh"
+        ],
+        "localCodes": [
+          "60905",
+          "60901",
+          "60908",
+          "60902",
+          "60904"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Surkhet",
+        "localities": [
+          "Barahatal",
+          "Bheriganga",
+          "Birendranagar",
+          "Chaukune",
+          "Chingad",
+          "Gurbhakot",
+          "Lekbeshi",
+          "Panchapuri",
+          "Simta"
+        ],
+        "localCodes": [
+          "61007",
+          "61005",
+          "61006",
+          "61009",
+          "61002",
+          "61004",
+          "61003",
+          "61008",
+          "61001"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Rukum West",
+        "localities": [
+          "Aathbiskot",
+          "Banphikot",
+          "Chaurjahari",
+          "Musikot",
+          "Sani Bheri",
+          "Triveni"
+        ],
+        "localCodes": [
+          "60801",
+          "60803",
+          "60806",
+          "60804",
+          "60802",
+          "60805"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Bardiya",
+        "localities": [
+          "Gulariya",
+          "Madhuwan"
+        ],
+        "localCodes": [
+          "51207",
+          "51206"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Dang",
+        "localities": [
+          "Babai",
+          "Tulsipur"
+        ],
+        "localCodes": [
+          "51005",
+          "51003"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Rukum East",
+        "localities": [
+          "Bhume",
+          "Putha Uttarganga",
+          "Sisne"
+        ],
+        "localCodes": [
+          "50103",
+          "50101",
+          "50102"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Rolpa",
+        "localities": [
+          "Thabang"
+        ],
+        "localCodes": [
+          "50202"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Achham",
+        "localities": [
+          "Bannigadhi Jayagadh",
+          "Chaurpati",
+          "Dhakari",
+          "Kamalbazar",
+          "Mangalsen",
+          "Mellekh",
+          "Panchadewal Binayak",
+          "Ramaroshan",
+          "Sanfebagar",
+          "Turmakhand"
+        ],
+        "localCodes": [
+          "70707",
+          "70705",
+          "70709",
+          "70708",
+          "70706",
+          "70703",
+          "70701",
+          "70702",
+          "70704",
+          "70710"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Baitadi",
+        "localities": [
+          "Dasharathchand",
+          "Dogadakedar",
+          "Melauli",
+          "Pancheswor",
+          "Patan",
+          "Purchaudi",
+          "Sigas",
+          "Surnaya"
+        ],
+        "localCodes": [
+          "70405",
+          "70402",
+          "70408",
+          "70406",
+          "70409",
+          "70403",
+          "70410",
+          "70404"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Bajhang",
+        "localities": [
+          "Bitthadchir",
+          "Bungal",
+          "Chhabis Pathibhera",
+          "Durgathali",
+          "Jayaprithvi",
+          "Kedarsyau",
+          "Khaptad Chhanna",
+          "Masta",
+          "Thalara"
+        ],
+        "localCodes": [
+          "70210",
+          "70202",
+          "70207",
+          "70208",
+          "70206",
+          "70209",
+          "70212",
+          "70205",
+          "70211"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Bajura",
+        "localities": [
+          "Badimalika",
+          "Budhiganga",
+          "Budhinanda",
+          "Himali",
+          "Jagannath",
+          "Khaptad Chhededaha",
+          "Swami Kartik Khapar",
+          "Triveni"
+        ],
+        "localCodes": [
+          "70106",
+          "70108",
+          "70103",
+          "70101",
+          "70105",
+          "70107",
+          "70104",
+          "70109"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Dadeldhura",
+        "localities": [
+          "Aalital",
+          "Amargadhi",
+          "Parashuram"
+        ],
+        "localCodes": [
+          "70506",
+          "70502",
+          "70505"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Darchula",
+        "localities": [
+          "Shailya Shikhar"
+        ],
+        "localCodes": [
+          "70307"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Doti",
+        "localities": [
+          "Badi Kedar",
+          "Jorayal",
+          "Sayal"
+        ],
+        "localCodes": [
+          "70608",
+          "70609",
+          "70602"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "district": "Kailali",
+        "localities": [
+          "Mohanyal"
+        ],
+        "localCodes": [
+          "70801"
+        ],
+        "kind": "area",
+        "source": "https://ewnet.com.np/coverage",
+        "note": "Provider coverage map lists these local levels and technologies; no premises confirmation.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
       }
     ],
-    "method": "Official provider claims and named district observations kept separate. Unknown serviceability remains unknown."
+    "method": "Official provider claims and named district observations kept separate. Unknown serviceability remains unknown.",
+    "localLevelEvidence": [
+      {
+        "provider": "Everest Wireless",
+        "code": "60605",
+        "name": "Aathabis",
+        "district": "Dailekh",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60609",
+        "name": "Bhagawatimai",
+        "district": "Dailekh",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60603",
+        "name": "Bhairabi",
+        "district": "Dailekh",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60606",
+        "name": "Chamunda Bindrasaini",
+        "district": "Dailekh",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60607",
+        "name": "Dullu",
+        "district": "Dailekh",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60610",
+        "name": "Dungeshwor",
+        "district": "Dailekh",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60611",
+        "name": "Gurans",
+        "district": "Dailekh",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60602",
+        "name": "Mahabu",
+        "district": "Dailekh",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60608",
+        "name": "Narayan",
+        "district": "Dailekh",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60601",
+        "name": "Naumule",
+        "district": "Dailekh",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60107",
+        "name": "Kaike",
+        "district": "Dolpa",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60306",
+        "name": "Adanchuli",
+        "district": "Humla",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60301",
+        "name": "Chankheli",
+        "district": "Humla",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60302",
+        "name": "Kharpunath",
+        "district": "Humla",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60304",
+        "name": "Namkha",
+        "district": "Humla",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60305",
+        "name": "Sarkegad",
+        "district": "Humla",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60701",
+        "name": "Barekot",
+        "district": "Jajarkot",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60706",
+        "name": "Bheri",
+        "district": "Jajarkot",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60704",
+        "name": "Chhedagad",
+        "district": "Jajarkot",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60703",
+        "name": "Junichande",
+        "district": "Jajarkot",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60702",
+        "name": "Kushe",
+        "district": "Jajarkot",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60707",
+        "name": "Nalgad",
+        "district": "Jajarkot",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60404",
+        "name": "Chandannath",
+        "district": "Jumla",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60405",
+        "name": "Guthichaur",
+        "district": "Jumla",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60408",
+        "name": "Hima",
+        "district": "Jumla",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60402",
+        "name": "Kankasundari",
+        "district": "Jumla",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60401",
+        "name": "Patarasi",
+        "district": "Jumla",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60403",
+        "name": "Sinja",
+        "district": "Jumla",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60406",
+        "name": "Tatopani",
+        "district": "Jumla",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60407",
+        "name": "Tila",
+        "district": "Jumla",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60506",
+        "name": "Khandachakra",
+        "district": "Kalikot",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60508",
+        "name": "Mahawai",
+        "district": "Kalikot",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60505",
+        "name": "Narharinath",
+        "district": "Kalikot",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60502",
+        "name": "Pachaljharana",
+        "district": "Kalikot",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60501",
+        "name": "Palata",
+        "district": "Kalikot",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60503",
+        "name": "Raskot",
+        "district": "Kalikot",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60504",
+        "name": "Sanni Triveni",
+        "district": "Kalikot",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60509",
+        "name": "Shubha Kalika",
+        "district": "Kalikot",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60204",
+        "name": "Khatyad",
+        "district": "Mugu",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60203",
+        "name": "Soru",
+        "district": "Mugu",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60905",
+        "name": "Bagchaur",
+        "district": "Salyan",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60901",
+        "name": "Darma",
+        "district": "Salyan",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60908",
+        "name": "Kalimati",
+        "district": "Salyan",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60902",
+        "name": "Kumakh",
+        "district": "Salyan",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60904",
+        "name": "Siddha Kumakh",
+        "district": "Salyan",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "61007",
+        "name": "Barahatal",
+        "district": "Surkhet",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "61005",
+        "name": "Bheriganga",
+        "district": "Surkhet",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "61006",
+        "name": "Birendranagar",
+        "district": "Surkhet",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "61009",
+        "name": "Chaukune",
+        "district": "Surkhet",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "61002",
+        "name": "Chingad",
+        "district": "Surkhet",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "61004",
+        "name": "Gurbhakot",
+        "district": "Surkhet",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "61003",
+        "name": "Lekbeshi",
+        "district": "Surkhet",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "61008",
+        "name": "Panchapuri",
+        "district": "Surkhet",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "61001",
+        "name": "Simta",
+        "district": "Surkhet",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60801",
+        "name": "Aathbiskot",
+        "district": "Rukum West",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60803",
+        "name": "Banphikot",
+        "district": "Rukum West",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60806",
+        "name": "Chaurjahari",
+        "district": "Rukum West",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60804",
+        "name": "Musikot",
+        "district": "Rukum West",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60802",
+        "name": "Sani Bheri",
+        "district": "Rukum West",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "60805",
+        "name": "Triveni",
+        "district": "Rukum West",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "51207",
+        "name": "Gulariya",
+        "district": "Bardiya",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "51206",
+        "name": "Madhuwan",
+        "district": "Bardiya",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "51005",
+        "name": "Babai",
+        "district": "Dang",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "51003",
+        "name": "Tulsipur",
+        "district": "Dang",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "50103",
+        "name": "Bhume",
+        "district": "Rukum East",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "50101",
+        "name": "Putha Uttarganga",
+        "district": "Rukum East",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "50102",
+        "name": "Sisne",
+        "district": "Rukum East",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "50202",
+        "name": "Thabang",
+        "district": "Rolpa",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70707",
+        "name": "Bannigadhi Jayagadh",
+        "district": "Achham",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70705",
+        "name": "Chaurpati",
+        "district": "Achham",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70709",
+        "name": "Dhakari",
+        "district": "Achham",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70708",
+        "name": "Kamalbazar",
+        "district": "Achham",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70706",
+        "name": "Mangalsen",
+        "district": "Achham",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70703",
+        "name": "Mellekh",
+        "district": "Achham",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70701",
+        "name": "Panchadewal Binayak",
+        "district": "Achham",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70702",
+        "name": "Ramaroshan",
+        "district": "Achham",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70704",
+        "name": "Sanfebagar",
+        "district": "Achham",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70710",
+        "name": "Turmakhand",
+        "district": "Achham",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70405",
+        "name": "Dasharathchand",
+        "district": "Baitadi",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70402",
+        "name": "Dogadakedar",
+        "district": "Baitadi",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70408",
+        "name": "Melauli",
+        "district": "Baitadi",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70406",
+        "name": "Pancheswor",
+        "district": "Baitadi",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70409",
+        "name": "Patan",
+        "district": "Baitadi",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70403",
+        "name": "Purchaudi",
+        "district": "Baitadi",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70410",
+        "name": "Sigas",
+        "district": "Baitadi",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70404",
+        "name": "Surnaya",
+        "district": "Baitadi",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70210",
+        "name": "Bitthadchir",
+        "district": "Bajhang",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70202",
+        "name": "Bungal",
+        "district": "Bajhang",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70207",
+        "name": "Chhabis Pathibhera",
+        "district": "Bajhang",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70208",
+        "name": "Durgathali",
+        "district": "Bajhang",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70206",
+        "name": "Jayaprithvi",
+        "district": "Bajhang",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70209",
+        "name": "Kedarsyau",
+        "district": "Bajhang",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70212",
+        "name": "Khaptad Chhanna",
+        "district": "Bajhang",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70205",
+        "name": "Masta",
+        "district": "Bajhang",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70211",
+        "name": "Thalara",
+        "district": "Bajhang",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70106",
+        "name": "Badimalika",
+        "district": "Bajura",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70108",
+        "name": "Budhiganga",
+        "district": "Bajura",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70103",
+        "name": "Budhinanda",
+        "district": "Bajura",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70101",
+        "name": "Himali",
+        "district": "Bajura",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70105",
+        "name": "Jagannath",
+        "district": "Bajura",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70107",
+        "name": "Khaptad Chhededaha",
+        "district": "Bajura",
+        "medium": "both",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70104",
+        "name": "Swami Kartik Khapar",
+        "district": "Bajura",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70109",
+        "name": "Triveni",
+        "district": "Bajura",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70506",
+        "name": "Aalital",
+        "district": "Dadeldhura",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70502",
+        "name": "Amargadhi",
+        "district": "Dadeldhura",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70505",
+        "name": "Parashuram",
+        "district": "Dadeldhura",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70307",
+        "name": "Shailya Shikhar",
+        "district": "Darchula",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70608",
+        "name": "Badi Kedar",
+        "district": "Doti",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70609",
+        "name": "Jorayal",
+        "district": "Doti",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70602",
+        "name": "Sayal",
+        "district": "Doti",
+        "medium": "wireless",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Everest Wireless",
+        "code": "70801",
+        "name": "Mohanyal",
+        "district": "Kailali",
+        "medium": "fiber",
+        "source": "https://ewnet.com.np/coverage",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      }
+    ]
   }
 }
