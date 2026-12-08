@@ -2,6 +2,8 @@ name: Inspect public ISP logo artwork
 on:
   push:
     branches: [research/isp-logo-sources]
+  pull_request:
+    branches: [main]
 permissions:
   contents: read
 jobs:
