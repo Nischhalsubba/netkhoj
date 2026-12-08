@@ -9,3 +9,6 @@ main>p{margin-block:var(--cds-spacing-03)}.provider-grid{display:grid;grid-templ
 
 /* Carbon secondary link token provides stronger contrast on alternating evidence-table rows. */
 #regulatorDirectory cds-table-cell a,.research-register cds-table-cell a{color:var(--cds-link-secondary);text-decoration:underline}#regulatorDirectory cds-table-cell a:hover,.research-register cds-table-cell a:hover{color:var(--cds-link-primary-hover)}
+
+/* Keep package browsing above the fold; closed Carbon disclosure must not reserve its details. */
+@media(max-width:760px){.provider-information cds-accordion-item:not([open])>dl{display:none}.provider-information.panel{padding:var(--cds-spacing-03);margin-block-end:var(--cds-spacing-03)}main:has(#providerCatalog){padding-block-start:var(--cds-spacing-03)}.provider-identity{margin-block-end:var(--cds-spacing-03)}.provider-identity h1{font-size:1.5rem}.provider-identity+.notice{padding:var(--cds-spacing-03);margin-block:var(--cds-spacing-03);font-size:.75rem}.provider-package{margin-block:var(--cds-spacing-03)}.provider-package-heading{padding:var(--cds-spacing-03)}.provider-package-heading h3{font-size:1.25rem}}
