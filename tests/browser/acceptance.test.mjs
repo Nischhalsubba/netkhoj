@@ -10,7 +10,7 @@ const require=createRequire(import.meta.url),D=require('../../discovery.js');
 const root=path.resolve('dist'),out=path.resolve('qa-renders');
 const data=JSON.parse(await readFile('data.json','utf8'));
 const routes=['/','/coverage.html','/providers/','/connection.html','/account.html','/reviews.html','/admin.html',...data.providers.map(p=>'/providers/'+D.slug(p.name)+'/')];
-const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css'};
+const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp'};
 const digest=b=>createHash('sha256').update(b).digest('hex');
 async function withBrowser(fn){
  const server=createServer(async(req,res)=>{try{const u=new URL(req.url,'http://localhost');if(u.pathname.startsWith('/api/')){res.writeHead(503,{'Content-Type':'application/json'});res.end('{}');return}let p=path.resolve(root,'.'+decodeURIComponent(u.pathname));if(p!==root&&!p.startsWith(root+path.sep))throw Error();if((await stat(p)).isDirectory())p=path.join(p,'index.html');res.writeHead(200,{'Content-Type':mime[path.extname(p)]||'application/octet-stream'});res.end(await readFile(p))}catch{res.writeHead(404);res.end('Not found')}});
@@ -55,4 +55,16 @@ test('provider logo renderer uses local images with working error fallback',{tim
  await page.waitForFunction(()=>document.querySelector('#cards img[src="/assets/logos/broadlink.png"]')?.hidden===true);
  assert.equal(await failure.locator('..').locator('.provider-initials').isVisible(),true);assert.equal(await success.getAttribute('alt'),'');
  await page.locator('#tray a[href="#compare"]').click();assert.equal(await page.locator('#comparison img[src="/assets/logos/alisha-link.png"]').count(),1);
+}));
+
+test('actual design-reference ISP images load from the built directory without network substitutions',{timeout:60000},async()=>withBrowser(async(page,base)=>{
+ await page.goto(base+'/providers/');
+ const images=page.locator('.isp-row .provider-mark img');
+ assert.equal(await images.count(),13);
+ await page.waitForFunction(()=>Array.from(document.querySelectorAll('.isp-row .provider-mark img')).length===13&&Array.from(document.querySelectorAll('.isp-row .provider-mark img')).every(i=>i.complete&&i.naturalWidth>1&&!i.hidden));
+ assert.equal(await page.locator('.isp-row').filter({hasText:'Nepal Telecom'}).locator('.provider-mark img').count(),0);
+ await page.goto(base+'/?selected=o086#plans');
+ await page.waitForFunction(()=>Array.from(document.querySelectorAll('#cards .provider-mark img')).some(i=>i.complete&&i.naturalWidth>1&&!i.hidden));
+ await page.locator('#tray a[href="#compare"]').click();
+ await page.waitForFunction(()=>Array.from(document.querySelectorAll('#comparison .provider-mark img')).some(i=>i.complete&&i.naturalWidth>1&&!i.hidden));
 }));

@@ -1,6 +1,6 @@
 {
   "reviewedOn": "2026-12-08",
-  "policy": "No logo display before explicit scope-specific permission or applicable published licence is verified. Public website artwork is not clearance. Do not store private correspondence, personal information or credentials in git.",
+  "policy": "Owner authorizes independent identification using existing design-reference artwork (2026-12-08), not an assertion of open-source licensing, current branding or provider consent. Explicit known restrictions, objections and missing assets retain neutral marks. Do not store private correspondence, credentials or private design links.",
   "providers": [
     {
       "provider": "Nepal Telecom",
@@ -20,7 +20,8 @@
       "sourceReview": {
         "source": "https://www.ntc.net.np/post/important-notice-about-logo",
         "finding": "Official notice requests prior written consent; retain neutral mark."
-      }
+      },
+      "identificationAuthorization": "withheld-explicit-restriction"
     },
     {
       "provider": "WorldLink",
@@ -33,15 +34,22 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials",
+      "publicMark": "reference-logo",
       "policyLead": "https://worldlink.com.np/a-fresh-identity-worldlink-new-logo/",
-      "localAsset": null,
-      "assetSha256": null,
+      "localAsset": "assets/logos/worldlink.png",
+      "assetSha256": "eb75b059b179735e900198596ed852b9c89dbbc4403cf098965abd659b47883c",
       "sourceReview": {
         "source": "https://worldlink.com.np/a-fresh-identity-worldlink-new-logo/",
         "finding": "Official post dated 2026-08-06 documents refreshed identity unveiled after March 2025 milestone; historical 2020 Commons logo not accepted as current.",
         "secondary": "https://commons.wikimedia.org/wiki/File:Worldlink_Logo.svg"
-      }
+      },
+      "assetOrigin": "existing design reference artwork",
+      "identificationAuthorization": "owner-authorized",
+      "authorizationDate": "2026-12-08",
+      "identificationUses": [
+        "public-web-identification"
+      ],
+      "restrictionReview": "limited; no specific identification prohibition established in retrieved evidence"
     },
     {
       "provider": "Vianet",
@@ -54,15 +62,22 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials",
+      "publicMark": "reference-logo",
       "policyLead": "https://www.vianet.com.np/logos/",
-      "localAsset": null,
-      "assetSha256": null,
+      "localAsset": "assets/logos/vianet.png",
+      "assetSha256": "b372daac25d68fd59918c3302c7e0d7ec68a14d7b4abe00a3aaaab1cb16ab9a4",
       "sourceReview": {
         "source": "https://www.vianet.com.np/logos/",
         "finding": "Official brand-assets page lists logo sizes and PDF; public availability does not establish the required reuse scope. Direct image retrieval unavailable.",
         "secondary": "https://commons.wikimedia.org/wiki/File:Vianetlogo.png"
-      }
+      },
+      "assetOrigin": "existing design reference artwork",
+      "identificationAuthorization": "owner-authorized",
+      "authorizationDate": "2026-12-08",
+      "identificationUses": [
+        "public-web-identification"
+      ],
+      "restrictionReview": "limited; no specific identification prohibition established in retrieved evidence"
     },
     {
       "provider": "DishHome",
@@ -75,14 +90,21 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials",
-      "localAsset": null,
-      "assetSha256": null,
+      "publicMark": "reference-logo",
+      "localAsset": "assets/logos/dishhome.png",
+      "assetSha256": "ad01f75d899dde3929c904777fe47ac431ae7803077c28c9ac7394bf3f6b74b1",
       "sourceReview": {
         "source": "https://commons.wikimedia.org/wiki/File:DishHome_Logo.svg",
         "finding": "Commons index marks a 2020 logo as public domain for copyright; current identity and trademark scope unverified.",
         "secondary": "https://dishhome.com.np/pages/termsandcondition"
-      }
+      },
+      "assetOrigin": "existing design reference artwork",
+      "identificationAuthorization": "owner-authorized",
+      "authorizationDate": "2026-12-08",
+      "identificationUses": [
+        "public-web-identification"
+      ],
+      "restrictionReview": "limited; no specific identification prohibition established in retrieved evidence"
     },
     {
       "provider": "Classic Tech",
@@ -95,13 +117,20 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials",
-      "localAsset": null,
-      "assetSha256": null,
+      "publicMark": "reference-logo",
+      "localAsset": "assets/logos/classic-tech.png",
+      "assetSha256": "832f1a835e0c03b4b5692d66ad59aa92410f3420a9e6897408557c2e20b01f57",
       "sourceReview": {
         "source": "https://classic.com.np/residential",
         "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
-      }
+      },
+      "assetOrigin": "existing design reference artwork",
+      "identificationAuthorization": "owner-authorized",
+      "authorizationDate": "2026-12-08",
+      "identificationUses": [
+        "public-web-identification"
+      ],
+      "restrictionReview": "limited; no specific identification prohibition established in retrieved evidence"
     },
     {
       "provider": "Subisu",
@@ -114,13 +143,20 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials",
-      "localAsset": null,
-      "assetSha256": null,
+      "publicMark": "reference-logo",
+      "localAsset": "assets/logos/subisu.jpg",
+      "assetSha256": "ac0775e284262deaadfb8a29b47eb1ec3fbd14900e3212373fe0fa1c721bf972",
       "sourceReview": {
         "source": "https://commons.wikimedia.org/wiki/File:Subisu_Logo.svg",
         "finding": "Commons index marks a 2020 logo as public domain for copyright; full source and current identity/mark-use terms not verified."
-      }
+      },
+      "assetOrigin": "existing design reference artwork",
+      "identificationAuthorization": "owner-authorized",
+      "authorizationDate": "2026-12-08",
+      "identificationUses": [
+        "public-web-identification"
+      ],
+      "restrictionReview": "limited; no specific identification prohibition established in retrieved evidence"
     },
     {
       "provider": "Websurfer",
@@ -133,13 +169,20 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials",
-      "localAsset": null,
-      "assetSha256": null,
+      "publicMark": "reference-logo",
+      "localAsset": "assets/logos/websurfer.jpg",
+      "assetSha256": "f41d42faabfa65af430506bc6cf7bff06f5f1768f2112890e6b91bbed406e93d",
       "sourceReview": {
         "source": "https://websurfer.com.np/home_package",
         "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
-      }
+      },
+      "assetOrigin": "existing design reference artwork",
+      "identificationAuthorization": "owner-authorized",
+      "authorizationDate": "2026-12-08",
+      "identificationUses": [
+        "public-web-identification"
+      ],
+      "restrictionReview": "limited; no specific identification prohibition established in retrieved evidence"
     },
     {
       "provider": "WiFi Nepal",
@@ -152,13 +195,20 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials",
-      "localAsset": null,
-      "assetSha256": null,
+      "publicMark": "reference-logo",
+      "localAsset": "assets/logos/wifi-nepal.jpg",
+      "assetSha256": "e91974b59f4f6b788d85870def8a672f4580de204b25f2d5f7c270e02e5ad8ac",
       "sourceReview": {
         "source": "https://wifinepal.com.np/plan/",
         "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
-      }
+      },
+      "assetOrigin": "existing design reference artwork",
+      "identificationAuthorization": "owner-authorized",
+      "authorizationDate": "2026-12-08",
+      "identificationUses": [
+        "public-web-identification"
+      ],
+      "restrictionReview": "limited; no specific identification prohibition established in retrieved evidence"
     },
     {
       "provider": "TechMinds",
@@ -171,13 +221,20 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials",
-      "localAsset": null,
-      "assetSha256": null,
+      "publicMark": "reference-logo",
+      "localAsset": "assets/logos/techminds.jpg",
+      "assetSha256": "d5d272cd754a80007b56e9d5edae74f4b75dc5b80ad699ca75855902f1e24d3e",
       "sourceReview": {
         "source": "https://www.techminds.com.np/",
         "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
-      }
+      },
+      "assetOrigin": "existing design reference artwork",
+      "identificationAuthorization": "owner-authorized",
+      "authorizationDate": "2026-12-08",
+      "identificationUses": [
+        "public-web-identification"
+      ],
+      "restrictionReview": "limited; no specific identification prohibition established in retrieved evidence"
     },
     {
       "provider": "CGNet",
@@ -190,13 +247,20 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials",
-      "localAsset": null,
-      "assetSha256": null,
+      "publicMark": "reference-logo",
+      "localAsset": "assets/logos/cgnet.png",
+      "assetSha256": "9ddf55dc8e68f748073f266238af280a8ce26aef237d79952e6f81dede632203",
       "sourceReview": {
         "source": "https://cgnet.com.np/wifi-six",
         "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
-      }
+      },
+      "assetOrigin": "existing design reference artwork",
+      "identificationAuthorization": "owner-authorized",
+      "authorizationDate": "2026-12-08",
+      "identificationUses": [
+        "public-web-identification"
+      ],
+      "restrictionReview": "limited; no specific identification prohibition established in retrieved evidence"
     },
     {
       "provider": "Sajilo Net",
@@ -247,13 +311,20 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials",
-      "localAsset": null,
-      "assetSha256": null,
+      "publicMark": "reference-logo",
+      "localAsset": "assets/logos/broadlink.png",
+      "assetSha256": "29b2b31f5cec88282e3e8049ac4e83c0a2ca935aeafb82aa6aeacd24e6aae8d9",
       "sourceReview": {
         "source": "https://broadlink.com.np/broad-fiber/",
         "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
-      }
+      },
+      "assetOrigin": "existing design reference artwork",
+      "identificationAuthorization": "owner-authorized",
+      "authorizationDate": "2026-12-08",
+      "identificationUses": [
+        "public-web-identification"
+      ],
+      "restrictionReview": "limited; no specific identification prohibition established in retrieved evidence"
     },
     {
       "provider": "Konnect Nepal",
@@ -304,13 +375,20 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials",
-      "localAsset": null,
-      "assetSha256": null,
+      "publicMark": "reference-logo",
+      "localAsset": "assets/logos/arrownet.jpg",
+      "assetSha256": "5279a0d4588e10ce8a822ba40655fc31216ffb632686af88b87f42fd0dd62838",
       "sourceReview": {
         "source": "https://arrownet.com.np/tariff",
         "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
-      }
+      },
+      "assetOrigin": "existing design reference artwork",
+      "identificationAuthorization": "owner-authorized",
+      "authorizationDate": "2026-12-08",
+      "identificationUses": [
+        "public-web-identification"
+      ],
+      "restrictionReview": "limited; no specific identification prohibition established in retrieved evidence"
     },
     {
       "provider": "Pokhara Internet",
@@ -399,13 +477,20 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials",
-      "localAsset": null,
-      "assetSha256": null,
+      "publicMark": "reference-logo",
+      "localAsset": "assets/logos/alisha-link.png",
+      "assetSha256": "2fb74d08542bb3194d1928c4568ea47d8a6a4036306ee127edafb34ca4c75ad2",
       "sourceReview": {
         "source": "https://alishalink.com.np/",
         "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
-      }
+      },
+      "assetOrigin": "existing design reference artwork",
+      "identificationAuthorization": "owner-authorized",
+      "authorizationDate": "2026-12-08",
+      "identificationUses": [
+        "public-web-identification"
+      ],
+      "restrictionReview": "limited; no specific identification prohibition established in retrieved evidence"
     },
     {
       "provider": "NepaLink",
@@ -418,13 +503,20 @@
       "evidenceUrl": null,
       "permittedUses": null,
       "validUntil": null,
-      "publicMark": "neutral-initials",
-      "localAsset": null,
-      "assetSha256": null,
+      "publicMark": "reference-logo",
+      "localAsset": "assets/logos/nepalink.png",
+      "assetSha256": "407b3e71f3031f6e315bb9679e26e46316caae332528cbe12d0ba29664d51433",
       "sourceReview": {
         "source": "https://nepalink.com.np/plans.html",
         "finding": "Existing official website lead only; current logo asset and applicable terms still require review."
-      }
+      },
+      "assetOrigin": "existing design reference artwork",
+      "identificationAuthorization": "owner-authorized",
+      "authorizationDate": "2026-12-08",
+      "identificationUses": [
+        "public-web-identification"
+      ],
+      "restrictionReview": "limited; no specific identification prohibition established in retrieved evidence"
     },
     {
       "provider": "Next Geekers",
