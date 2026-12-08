@@ -5,6 +5,9 @@ Independent internet service provider comparison platform for Nepal. v0.19 provi
 ## Run locally
 Open index.html in a browser or run `python -m http.server 8000` and visit http://localhost:8000. No runtime packages are needed for archived browsing. Install locked development/server dependencies using `npm ci --ignore-scripts` before running `npm test` and `npm run build`.
 
+## Design system
+The browse experience uses a NetKhoj blue theme adapted from Material Design 3 semantic color roles, shape and card/button/filter patterns. See [consumer design guide](docs/material-design-guide.md). This is a native HTML/CSS implementation of the guidelines, not the official Material Web package.
+
 ## Features
 Default one lowest monthly matching offer per priced ISP; view other matching plans, switch the displayed plan without changing comparison selections, or use All packages. Location search supports a curated province/district/city list; archived area records and official branch leads remain distinct. Branch leads are opt-in, never address confirmation. Unpriced providers retain NA. See [regional evidence](docs/regional-evidence-2026-12-08.md).
 
