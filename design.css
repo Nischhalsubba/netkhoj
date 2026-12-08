@@ -342,3 +342,6 @@ button,summary,input,select,a{touch-action:manipulation}
 /* Official Carbon elements in the retained responsive layout. */
 #plans cds-search,#plans cds-combo-box{display:block;width:100%;min-width:0}
 #plans cds-tile.provider-group{display:block;min-width:0}
+
+/* Real Carbon Select, with component-owned labels and interactive states. */
+cds-select{display:block;min-width:0;width:100%}.result-options>div{min-width:0}.result-options cds-select{width:100%;min-width:0}
