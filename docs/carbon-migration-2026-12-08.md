@@ -52,3 +52,7 @@ The existing UI is native HTML, generated HTML and JavaScript. Carbon MCP Web Co
 ## Actual progress
 
 Source inspection, official Web Component example retrieval, baseline Carbon audit, isolated branch and initial browser acceptance gate. Local GitHub/npm DNS inaccessible; no npm install or lock regeneration executed. No Figma modification, production component migration, passing new tests, merge or deploy yet.
+
+## Phase 3 implementation checkpoint
+
+Merged baseline: PR #32 (Search, ComboBox, Tile, Tag, white tokens). PR #33 adds 11 homepage Selects, seven NumberInputs, Checkbox, TextInput, DataTable, Modal, Carbon Button (36 static non-submit actions plus generated actions), advanced/evidence Accordion, coverage ComboBox/Tile, diagnostic consent Checkbox, review Select, locally pinned IBM Plex Sans and generated spacing. Native secure account/admin forms, UI shell, remaining package expansion, MultiSelect, notification/loading, pagination, tooltip, responsive grid and remaining legacy CSS are not complete. Carbon MCP audit at de266538: 12 files, 931 automated flags, 916 in design.css. Browser/axe/visual review and exact-head CI must be green before merge; no Figma modifications or production deployment yet. Existing data and logo assets are not modified by these commits.
