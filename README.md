@@ -40,10 +40,10 @@ See [monitoring and discovery](docs/monitoring-discovery.md). All sources are di
 [Opt-in notification handover](docs/price-alerts.md). Automatic publication events; manual private inbox refresh, no email/push delivery.
 
 ## Offline candidate extraction
-[Source-specific extraction workflow](docs/source-extraction.md). Nine supported snapshot formats; candidate-only output, never automatic publication.
+[Source-specific extraction workflow](docs/source-extraction.md). Fourteen supported snapshot formats; candidate-only output, never automatic publication.
 
 ## Release preparation
-[Source audit](docs/source-audit-2026-12-04.md) · [Cloudflare preview checklist](docs/cloudflare-release.md). No production deployment or fresh price publication.
+[Source audit](docs/source-audit-2026-12-04.md) · [Cloudflare preview checklist](docs/cloudflare-release.md). No production deployment or fresh price publication. [December 8 provider evidence](docs/provider-evidence-2026-12-08.md) · [Licence-name reconciliation](docs/licence-reconciliation.json) · [Logo rights register](docs/logo-rights-register.json) · [Unsent permission drafts](docs/logo-permission-drafts.md) · [Offline release readiness](docs/release-readiness-2026-12-08.md).
 
 ## Preview verification
 See [release security audit](docs/preview-audit.md) and [source recheck](docs/source-recheck-2026-12-04.md). CI creates a downloadable preview archive. No deployment performed.
