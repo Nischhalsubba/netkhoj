@@ -71,7 +71,20 @@ function konnect(lines){
  }
  return dedup(out);
 }
+function firstlink(lines){
+ const s=section(lines,/^Home$/,/^Business$/);
+ if(!s||!lines.slice(0,s.from).includes('Internet Packages')||!lines.slice(0,s.from).includes('Simple yearly packages with high-speed internet and dual-band WiFi router included.'))return [];
+ const re=/^(Home Basic|Home Premium \+ IPTV)$/,out=[];
+ for(const {items} of cards(s,re)){
+  const a=items.map(x=>x.v),m=/^Rs\.\s*([\d,.]+)\/year$/.exec(a[1]||''),n=positive(m?.[1]);
+  const basic=a[0]==='Home Basic',speed=basic?100:150;
+  if(n===null||!(basic?/^100 Mbps internet package with dual-band WiFi router\./:/^150 Mbps internet with IPTV and dual-band WiFi router\./).test(a[2]||'')||a.slice(3).some(l=>/^Rs\./.test(l)))return [];
+  out.push(row('Firstlink',speed,12,n,a[0],null,items[1].line));
+ }
+ return out.length===2?dedup(out):[];
+}
 const parsers=new Map([
+ ['https://firstlink.net.np/',firstlink],
  ['https://broadlink.com.np/broad-fiber/',broadlink],
  ['https://alishalink.com.np/',alisha],
  ['https://www.fiberworld.net.np/home-internet',fiberworld],
