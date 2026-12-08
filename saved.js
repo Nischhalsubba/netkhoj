@@ -5,10 +5,10 @@ const text=(s,max)=>typeof s==='string'&&s.trim().length>0&&s.length<=max;
 const date=s=>typeof s==='string'&&Number.isFinite(Date.parse(s));
 const identity=o=>JSON.stringify([o.isp,o.speed,o.variant,o.months,o.eligibility,o.basis]);
 function validOffer(o,mode){
- return o&&text(o.id,100)&&text(o.isp,160)&&Number.isInteger(o.speed)&&o.speed>0&&text(o.variant,160)&&Number.isInteger(o.months)&&o.months>0&&['new','renewal','unspecified'].includes(o.eligibility)&&['subscription','new connection total'].includes(o.basis)&&validPrice(o.price)&&(mode==='verified'?o.status==='verified'&&date(o.verified_at):['archived','archived calculated'].includes(o.status));
+ return o&&text(o.id,100)&&text(o.isp,160)&&Number.isInteger(o.speed)&&o.speed>0&&text(o.variant,160)&&Number.isInteger(o.months)&&o.months>0&&['new','renewal','unspecified'].includes(o.eligibility)&&(mode==='published'?o.basis==='posted price':['subscription','new connection total'].includes(o.basis))&&validPrice(o.price)&&(mode==='verified'?o.status==='verified'&&date(o.verified_at):mode==='published'?o.status==='published reference'&&o.verified_at==null:['archived','archived calculated'].includes(o.status));
 }
 function createSaved({name,offers,mode,query,id,now}){
- if(!text(name,80)||!text(id,80)||!date(now)||!['archive','verified'].includes(mode)||!Array.isArray(offers)||offers.length<1||offers.length>4||new Set(offers.map(o=>o?.id)).size!==offers.length||!offers.every(o=>validOffer(o,mode)))throw Error('Invalid saved comparison');
+ if(!text(name,80)||!text(id,80)||!date(now)||!['archive','verified','published'].includes(mode)||!Array.isArray(offers)||offers.length<1||offers.length>4||new Set(offers.map(o=>o?.id)).size!==offers.length||!offers.every(o=>validOffer(o,mode)))throw Error('Invalid saved comparison');
  const q=typeof query==='string'&&query.startsWith('?')&&query.length<=2048?query:'';
  return {id,name:name.trim(),mode,query:q,savedAt:now,offers:offers.map(o=>({id:o.id,isp:o.isp,speed:o.speed,variant:o.variant,months:o.months,eligibility:o.eligibility,basis:o.basis,price:o.price,status:o.status,verified_at:o.verified_at??null}))};
 }
