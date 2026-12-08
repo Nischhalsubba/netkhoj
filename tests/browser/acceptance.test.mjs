@@ -34,3 +34,12 @@ test('secondary and authenticated workflow fixtures, keyboard activation and con
  await page.goto(base+'/coverage.html');await page.locator('#area').fill('unrecorded-area-fixture');await page.getByText(/0 recorded area leads/).waitFor();
  await page.route('**/api/connection/ping',async r=>{await new Promise(resolve=>setTimeout(resolve,500));try{await r.fulfill({status:204,body:''})}catch{}});await page.goto(base+'/connection.html');await page.locator('#consent').check();await page.locator('#startTest').click();await page.getByText('Measuring round-trip time…').waitFor();await page.locator('#consent').uncheck();await page.getByText('Test stopped or timed out. No complete result.').waitFor();assert.equal(await page.locator('#latency').textContent(),'Not measured');assert.equal(await page.locator('#startTest').isDisabled(),true);
 }));
+
+test('Figma filter and tools surfaces preserve selected offers and keyboard access',{timeout:120000},async()=>withBrowser(async(page,base)=>{
+ await page.setViewportSize({width:390,height:844});await page.goto(base+'/?selected=o001#plans');await page.locator('#cards article').first().waitFor();
+ const chip=page.locator('#durationOptions label').first();assert.equal(await chip.locator('.duration-state').textContent(),'On');await chip.click();assert.equal(await chip.locator('.duration-state').textContent(),'Off');
+ await page.locator('#filterPlans').click();const dialog=page.locator('#filterDialog');assert.equal(await dialog.isVisible(),true);await dialog.getByRole('button',{name:'WorldLink',exact:true}).click();assert.equal(await page.locator('#provider').inputValue(),'WorldLink');await dialog.getByRole('button',{name:'Done',exact:true}).click();assert.equal(await dialog.isVisible(),false);assert.equal(await page.locator('#trayText').textContent(),'1 package selected');
+ await page.locator('#filterPlans').click();await page.keyboard.press('Escape');assert.equal(await dialog.isVisible(),false);assert.equal(await page.locator('#filterPlans').evaluate(e=>e===document.activeElement),true);
+ await page.locator('.utility-nav summary').click();await page.getByRole('heading',{name:'More tools',exact:true}).waitFor();await page.getByRole('button',{name:'Back to plans',exact:true}).click();assert.equal(await page.locator('.utility-nav').evaluate(e=>e.open),false);
+ await page.goto(base+'/providers/');assert.equal(await page.locator('header nav a').count(),1);assert.equal(await page.locator('.isp-row').count(),24);
+}));
