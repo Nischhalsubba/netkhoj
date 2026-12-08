@@ -1,0 +1,272 @@
+{
+  "reviewedOn": "2026-12-08",
+  "source": "https://nta.gov.np/license",
+  "registerReportedInternetWithEmail": 103,
+  "scope": "Name match in retrieved register; not proof of active residential service, renewal, or absence of cancellation. No public directory expansion.",
+  "providers": [
+    {
+      "provider": "Nepal Telecom",
+      "legalNameCandidate": "Nepal Doorsanchar Company Limited",
+      "licenceNumberCandidate": "1-189",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "WorldLink",
+      "legalNameCandidate": "WorldLink Communications Ltd.",
+      "licenceNumberCandidate": "1-186",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://worldlink.com.np/internet-plans/worldlink-6g/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Vianet",
+      "legalNameCandidate": "Vianet Communication Ltd.",
+      "licenceNumberCandidate": "1-191",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://www.vianet.com.np/plans-and-prices/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "DishHome",
+      "legalNameCandidate": "Dish Media Network Ltd.",
+      "licenceNumberCandidate": "1-169",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://dishhome.com.np/internet/plans",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Classic Tech",
+      "legalNameCandidate": "Classic Tech Pvt. Ltd.",
+      "licenceNumberCandidate": "1-65",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://classic.com.np/residential",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Subisu",
+      "legalNameCandidate": "Subisu Limited",
+      "licenceNumberCandidate": "1-23",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://subisu.net.np/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Websurfer",
+      "legalNameCandidate": "Websurfer Nepal Communication System Pvt. Ltd.",
+      "licenceNumberCandidate": "1-20",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://websurfer.com.np/home_package",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "WiFi Nepal",
+      "legalNameCandidate": "Wifi Nepal Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://wifinepal.com.np/plan/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "TechMinds",
+      "legalNameCandidate": "Techminds Network Limited",
+      "licenceNumberCandidate": "1-70",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://www.techminds.com.np/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "CGNet",
+      "legalNameCandidate": "C. G. Communications Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://cgnet.com.np/wifi-six",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Sajilo Net",
+      "legalNameCandidate": "Sajilo Net Pvt. Ltd.",
+      "licenceNumberCandidate": "1-83",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://sajilonet.com.np/packages",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Fiberworld",
+      "legalNameCandidate": "Fiberworld Communication Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://fiberworld.net.np/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Broadlink",
+      "legalNameCandidate": "Broadlink Network & Communication Limited",
+      "licenceNumberCandidate": "1-38",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://broadlink.com.np/broad-fiber/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Konnect Nepal",
+      "legalNameCandidate": "Konnect Nepal Networks Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://konnectnepal.com/home-plans/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Everest Wireless",
+      "legalNameCandidate": "Everest Wireless Network Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://ewnet.com.np/packages",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Arrownet",
+      "legalNameCandidate": "Arrownet Pvt. Ltd.",
+      "licenceNumberCandidate": "1-51",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://arrownet.com.np/tariff",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Pokhara Internet",
+      "legalNameCandidate": "Pokhara Internet Pvt. Ltd.",
+      "licenceNumberCandidate": "1-60",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://pokharainternet.com.np/resident/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "SmartLink",
+      "legalNameCandidate": "SmartLink Telecommunications Pvt. Ltd.",
+      "licenceNumberCandidate": "1-97",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://smartlinkisp.com.np/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Firstlink",
+      "legalNameCandidate": "Firstlink Communications Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://firstlink.net.np/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Chitrawan Unique Net",
+      "legalNameCandidate": "Chitrawan Unique Net Pvt. Ltd.",
+      "licenceNumberCandidate": "1-81",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://chitrawanunique.net.np/plans",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Alisha Link",
+      "legalNameCandidate": "Alisha Communication Link Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://alishalink.com.np/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "NepaLink",
+      "legalNameCandidate": "Nepalink Communication Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://nepalink.com.np/plans.html",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Next Geekers",
+      "legalNameCandidate": "Next geekers Pvt. Ltd.",
+      "licenceNumberCandidate": "1-98",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://www.nextgeekers.com.np/plans",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "iZone",
+      "legalNameCandidate": "I. Zone Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://izone.net.np/",
+      "reviewedOn": "2026-12-08"
+    }
+  ]
+}
