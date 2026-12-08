@@ -359,3 +359,6 @@ button,summary,input,select,a{touch-action:manipulation}
  #plans .provider-group>.flat-offer .flat-action>.package-options{flex-basis:124px}
  #plans .provider-group>.flat-offer .flat-action>.package-options button{font-size:12px;padding-inline:8px}
 }
+
+/* Keep the alternate-plan and compare actions in matching DOM and visual order. */
+#plans .provider-group>.flat-offer .flat-action>button,#plans .provider-group>.flat-offer .flat-action>.package-options{order:0}

@@ -410,3 +410,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 - Initial test-only CI 48020397203 passed 151 core tests but exposed a missing closing parenthesis in the new browser test, so red geometry evidence was not obtained. Corrected test syntax and added actual desktop/mobile screenshot evidence capture. Re-run required before merge.
 
 - CI 48020894060: 151/151 core tests, build and PostgreSQL passed; 11/14 browser tests passed including new card hierarchy/interaction regression. Three legacy browser smoke tests failed at 768px because the new filter panel's 16px padding plus border exceeds the previous 32px inset limit. Inspected actual desktop/mobile CI screenshots; cards/price emphasis present. Reduced desktop/tablet panel padding to 14px, combined compare/disclosure actions in a shared row, and allocated half mobile card width to monthly price with a smaller unit. Full re-run required. No tests weakened.
+
+- Final targeted markup inspection corrected the monthly-unit span to the actual offer row (not the shortlist) and synchronized DOM order with the shared action row. Exact-head browser CI must cover this revision.
