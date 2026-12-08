@@ -18,7 +18,7 @@
  function providerMark(name,logos=globalThis.NetKhojLogoAssets||{}){
   const label=String(name??'').trim(),parts=label.split(/\s+/),initials=(parts.length>1?parts.map(x=>x[0]).join(''):label).slice(0,3).toUpperCase()||'?';
   const key=slug(label),asset=Object.hasOwn(logos||{},label)?logos[label]:null;
-  const approved=key&&typeof asset==='string'&&['png','webp'].some(ext=>asset==='/assets/logos/'+key+'.'+ext);
+  const approved=key&&typeof asset==='string'&&['png','webp','jpg'].some(ext=>asset==='/assets/logos/'+key+'.'+ext);
   return '<span class="provider-mark" aria-hidden="true"><span class="provider-initials">'+escape(initials)+'</span>'+(approved?'<img src="'+asset+'" alt="" width="40" height="40" decoding="async">':'')+'</span>';
  }
  return {coverageLeads,slug,addressEvidence,providerMark};

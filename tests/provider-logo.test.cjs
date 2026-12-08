@@ -48,3 +48,11 @@ test('owner-approved independent identification assets are packaged without impl
  }
  assert.equal(logos['Nepal Telecom'],undefined);
 });
+
+test('owner authorization is not interchangeable with provider clearance, and withdrawal blocks rendering',()=>{
+ const path=require('node:path'),data=require('../data.json'),rights=require('../docs/logo-rights-register.json');
+ const {approvedLogos}=require('../scripts/logo-assets.cjs'),row=rights.providers.find(p=>p.provider==='Vianet');
+ const map=r=>approvedLogos(path.resolve(__dirname,'..'),{providers:[r]},data.providers,'2026-12-08');
+ assert.ok(map(row).Vianet);assert.equal(row.permissionStatus,'not-established');
+ for(const patch of [{identificationAuthorization:'withdrawn'},{identificationAuthorization:'withheld-explicit-restriction'},{identificationAuthorization:null},{identificationUses:[]},{assetSha256:'0'.repeat(64)}])assert.deepEqual(map({...row,...patch}),{});
+});
