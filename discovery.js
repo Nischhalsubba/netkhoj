@@ -13,7 +13,15 @@
   try{const u=new URL(e.source);if(u.protocol!=='https:'||u.username||u.password)return none}catch{return none}
   return {status:e.status==='available'?'provider-reported-available':'provider-reported-unavailable',provider:e.provider,observedAt:e.observedAt,expiresAt:e.expiresAt};
  }
- return {coverageLeads,slug,addressEvidence};
+
+ const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function providerMark(name,logos=globalThis.NetKhojLogoAssets||{}){
+  const label=String(name??'').trim(),parts=label.split(/\s+/),initials=(parts.length>1?parts.map(x=>x[0]).join(''):label).slice(0,3).toUpperCase()||'?';
+  const key=slug(label),asset=Object.hasOwn(logos||{},label)?logos[label]:null;
+  const approved=key&&typeof asset==='string'&&['png','webp'].some(ext=>asset==='/assets/logos/'+key+'.'+ext);
+  return '<span class="provider-mark" aria-hidden="true"><span class="provider-initials">'+escape(initials)+'</span>'+(approved?'<img src="'+asset+'" alt="" width="40" height="40" decoding="async">':'')+'</span>';
+ }
+ return {coverageLeads,slug,addressEvidence,providerMark};
 });
 
 /* Shared archive shortlist on generated provider catalog pages. No verified-mode writes. */
@@ -26,4 +34,12 @@ if(typeof document!=='undefined'&&document.getElementById('providerCatalog')){
  document.getElementById('providerClear').addEventListener('click',()=>{selected.clear();save();(buttons[0]||catalog.querySelector('a'))?.focus()});
  const information=document.querySelector('.provider-information'),compact=matchMedia('(max-width:760px)');if(information){information.open=!compact.matches;compact.addEventListener('change',e=>{information.open=!e.matches})}
  restore();render();window.addEventListener('pageshow',e=>{if(e.persisted){restore();render()}})
+}
+
+/* Capture image load failures even when the catalog is re-rendered. */
+if(typeof document!=='undefined'){
+ function checkLogo(img){if(img.matches?.('.provider-mark img')&&img.complete&&img.naturalWidth===0)img.hidden=true}
+ document.addEventListener('error',event=>{if(event.target.matches?.('.provider-mark img'))event.target.hidden=true},true);
+ document.querySelectorAll('.provider-mark img').forEach(checkLogo);
+ document.addEventListener('DOMContentLoaded',()=>document.querySelectorAll('.provider-mark img').forEach(checkLogo),{once:true});
 }
