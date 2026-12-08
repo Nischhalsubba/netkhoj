@@ -158,10 +158,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 50 GB/day, then 5 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "50 GB/day, then 5 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o002",
@@ -173,10 +184,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 50 GB/day, then 5 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "50 GB/day, then 5 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o003",
@@ -188,10 +210,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 50 GB/day, then 5 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "50 GB/day, then 5 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o004",
@@ -203,10 +236,21 @@
       "variant": "Internet only",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 0 in published multi-year tariff; CPE and up to 100m fibre included; 3000 NT-NT voice minutes yearly stated; ownership tax applies if new telephone connection.; NPR 665 when applicable to new voice connection; FUP NA — multi-year-specific FUP not stated.",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 0 in published multi-year tariff",
+        "equipment": "CPE and up to 100m fibre included; 3000 NT-NT voice minutes yearly stated; ownership tax applies if new telephone connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "NA — multi-year-specific FUP not stated",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o005",
@@ -218,10 +262,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 75 GB/day, then 10 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "75 GB/day, then 10 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o006",
@@ -233,10 +288,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 75 GB/day, then 10 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "75 GB/day, then 10 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o007",
@@ -248,10 +314,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 75 GB/day, then 10 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "75 GB/day, then 10 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o008",
@@ -263,10 +340,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 100 GB/day, then 15 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "100 GB/day, then 15 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o009",
@@ -278,10 +366,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 100 GB/day, then 15 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "100 GB/day, then 15 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o010",
@@ -293,10 +392,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 100 GB/day, then 15 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "100 GB/day, then 15 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o011",
@@ -308,10 +418,21 @@
       "variant": "Internet only",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 0 in published multi-year tariff; CPE and up to 100m fibre included; 3000 NT-NT voice minutes yearly stated; ownership tax applies if new telephone connection.; NPR 665 when applicable to new voice connection; FUP NA — multi-year-specific FUP not stated.",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 0 in published multi-year tariff",
+        "equipment": "CPE and up to 100m fibre included; 3000 NT-NT voice minutes yearly stated; ownership tax applies if new telephone connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "NA — multi-year-specific FUP not stated",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o012",
@@ -323,10 +444,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 150 GB/day, then 20 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "150 GB/day, then 20 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o013",
@@ -338,10 +470,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 150 GB/day, then 20 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "150 GB/day, then 20 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o014",
@@ -353,10 +496,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 150 GB/day, then 20 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "150 GB/day, then 20 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o015",
@@ -368,10 +522,21 @@
       "variant": "Internet only",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 0 in published multi-year tariff; CPE and up to 100m fibre included; 3000 NT-NT voice minutes yearly stated; ownership tax applies if new telephone connection.; NPR 665 when applicable to new voice connection; FUP NA — multi-year-specific FUP not stated.",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 0 in published multi-year tariff",
+        "equipment": "CPE and up to 100m fibre included; 3000 NT-NT voice minutes yearly stated; ownership tax applies if new telephone connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "NA — multi-year-specific FUP not stated",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o016",
@@ -383,10 +548,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 200 GB/day, then 50 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "200 GB/day, then 50 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o017",
@@ -398,10 +574,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 200 GB/day, then 50 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "200 GB/day, then 50 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o018",
@@ -413,10 +600,21 @@
       "variant": "Internet + telephone",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 500 additional in published tariff; Router excluded for monthly/quarterly; one router free with new yearly connection.; NPR 665 when applicable to new voice connection; FUP 200 GB/day, then 50 Mbps (published individual policy).",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 500 additional in published tariff",
+        "equipment": "Router excluded for monthly/quarterly; one router free with new yearly connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "200 GB/day, then 50 Mbps (published individual policy)",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o019",
@@ -428,10 +626,21 @@
       "variant": "Internet only",
       "basis": "subscription",
       "status": "archived",
-      "note": "",
+      "note": "Official tariff reference retrieved 8 Dec 2026 (cached, current validity unknown): Published tariff inclusive of tax; installation NPR 0 in published multi-year tariff; CPE and up to 100m fibre included; 3000 NT-NT voice minutes yearly stated; ownership tax applies if new telephone connection.; NPR 665 when applicable to new voice connection; FUP NA — multi-year-specific FUP not stated.",
       "source": "https://www.ntc.net.np/tariff/ftth-tariff",
       "snapshot": "2026-12-03",
-      "verified_at": null
+      "verified_at": null,
+      "tariffEvidence": {
+        "status": "Published reference; current validity unconfirmed",
+        "observedOn": "2026-12-08",
+        "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+        "tax": "Published tariff inclusive of tax",
+        "installation": "NPR 0 in published multi-year tariff",
+        "equipment": "CPE and up to 100m fibre included; 3000 NT-NT voice minutes yearly stated; ownership tax applies if new telephone connection.",
+        "ownershipTax": "NPR 665 when applicable to new voice connection",
+        "fup": "NA — multi-year-specific FUP not stated",
+        "renewal": "NA — same-plan renewal not separately stated"
+      }
     },
     {
       "id": "o020",
