@@ -404,3 +404,5 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-08 — Material Design 3-inspired provider redesign
 - Owner reported deployed v0.19 visual layout too sparse and requested established design framework. Added browser visual geometry regression before implementation. Existing vanilla HTML/CSS/JS stack, archive and comparison behavior to be retained. No paid dependencies or migration.
+
+- PR #30: design.css adopts Material Design 3 semantic role tokens and card/button/chip hierarchy; new two-column desktop / single-column tablet-mobile provider cards, prominent monthly price, compact speed/term/payment strips, visible compare and disclosure actions, calmer blue-tinted background and search panel. Existing native controls, comparison logic, archive notices, original 13 logos, area evidence and all-packages mode retained. Added guide docs/material-design-guide.md; no package/dependency or data changes. New browser test targets geometry, price emphasis, disclosure, switching, comparison and all-packages mode. Exact-head CI and rendered review pending; Figma remains v0.19 until separately synchronized.
