@@ -41,3 +41,10 @@ main.comparison-first{max-width:90rem}.page-title{align-items:center;margin-bloc
 
 /* Shared visual evidence follow-up: leave room for the fixed navigation on fragment jumps. */
 html{scroll-padding-block-start:var(--cds-spacing-09)}main section[id],main article[id]{scroll-margin-block-start:var(--cds-spacing-05)}.research-register h3{margin-block:var(--cds-spacing-05) var(--cds-spacing-03)}.research-register li{margin-block:var(--cds-spacing-02)}.research-register .scroll{margin-block:var(--cds-spacing-04)}.workflow-grid{align-items:start}#calculator .filters{align-items:end}
+
+/* Keep the last interactive controls outside the fixed comparison tray. */
+html:has(#tray:not([hidden])){scroll-padding-block-end:var(--cds-spacing-11)}
+body:has(#tray:not([hidden])) main{padding-block-end:var(--cds-spacing-12)}
+#catalogPagination{scroll-margin-block-end:var(--cds-spacing-10)}
+/* Preserve two compact primary filter columns on narrow mobile screens. */
+@media(max-width:671px){.primary-filters::part(grid){grid-template-columns:repeat(2,minmax(0,1fr))}.catalog-progress:has(#catalogLoading[hidden]) #liveStatus:empty{display:none}.catalog-progress:has(#catalogLoading[hidden]):has(#liveStatus:empty){display:none}.toolbar{margin-block:var(--cds-spacing-02)}.page-title h1{margin-block-start:0}.filter-rail{padding:var(--cds-spacing-03)}.filter-rail .filter-plan-action::part(button){min-height:40px}.results-pane #dataNotice{margin-block:var(--cds-spacing-02)}}

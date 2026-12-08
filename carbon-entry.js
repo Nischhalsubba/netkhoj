@@ -29,8 +29,10 @@ import '@carbon/web-components/es/components/multi-select/index.js';
 import '@carbon/web-components/es/components/pagination/index.js';
 import '@carbon/web-components/es/components/skeleton-text/index.js';
 // Close official side navigation on navigation and Escape, preserving the menu trigger.
-document.addEventListener('click',e=>{const link=e.target.closest('cds-side-nav-link');if(link){const nav=document.getElementById('shellSideNav');if(nav)nav.expanded=false}});
-document.addEventListener('keydown',e=>{const nav=document.getElementById('shellSideNav');if(e.key==='Escape'&&nav?.expanded){e.preventDefault();nav.expanded=false;document.getElementById('shellMenu')?.focus()}});
+document.addEventListener('cds-header-menu-button-toggled',e=>{if(e.target.id!=='shellMenu')return;const nav=document.getElementById('shellSideNav');if(nav)nav.expanded=!!e.target.active});
+function closeShellNav(){const nav=document.getElementById('shellSideNav'),menu=document.getElementById('shellMenu');if(nav)nav.expanded=false;if(menu)menu.active=false}
+document.addEventListener('click',e=>{if(e.target.closest('cds-side-nav-link'))closeShellNav()});
+document.addEventListener('keydown',e=>{const nav=document.getElementById('shellSideNav');if(e.key==='Escape'&&nav?.expanded){e.preventDefault();closeShellNav();document.getElementById('shellMenu')?.focus()}});
 
 import '@carbon/web-components/es/components/textarea/index.js';
 import '@carbon/web-components/es/components/icon-button/index.js';
