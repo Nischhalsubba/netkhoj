@@ -23,3 +23,11 @@ import '@carbon/web-components/es/components/accordion/index.js';
 import '@carbon/web-components/es/components/ui-shell/index.js';
 import '@carbon/web-components/es/components/notification/index.js';
 import '@carbon/web-components/es/components/loading/index.js';
+
+import '@carbon/web-components/es/components/grid/index.js';
+import '@carbon/web-components/es/components/multi-select/index.js';
+import '@carbon/web-components/es/components/pagination/index.js';
+import '@carbon/web-components/es/components/skeleton-text/index.js';
+// Close official side navigation on navigation and Escape, preserving the menu trigger.
+document.addEventListener('click',e=>{const link=e.target.closest('cds-side-nav-link');if(link){const nav=document.getElementById('shellSideNav');if(nav)nav.expanded=false}});
+document.addEventListener('keydown',e=>{const nav=document.getElementById('shellSideNav');if(e.key==='Escape'&&nav?.expanded){e.preventDefault();nav.expanded=false;document.getElementById('shellMenu')?.focus()}});
