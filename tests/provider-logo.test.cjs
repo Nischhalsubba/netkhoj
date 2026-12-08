@@ -37,3 +37,14 @@ test('build includes only locally reviewed, fingerprinted raster assets',()=>{
   fs.unlinkSync(path.join(root,rel));assert.deepEqual(map(row),{});
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
+
+test('owner-approved independent identification assets are packaged without implying provider permission',()=>{
+ const path=require('node:path'),data=require('../data.json'),rights=require('../docs/logo-rights-register.json');
+ const {approvedLogos}=require('../scripts/logo-assets.cjs');
+ const logos=approvedLogos(path.resolve(__dirname,'..'),rights,data.providers,'2026-12-08');
+ for(const name of ['Alisha Link','Broadlink','CGNet','Vianet','WiFi Nepal','WorldLink','DishHome','Classic Tech','Subisu','Websurfer','TechMinds','Arrownet','NepaLink']){
+  assert.ok(logos[name],name+' actual local asset required');
+  assert.match(D.providerMark(name,logos),/<img /);
+ }
+ assert.equal(logos['Nepal Telecom'],undefined);
+});
