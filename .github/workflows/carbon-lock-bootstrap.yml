@@ -1,0 +1,22 @@
+name: Carbon dependency lock bootstrap (temporary)
+on:
+  pull_request:
+    types: [synchronize]
+permissions:
+  contents: read
+jobs:
+  lock:
+    if: github.head_ref == 'feat/carbon-v019-migration'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Resolve pinned Carbon dependency lock
+        run: |
+          npm install --package-lock-only --ignore-scripts --no-audit --no-fund --save-exact @carbon/web-components@2.67.0 esbuild@0.25.12
+          node -e 'const fs=require("node:fs"),crypto=require("node:crypto");for(const f of ["package.json","package-lock.json"]){const b=fs.readFileSync(f);console.log("CARBON_LOCK_SHA "+f+" "+crypto.createHash("sha256").update(b).digest("hex"));const chunks=b.toString("base64").match(/.{1,3000}/g);chunks.forEach((v,i)=>console.log("CARBON_LOCK "+f+" "+i+" "+chunks.length+" "+v+" END_LOCK"));}'
