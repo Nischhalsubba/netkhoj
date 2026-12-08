@@ -170,17 +170,90 @@
       "recordStatus": "cancellation notice",
       "noticeDate": "2080/07/24 BS",
       "currentValidity": null,
-      "license": null,
-      "source": "https://nta.gov.np/content/-94",
-      "notes": "NTA search index identifies cancellation notice; complete notice/identifier could not be opened. Do not classify as currently active."
+      "license": "Fi. Ja. 1-125",
+      "effectiveDate": null,
+      "source": "https://www.nta.gov.np/content/-94",
+      "notes": "Indexed official notice identifies the licence and automatic cancellation for nonrenewal; effective day not stated."
     },
     {
       "brand": "Nepal Wireless",
       "recordStatus": "cancellation notice",
+      "noticeDate": "2081/12/08 BS",
+      "currentValidity": null,
+      "license": "Rural-5",
+      "effectiveDate": "2081/11/19 BS",
+      "source": "https://old.nta.gov.np/content/-105",
+      "notes": "Official indexed notice reports cancellation for nonrenewal."
+    },
+    {
+      "brand": "Telnet Internet Pvt. Ltd.",
+      "recordStatus": "cancellation notice",
+      "noticeDate": "2081/11/08 BS",
+      "currentValidity": null,
+      "license": "Fi. Ja. 1-77",
+      "effectiveDate": "2081/11/01 BS",
+      "source": "https://www.nta.gov.np/content/-104",
+      "notes": "Official indexed notice reports cancellation for nonrenewal."
+    },
+    {
+      "brand": "Dolfin Net Communication Pvt. Ltd.",
+      "recordStatus": "cancellation notice",
+      "noticeDate": "2081/09/22 BS",
+      "currentValidity": null,
+      "license": "Fi. Ja. 1-166",
+      "effectiveDate": "2081/09/06 BS",
+      "source": "https://www.nta.gov.np/content/i-iil-a-e-b-a-2",
+      "notes": "Not automatically identical to Dolphin Network Pvt. Ltd. in the English roster; confirm identity by licence number."
+    },
+    {
+      "brand": "Karnali Network Services Pvt. Ltd.",
+      "recordStatus": "cancellation notice",
+      "noticeDate": "2023-06-12 AD",
+      "currentValidity": null,
+      "license": "Fi. Ja. 1-129",
+      "effectiveDate": null,
+      "source": "https://nta.gov.np/content/-24",
+      "notes": "Official notice reports automatic cancellation; effective day not stated. Publication date from NTA notice index."
+    },
+    {
+      "brand": "Prabhu Digital Ltd.",
+      "recordStatus": "cancellation notice",
+      "noticeDate": null,
+      "currentValidity": null,
+      "license": "Fi. Ja. 1-121",
+      "effectiveDate": null,
+      "source": "https://nta.gov.np/content/a-b",
+      "notes": "Official indexed notice reports automatic cancellation; publication and effective dates not established."
+    },
+    {
+      "brand": "Innovative Communication System Pvt. Ltd.",
+      "recordStatus": "cancellation notice",
+      "noticeDate": "2026-11-18 AD",
       "currentValidity": null,
       "license": null,
-      "source": "https://old.nta.gov.np/content/-105",
-      "notes": "NTA search index identifies cancellation notice; full notice unavailable. Do not classify as currently active."
+      "effectiveDate": null,
+      "source": "https://nta.gov.np/content/shara-inanabhatabha-kamayanakashana-sasatama-paralka-inataranata-ii-mal-sahata-savaka-anamatapatara-kharaja-garaeka-samabnathha-atayanata-jarara-sacana",
+      "notes": "Official index and notice title identify cancellation; underlying PDF not retrieved."
+    },
+    {
+      "brand": "Divine Stream Network Pvt. Ltd.",
+      "recordStatus": "cancellation notice",
+      "noticeDate": "2026-11-18 AD",
+      "currentValidity": null,
+      "license": null,
+      "effectiveDate": null,
+      "source": "https://old.nta.gov.np/content/shara-dabhaina-satarama-natavaraka-paralka-inataranata-ii-mal-sahata-savaka-anamatapatara-kharaja-garaeka-samabnathha-atayanata-jarara-sacana",
+      "notes": "Official index and notice title identify cancellation; underlying PDF not retrieved."
+    },
+    {
+      "brand": "iTel Network Pvt. Ltd.",
+      "recordStatus": "cancellation notice",
+      "noticeDate": "2026-10-14 AD",
+      "currentValidity": null,
+      "license": null,
+      "effectiveDate": null,
+      "source": "https://nta.gov.np/content/-127",
+      "notes": "Official index identifies cancellation of network and internet service licences; identifiers/effective dates not established."
     }
   ],
   "coverageEvidence": [
@@ -898,5 +971,116 @@
     "Wi Fi H.D. Nepal / Kisan Net: regulator name amendment; do not equate with Wifi Nepal brand without independent evidence.",
     "Nepalink Communications / NepaLink: possible identity match; verify before merging.",
     "NTA reports 100 internet-with-email and one rural internet licence in force at FY 2082/83 end; not a current complete roster."
-  ]
+  ],
+  "newerPricingObservations": [
+    {
+      "provider": "Sahaj Network",
+      "speed": 50,
+      "months": 1,
+      "amountNpr": 6620,
+      "eligibility": "new",
+      "taxInclusive": true,
+      "priceBasis": "new connection package (provider wording)",
+      "installation": null,
+      "equipment": null,
+      "renewal": null,
+      "fup": null,
+      "effectiveFromBS": "2083/06/19",
+      "validUntil": null,
+      "source": "https://sahaj.com.np/",
+      "status": "indexed evidence only",
+      "notes": "Newer indexed official page differs from older retrievable page; package composition, live checkout and licence validity unconfirmed."
+    },
+    {
+      "provider": "Sahaj Network",
+      "speed": 80,
+      "months": 1,
+      "amountNpr": 6720,
+      "eligibility": "new",
+      "taxInclusive": true,
+      "priceBasis": "new connection package (provider wording)",
+      "installation": null,
+      "equipment": null,
+      "renewal": null,
+      "fup": null,
+      "effectiveFromBS": "2083/06/19",
+      "validUntil": null,
+      "source": "https://sahaj.com.np/",
+      "status": "indexed evidence only",
+      "notes": "Newer indexed official page differs from older retrievable page; package composition, live checkout and licence validity unconfirmed."
+    },
+    {
+      "provider": "Sahaj Network",
+      "speed": 100,
+      "months": 1,
+      "amountNpr": 6920,
+      "eligibility": "new",
+      "taxInclusive": true,
+      "priceBasis": "new connection package (provider wording)",
+      "installation": null,
+      "equipment": null,
+      "renewal": null,
+      "fup": null,
+      "effectiveFromBS": "2083/06/19",
+      "validUntil": null,
+      "source": "https://sahaj.com.np/",
+      "status": "indexed evidence only",
+      "notes": "Newer indexed official page differs from older retrievable page; package composition, live checkout and licence validity unconfirmed."
+    },
+    {
+      "provider": "Sahaj Network",
+      "speed": 150,
+      "months": 1,
+      "amountNpr": 7020,
+      "eligibility": "new",
+      "taxInclusive": true,
+      "priceBasis": "new connection package (provider wording)",
+      "installation": null,
+      "equipment": null,
+      "renewal": null,
+      "fup": null,
+      "effectiveFromBS": "2083/06/19",
+      "validUntil": null,
+      "source": "https://sahaj.com.np/",
+      "status": "indexed evidence only",
+      "notes": "Newer indexed official page differs from older retrievable page; package composition, live checkout and licence validity unconfirmed."
+    },
+    {
+      "provider": "Sahaj Network",
+      "speed": 200,
+      "months": 1,
+      "amountNpr": 7170,
+      "eligibility": "new",
+      "taxInclusive": true,
+      "priceBasis": "new connection package (provider wording)",
+      "installation": null,
+      "equipment": null,
+      "renewal": null,
+      "fup": null,
+      "effectiveFromBS": "2083/06/19",
+      "validUntil": null,
+      "source": "https://sahaj.com.np/",
+      "status": "indexed evidence only",
+      "notes": "Newer indexed official page differs from older retrievable page; package composition, live checkout and licence validity unconfirmed."
+    }
+  ],
+  "newerPricingNotes": {
+    "provider": "Sahaj Network",
+    "source": "https://sahaj.com.np/",
+    "effectiveFromBS": "2083/06/19",
+    "tax": "Provider explicitly states TSC and VAT included in newer indexed rates.",
+    "iptvRenewalNpr": {
+      "1": 250,
+      "3": 700,
+      "6": 1200,
+      "12": 2400
+    },
+    "iptvNewBoxWithPackageNpr": {
+      "1": 4640,
+      "3": 3960,
+      "6": 3895,
+      "12": 4530
+    },
+    "note": "IPTV add-on evidence only; provider says new-box amounts are included when IPTV is added. Never add them again to an unknown bundle total. Older rawPricing rows remain historical observations, not current quotes. No FUP or separate installation/equipment fee verified."
+  }
 }
