@@ -178,3 +178,6 @@ main.comparison-first{padding-top:0}
  .tools-heading button{padding-inline:12px}
 }
 @media(max-width:360px){#plans .duration-options .duration-chip{padding:0 6px;gap:4px}.tools-heading h2{font-size:23px}}
+
+/* Shared provider identification: fixed box, original aspect ratio, fallback on missing image. */
+.provider-mark{position:relative;overflow:hidden;flex-shrink:0}.provider-mark>img{position:absolute;inset:0;width:100%;height:100%;padding:2px;object-fit:contain;background:#fff;border-radius:inherit}.provider-mark>img[hidden]{display:none!important}.provider-mark:has(img:not([hidden])) .provider-initials{visibility:hidden}
