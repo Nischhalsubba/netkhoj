@@ -19,3 +19,7 @@ const watch=new MutationObserver(records=>{for(const r of records){if(r.type==='
 watch.observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:ariaAttrs});document.querySelectorAll('cds-button').forEach(syncButtonAria);
 
 import '@carbon/web-components/es/components/accordion/index.js';
+
+import '@carbon/web-components/es/components/ui-shell/index.js';
+import '@carbon/web-components/es/components/notification/index.js';
+import '@carbon/web-components/es/components/loading/index.js';
