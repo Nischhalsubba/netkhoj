@@ -1,0 +1,893 @@
+{
+  "reviewedOn": "2026-12-08",
+  "source": "https://nta.gov.np/license",
+  "registerReportedInternetWithEmail": 103,
+  "scope": "Name match in retrieved register; not proof of active residential service, renewal, or absence of cancellation. No public directory expansion.",
+  "providers": [
+    {
+      "provider": "Nepal Telecom",
+      "legalNameCandidate": "Nepal Doorsanchar Company Limited",
+      "licenceNumberCandidate": "1-189",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://www.ntc.net.np/tariff/ftth-tariff",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "WorldLink",
+      "legalNameCandidate": "WorldLink Communications Ltd.",
+      "licenceNumberCandidate": "1-186",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://worldlink.com.np/internet-plans/worldlink-6g/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Vianet",
+      "legalNameCandidate": "Vianet Communication Ltd.",
+      "licenceNumberCandidate": "1-191",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://www.vianet.com.np/plans-and-prices/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "DishHome",
+      "legalNameCandidate": "Dish Media Network Ltd.",
+      "licenceNumberCandidate": "1-169",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://dishhome.com.np/internet/plans",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Classic Tech",
+      "legalNameCandidate": "Classic Tech Pvt. Ltd.",
+      "licenceNumberCandidate": "1-65",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://classic.com.np/residential",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Subisu",
+      "legalNameCandidate": "Subisu Limited",
+      "licenceNumberCandidate": "1-23",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://subisu.net.np/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Websurfer",
+      "legalNameCandidate": "Websurfer Nepal Communication System Pvt. Ltd.",
+      "licenceNumberCandidate": "1-20",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://websurfer.com.np/home_package",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "WiFi Nepal",
+      "legalNameCandidate": "Wifi Nepal Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://wifinepal.com.np/plan/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "TechMinds",
+      "legalNameCandidate": "Techminds Network Limited",
+      "licenceNumberCandidate": "1-70",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://www.techminds.com.np/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "CGNet",
+      "legalNameCandidate": "C. G. Communications Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://cgnet.com.np/wifi-six",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Sajilo Net",
+      "legalNameCandidate": "Sajilo Net Pvt. Ltd.",
+      "licenceNumberCandidate": "1-83",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://sajilonet.com.np/packages",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Fiberworld",
+      "legalNameCandidate": "Fiberworld Communication Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://fiberworld.net.np/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Broadlink",
+      "legalNameCandidate": "Broadlink Network & Communication Limited",
+      "licenceNumberCandidate": "1-38",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://broadlink.com.np/broad-fiber/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Konnect Nepal",
+      "legalNameCandidate": "Konnect Nepal Networks Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://konnectnepal.com/home-plans/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Everest Wireless",
+      "legalNameCandidate": "Everest Wireless Network Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://ewnet.com.np/packages",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Arrownet",
+      "legalNameCandidate": "Arrownet Pvt. Ltd.",
+      "licenceNumberCandidate": "1-51",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://arrownet.com.np/tariff",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Pokhara Internet",
+      "legalNameCandidate": "Pokhara Internet Pvt. Ltd.",
+      "licenceNumberCandidate": "1-60",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://pokharainternet.com.np/resident/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "SmartLink",
+      "legalNameCandidate": "SmartLink Telecommunications Pvt. Ltd.",
+      "licenceNumberCandidate": "1-97",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://smartlinkisp.com.np/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Firstlink",
+      "legalNameCandidate": "Firstlink Communications Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://firstlink.net.np/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Chitrawan Unique Net",
+      "legalNameCandidate": "Chitrawan Unique Net Pvt. Ltd.",
+      "licenceNumberCandidate": "1-81",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://chitrawanunique.net.np/plans",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Alisha Link",
+      "legalNameCandidate": "Alisha Communication Link Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://alishalink.com.np/",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "NepaLink",
+      "legalNameCandidate": "Nepalink Communication Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://nepalink.com.np/plans.html",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "Next Geekers",
+      "legalNameCandidate": "Next geekers Pvt. Ltd.",
+      "licenceNumberCandidate": "1-98",
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://www.nextgeekers.com.np/plans",
+      "reviewedOn": "2026-12-08"
+    },
+    {
+      "provider": "iZone",
+      "legalNameCandidate": "I. Zone Pvt. Ltd.",
+      "licenceNumberCandidate": null,
+      "registerNameMatch": true,
+      "activeResidentialVerified": false,
+      "renewalOrCancellationVerified": false,
+      "retailVerified": false,
+      "source": "https://izone.net.np/",
+      "reviewedOn": "2026-12-08"
+    }
+  ],
+  "registerNameCount": 103,
+  "registerNames": [
+    {
+      "name": "Mercantile Communication Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Websurfer Nepal Communication System Pvt. Ltd.",
+      "archivedBrand": "Websurfer",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Subisu Limited",
+      "archivedBrand": "Subisu",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Japan Nepal Information Communication Technology",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Ncell Axiata Limited",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Broadlink Network & Communication Limited",
+      "archivedBrand": "Broadlink",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Real Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Sustainable Networks Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Interweb Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "I.B.S.S. Nepal Pvt.Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "C. G. Communications Ltd.",
+      "archivedBrand": "CGNet",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Arrownet Pvt. ltd.",
+      "archivedBrand": "Arrownet",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Pokhara Internet Pvt. Ltd.",
+      "archivedBrand": "Pokhara Internet",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Barahi Internet Technologies Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Classic Tech Pvt. Ltd.",
+      "archivedBrand": "Classic Tech",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Acme Technical Institute Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "EastLink Technology Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Techminds Network Limited",
+      "archivedBrand": "TechMinds",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Air Network Pvt.Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Access World Tech Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "PDS Server Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "I. Zone Pvt. Ltd",
+      "archivedBrand": "iZone",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Chitrawan Unique Net Pvt. Ltd.",
+      "archivedBrand": "Chitrawan Unique Net",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Sajilo Net Pvt. Ltd.",
+      "archivedBrand": "Sajilo Net",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Wifi Nepal Pvt. Ltd.",
+      "archivedBrand": "WiFi Nepal",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Konnect Nepal Networks Pvt. Ltd.",
+      "archivedBrand": "Konnect Nepal",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Shikhar Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Shangrila Informatics pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Web Networks Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Oasis Broadband Internet Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Alisha Communication Link Pvt. Ltd.",
+      "archivedBrand": "Alisha Link",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Numbur Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "SmartLink Telecommunications Pvt. Ltd.",
+      "archivedBrand": "SmartLink",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Next geekers Pvt. Ltd.",
+      "archivedBrand": "Next Geekers",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Ultranet Communication Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "G.R.S. Link Internet Service Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Simrik Internet Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Everest Wireless Network Pvt. Ltd.",
+      "archivedBrand": "Everest Wireless",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Virtual Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Sky Broadband Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Kshireshwar Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Firstlink Communications Pvt. Ltd.",
+      "archivedBrand": "Firstlink",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Unified Communication Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Smart Link Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Prime Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "City Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Pathibhara Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Broadband Solutions Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Wifi Tech Nepal Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Cosmic Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Sinko I.T. Engineering Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Syangja Media Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Meta Link Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Fibertel Fibernet Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Metrolink Business Group Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Infonet Communication Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Big Marshyangdi Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Fiber Net Communication Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Direct Media Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Kisan Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "AirLink Communication Service Provider Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Clean Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Limpid I.C.T. Solution Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Nepal Air Link Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Bihunkot Internet Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Janaki Net Link Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Super Eight Networks Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Zishan Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "World Fiber Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Swift Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Pals Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Waling Internet Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Lumbini Max Digital cable Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Super Sitapaila Cable Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Broad Band Nepal Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Neo Link Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Aone Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Sarathi Communications Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Dish Media Network Ltd.",
+      "archivedBrand": "DishHome",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Fiberworld Communication Pvt. Ltd.",
+      "archivedBrand": "Fiberworld",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Nepalink Communication Pvt. Ltd.",
+      "archivedBrand": "NepaLink",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "E. Link Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Khaptad Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Swift Network and Communication Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "D.G. Link Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Unite Networks Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Kalika Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Beni Communication Pvt.Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Udaya Cable Network Pvt.Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Made Info Tech Pvt.Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Nimble Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Sahaj Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "WorldLink Communications Ltd.",
+      "archivedBrand": "WorldLink",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Himalayan Online Services Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Miyotel Networks Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Nepal Doorsanchar Company Limited",
+      "archivedBrand": "Nepal Telecom",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "N. Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Smart Net Communication Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Vianet Communication Ltd.",
+      "archivedBrand": "Vianet",
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Dolphin Network Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Mama Bhanja Communication Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Unique Multiservice Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    },
+    {
+      "name": "Namaste Net Pvt. Ltd.",
+      "archivedBrand": null,
+      "activeResidentialVerified": false,
+      "licenceValidityVerified": false
+    }
+  ]
+}
