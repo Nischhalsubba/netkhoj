@@ -40,7 +40,7 @@ See [monitoring and discovery](docs/monitoring-discovery.md). All sources are di
 [Opt-in notification handover](docs/price-alerts.md). Automatic publication events; manual private inbox refresh, no email/push delivery.
 
 ## Offline candidate extraction
-[Source-specific extraction workflow](docs/source-extraction.md). Eight supported snapshot formats; candidate-only output, never automatic publication.
+[Source-specific extraction workflow](docs/source-extraction.md). Nine supported snapshot formats; candidate-only output, never automatic publication.
 
 ## Release preparation
 [Source audit](docs/source-audit-2026-12-04.md) · [Cloudflare preview checklist](docs/cloudflare-release.md). No production deployment or fresh price publication.
