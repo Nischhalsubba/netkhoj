@@ -9,8 +9,8 @@ import {handleConnection} from '../../server/connection.mjs';
 
 test('enabled diagnostic performs only the consented bounded transfers through the real handler',async()=>{
  const calls=[],root=path.resolve('dist');
- const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css'};
- const assets=new Set(['/connection.html','/connection.js','/connection-ui.js','/connection.css','/discovery.css','/carbon-components.js','/carbon-foundations.css']);
+ const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.woff2':'font/woff2'};
+ const assets=new Set(['/connection.html','/connection.js','/connection-ui.js','/connection.css','/discovery.css','/carbon-components.js','/carbon-foundations.css','/assets/fonts/IBMPlexSans-Regular.woff2','/assets/fonts/IBMPlexSans-Medium.woff2','/assets/fonts/IBMPlexSans-SemiBold.woff2','/assets/fonts/IBMPlexSans-Bold.woff2']);
  let base, browser;
  const server=createServer(async(req,res)=>{
   try{

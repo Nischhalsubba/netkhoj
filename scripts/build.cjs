@@ -16,8 +16,20 @@ for(const name of ['buttonTokens','tagTokens','notificationTokens','statusTokens
  }
 }
 const tokenEntries = Object.entries(whiteTokens).filter(([,v])=>typeof v==='string').sort(([a],[b])=>a.localeCompare(b));
-const themeCSS = ':root{'+tokenEntries.map(([k,v])=>'--cds-'+carbon.formatTokenName(k)+':'+v+';').join('')+'}\ncds-button{display:inline-block;min-width:0;max-width:100%;vertical-align:middle}cds-button::part(button){max-width:100%;min-height:44px;white-space:normal;overflow-wrap:anywhere}cds-button[hidden]{display:none!important}\n';
+let themeCSS = ':root{'+tokenEntries.map(([k,v])=>'--cds-'+carbon.formatTokenName(k)+':'+v+';').join('')+'}\ncds-button{display:inline-block;min-width:0;max-width:100%;vertical-align:middle}cds-button::part(button){max-width:100%;min-height:44px;white-space:normal;overflow-wrap:anywhere}cds-button[hidden]{display:none!important}\n';
 if(!themeCSS.includes('--cds-text-primary:')||!themeCSS.includes('--cds-button-primary:'))throw Error('Carbon theme missing required tokens: '+Object.keys(whiteTokens).join(', '));
+// Copy only the pinned, official local Plex Sans assets used by the application.
+const plexRoot=path.join(root,'node_modules','@ibm','plex-sans'),fontDir=path.join(output,'assets','fonts');
+fs.mkdirSync(fontDir,{recursive:true});
+for(const [weight,name] of [[400,'Regular'],[500,'Medium'],[600,'SemiBold'],[700,'Bold']]){
+ const filename='IBMPlexSans-'+name+'.woff2';
+ fs.copyFileSync(path.join(plexRoot,'fonts','complete','woff2',filename),path.join(fontDir,filename));
+ themeCSS+='@font-face{font-family:"IBM Plex Sans";font-weight:'+weight+';font-style:normal;font-display:swap;src:url("/assets/fonts/'+filename+'") format("woff2")}\n';
+}
+fs.copyFileSync(path.join(plexRoot,'LICENSE.txt'),path.join(fontDir,'LICENSE.txt'));
+const spacing=Object.fromEntries(Array.from({length:13},(_,i)=>{const key='spacing'+String(i+1).padStart(2,'0');return [key,carbon[key]]}));
+if(Object.values(spacing).some(v=>typeof v!=='string'))throw Error('Missing Carbon spacing exports');
+themeCSS+=':root{'+Object.entries(spacing).map(([k,v])=>'--cds-'+carbon.formatTokenName(k)+':'+v+';').join('')+'font-family:"IBM Plex Sans",sans-serif;--ink:var(--cds-text-primary);--muted:var(--cds-text-secondary);--accent:var(--cds-button-primary);--action:var(--cds-link-primary);--border:var(--cds-border-subtle-01);--control-border:var(--cds-border-strong-01);--radius:0px;}body{font-family:"IBM Plex Sans",sans-serif}body input,body select,body textarea,body button{font-family:inherit}\n';
 fs.writeFileSync(path.join(output,'carbon-foundations.css'),themeCSS);
 const addTheme=file=>{let markup=fs.readFileSync(file,'utf8');if(!markup.includes('src="carbon-components.js"')&&!markup.includes('src="/carbon-components.js"'))markup=markup.replace('</head>','<script src="/carbon-components.js"></script></head>');if(!markup.includes('</head>'))throw Error('Missing head in '+file);fs.writeFileSync(file,markup.replace('</head>','<link rel="stylesheet" href="/carbon-foundations.css"></head>'))};
 for(const name of assets.filter(n=>n.endsWith('.html')))addTheme(path.join(output,name));

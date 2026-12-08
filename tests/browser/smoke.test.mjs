@@ -1,6 +1,6 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';import {chromium,firefox,webkit} from 'playwright';import {createServer} from 'node:http';import {readFile,stat} from 'node:fs/promises';import path from 'node:path';
 const root=path.resolve('dist');
-const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css'};
+const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.woff2':'font/woff2'};
 const server=createServer(async(req,res)=>{try{const url=new URL(req.url,'http://localhost');if(url.pathname==='/api/catalog'){res.writeHead(503,{'Content-Type':'application/json'});res.end('{"error":"Live catalog unavailable"}');return}let p=path.resolve(root,'.'+decodeURIComponent(url.pathname));if(p!==root&&!p.startsWith(root+path.sep))throw Error();if((await stat(p)).isDirectory())p=path.join(p,'index.html');const bytes=await readFile(p);res.writeHead(200,{'Content-Type':mime[path.extname(p)]||'application/octet-stream'});res.end(bytes)}catch{res.writeHead(404);res.end('Not found')}});
 for(const [name,engine] of [['chromium',chromium],['firefox',firefox],['webkit',webkit]])test('built frontend '+name+': responsive navigation, local save/reload and unavailable verified catalog',async()=>{
  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));let browser;

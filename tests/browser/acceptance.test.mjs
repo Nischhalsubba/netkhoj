@@ -10,7 +10,7 @@ const require=createRequire(import.meta.url),D=require('../../discovery.js');
 const root=path.resolve('dist'),out=path.resolve('qa-renders');
 const data=JSON.parse(await readFile('data.json','utf8'));
 const routes=['/','/coverage.html','/providers/','/connection.html','/account.html','/reviews.html','/admin.html',...data.providers.map(p=>'/providers/'+D.slug(p.name)+'/')];
-const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp'};
+const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.woff2':'font/woff2','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp'};
 const digest=b=>createHash('sha256').update(b).digest('hex');
 async function withBrowser(fn){
  const server=createServer(async(req,res)=>{try{const u=new URL(req.url,'http://localhost');if(u.pathname.startsWith('/api/')){res.writeHead(503,{'Content-Type':'application/json'});res.end('{}');return}let p=path.resolve(root,'.'+decodeURIComponent(u.pathname));if(p!==root&&!p.startsWith(root+path.sep))throw Error();if((await stat(p)).isDirectory())p=path.join(p,'index.html');res.writeHead(200,{'Content-Type':mime[path.extname(p)]||'application/octet-stream'});res.end(await readFile(p))}catch{res.writeHead(404);res.end('Not found')}});
@@ -95,6 +95,8 @@ test('Carbon migration registers real searchable discovery components',{timeout:
  assert.ok(components.every(c=>c.registered),'Official Carbon search and combo box must be registered: '+JSON.stringify(components));
  const search=page.locator('cds-search#query'),location=page.locator('cds-combo-box#region');
  assert.equal(await search.count(),1);
+ assert.equal(await page.evaluate(async()=>{await document.fonts.load('400 16px "IBM Plex Sans"');return document.fonts.check('400 16px "IBM Plex Sans"')&&getComputedStyle(document.body).fontFamily.includes('IBM Plex Sans')}),true);
+ assert.equal(await page.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--cds-spacing-05').trim()),'1rem');
  assert.equal(await page.locator('cds-select').count(),11);
  assert.equal(await page.evaluate(()=>document.querySelectorAll('main button').length),0,'No legacy light DOM action buttons on homepage');
  assert.equal(await page.locator('cds-number-input').count(),7);
