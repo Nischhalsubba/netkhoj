@@ -39,6 +39,7 @@
  // Source observations retain their weaker branch status. Only explicit area records
  // and named service areas are included by default. Never treat a city as a premises check.
  const regionalSources={
+ 'Nepal Telecom':{kind:'area',areas:['Biratnagar','Kathmandu','Lalitpur','Bhaktapur','Bharatpur','Sauraha','Damak','Dhangadhi','Hetauda','Birgunj','Butwal','Bhairahawa','Itahari','Inaruwa','Nepalgunj','Janakpur','Kaski','Surkhet','Nawalparasi'],source:'https://www.ntc.net.np/services/fiber-to-the-home-ftth',note:'Official FTTH area/contact-office table; exact localities blank in retrieved copy; confirm the address.'},
  'WorldLink':{kind:'area',areas:['Biratnagar','Birgunj','Bhairahawa','Butwal','Birtamode','Chitwan','Damak','Dharan','Dhangadhi','Hetauda','Itahari','Janakpur'],source:'https://worldlink.com.np/worldlink-paisa-firta/',note:'Historic service-guarantee branch list; area lead, not a current quote.'},
  'Vianet':{kind:'branch',areas:['Biratnagar','Kathmandu','Lalitpur','Pokhara','Urlabari','Itahari','Inaruwa','Duhabi','Dharan','Birtamode','Damak'],source:'https://www.vianet.com.np/outlets/'},
  'CGNet':{kind:'branch',areas:['Kathmandu','Lalitpur','Dharan','Itahari','Lahan','Bhairahawa','Bharatpur','Pokhara','Birgunj','Nawalpur','Biratnagar','Simara'],source:'https://cgnet.com.np/branch-office'},
