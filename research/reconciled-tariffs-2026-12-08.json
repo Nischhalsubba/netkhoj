@@ -4373,5 +4373,2814 @@
       "unknown": 8651
     },
     "status": "Original machine-readable files not recovered. Research report tables and official indexed WorldLink listings transcribed; no claim of full import."
+  },
+  "officialCoverageAudit": {
+    "observedOn": "2026-12-08",
+    "counts": [
+      {
+        "provider": "Nepal Telecom",
+        "reportedDistrictCount": 77,
+        "scope": "FTTH, FY 2024/25",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "Annual report indexed; direct PDF unavailable",
+        "namedDistrictCount": 77,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "reportedDistrictCount": 77,
+        "scope": "Home and enterprise network presence",
+        "source": "https://subisu.net.np/our-coverage",
+        "note": "About page confirms 77; map station list inaccessible in parsed HTML",
+        "namedDistrictCount": 77,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "WorldLink",
+        "reportedDistrictCount": 75,
+        "scope": "Consumer charter aggregate",
+        "source": "https://worldlink.com.np/worldlink-consumer-charter/",
+        "note": "Named 75 district list not retrieved",
+        "namedDistrictCount": 0,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Classic Tech",
+        "reportedDistrictCount": 74,
+        "scope": "Mixed network; 103 outlets in older direct snapshot",
+        "source": "https://classic.com.np/coverage/",
+        "note": "Newer indexed page: 56 FTTH locations, 54 wireless districts; overlapping scope",
+        "namedDistrictCount": 4,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "reportedDistrictCount": 38,
+        "scope": "90 cities; 58 support centres; 55 operation centres",
+        "source": "https://www.vianet.com.np/networkcoverage/",
+        "note": "Named outlet subset only",
+        "namedDistrictCount": 25,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "reportedDistrictCount": null,
+        "scope": "Named fiber office/contact districts",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Lower bound; ambiguous district labels excluded",
+        "namedDistrictCount": 40,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "DishHome",
+        "reportedDistrictCount": null,
+        "scope": "Named fiber expansion areas",
+        "source": "https://www.dishhome.com.np/company/faqs",
+        "note": "Locator total not exposed; no 77-district inference",
+        "namedDistrictCount": 7,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "reportedDistrictCount": null,
+        "scope": "Named branch districts",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Branch presence only",
+        "namedDistrictCount": 14,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Sajilo Net",
+        "reportedDistrictCount": null,
+        "scope": "Named outlet districts",
+        "source": "https://sajilonet.com.np/contact-us",
+        "note": "Partial outlet extraction",
+        "namedDistrictCount": 2,
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      }
+    ],
+    "observations": [
+      {
+        "provider": "Websurfer",
+        "district": "Kathmandu",
+        "localities": [
+          "Banasthali",
+          "Kuleshwor",
+          "Kapan",
+          "Maitidevi",
+          "Dakshinkali",
+          "Tokha"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Lalitpur",
+        "localities": [
+          "Lalitpur",
+          "Mahalaxmi",
+          "Godawari"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Bhaktapur",
+        "localities": [
+          "Bhaktapur",
+          "Lokanthali",
+          "Nagarkot"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Syangja",
+        "localities": [
+          "Bayarghari",
+          "Fedikhola",
+          "Puttalibazar",
+          "Waling"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Kanchanpur",
+        "localities": [
+          "Belauri",
+          "Mahendranagar"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Myagdi",
+        "localities": [
+          "Beni"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Lamjung",
+        "localities": [
+          "Besisahar"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Chitwan",
+        "localities": [
+          "Bhandara",
+          "Narayangarh"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Sindhuli",
+        "localities": [
+          "Bhiman",
+          "Dudhauli",
+          "Marin",
+          "Mulkot"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Morang",
+        "localities": [
+          "Biratnagar",
+          "Haraicha",
+          "Letang"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Parsa",
+        "localities": [
+          "Birgunj"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Jhapa",
+        "localities": [
+          "Birtamod",
+          "Damak",
+          "Kakarvitta",
+          "Haldibari"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Rupandehi",
+        "localities": [
+          "Butwal",
+          "Gaidahawa",
+          "Lumbini",
+          "Manigram"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Sunsari",
+        "localities": [
+          "Chatara",
+          "Dharan",
+          "Duhabi",
+          "Itahari",
+          "Harinagar"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Nuwakot",
+        "localities": [
+          "Chhahare"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Tanahu",
+        "localities": [
+          "Damauli"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Dhading",
+        "localities": [
+          "Dhading",
+          "Galchi"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Mahottari",
+        "localities": [
+          "Bardibas"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Udayapur",
+        "localities": [
+          "Gaighat",
+          "Katari",
+          "Beltar"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Rautahat",
+        "localities": [
+          "Garuda",
+          "Judibela",
+          "Chapur"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Dang",
+        "localities": [
+          "Ghorahi",
+          "Tulsipur",
+          "Gadhawa"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Siraha",
+        "localities": [
+          "Golbazar",
+          "Lahan",
+          "Siraha"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Gorkha",
+        "localities": [
+          "Gorkha"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Sarlahi",
+        "localities": [
+          "Hariwan",
+          "Bhelhi"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Makwanpur",
+        "localities": [
+          "Hetauda",
+          "Basamadi"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Kaski",
+        "localities": [
+          "Pokhara",
+          "Hemja"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Dhankuta",
+        "localities": [
+          "Hile"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Dhanusha",
+        "localities": [
+          "Janakpur"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Nawalparasi East",
+        "localities": [
+          "Kawasoti",
+          "Amarapuri"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Khotang",
+        "localities": [
+          "Khotang Fibernet Office"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Banke",
+        "localities": [
+          "Kohalpur"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Parbat",
+        "localities": [
+          "Kushma",
+          "Pang Khurkot"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Kailali",
+        "localities": [
+          "Lamki",
+          "Dhangadhi"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Ramechhap",
+        "localities": [
+          "Manthali"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Baglung",
+        "localities": [
+          "Panchakot"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Pachthar",
+        "localities": [
+          "Rabi"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Nawalparasi West",
+        "localities": [
+          "Parasi"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Surkhet",
+        "localities": [
+          "Surkhet"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Palpa",
+        "localities": [
+          "Tansen"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Websurfer",
+        "district": "Bhojpur",
+        "localities": [
+          "Bhojpur"
+        ],
+        "kind": "branch",
+        "source": "https://websurfer.com.np/contact_us_online",
+        "note": "Official fiber office/contact directory; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Lalitpur",
+        "localities": [
+          "Jawalakhel",
+          "Gwarko",
+          "Thaiba",
+          "Thecho"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Kathmandu",
+        "localities": [
+          "Kalanki",
+          "Chandragiri",
+          "Kirtipur"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Bhaktapur",
+        "localities": [
+          "Thimi"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Kavrepalanchok",
+        "localities": [
+          "Banepa",
+          "Panauti"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Chitwan",
+        "localities": [
+          "Bharatpur",
+          "Ratnanagar"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Makwanpur",
+        "localities": [
+          "Hetauda"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Kaski",
+        "localities": [
+          "Pokhara"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Nawalparasi East",
+        "localities": [
+          "Pragatinagar"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Morang",
+        "localities": [
+          "Biratnagar",
+          "Urlabari"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Sunsari",
+        "localities": [
+          "Itahari",
+          "Inaruwa",
+          "Duhabi",
+          "Dharan"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Jhapa",
+        "localities": [
+          "Birtamode",
+          "Damak"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Parsa",
+        "localities": [
+          "Birgunj"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Siraha",
+        "localities": [
+          "Lahan"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Dhanusha",
+        "localities": [
+          "Janakpur"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Mahottari",
+        "localities": [
+          "Bardibas"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Bara",
+        "localities": [
+          "Simara",
+          "Parwanipur"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Sarlahi",
+        "localities": [
+          "Harion",
+          "Barahathawa"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Rupandehi",
+        "localities": [
+          "Butwal",
+          "Bhairahawa",
+          "Sainamaina"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Banke",
+        "localities": [
+          "Nepalgunj",
+          "Kohalpur"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Surkhet",
+        "localities": [
+          "Birendranagar"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Kailali",
+        "localities": [
+          "Dhangadhi",
+          "Attariya"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Dadeldhura",
+        "localities": [
+          "Amargadhi"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Darchula",
+        "localities": [
+          "Khalanga"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Kanchanpur",
+        "localities": [
+          "Mahendranagar"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Vianet",
+        "district": "Baitadi",
+        "localities": [
+          "Patan"
+        ],
+        "kind": "branch",
+        "source": "https://www.vianet.com.np/outlets/",
+        "note": "Official service centres; not an address check.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Kathmandu",
+        "localities": [
+          "Chabahil",
+          "Kalanki",
+          "Thapathali"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Lalitpur",
+        "localities": [
+          "Gwarko",
+          "Lalitpur"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Bhaktapur",
+        "localities": [
+          "Bhaktapur"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Rupandehi",
+        "localities": [
+          "Butwal",
+          "Bhairahawa"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Makwanpur",
+        "localities": [
+          "Hetauda"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Nawalparasi West",
+        "localities": [
+          "Bardaghat"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Sunsari",
+        "localities": [
+          "Dharan",
+          "Itahari"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Siraha",
+        "localities": [
+          "Lahan"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Chitwan",
+        "localities": [
+          "Bharatpur"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Kaski",
+        "localities": [
+          "Pokhara"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Parsa",
+        "localities": [
+          "Birgunj"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Nawalparasi East",
+        "localities": [
+          "Nawalpur"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Morang",
+        "localities": [
+          "Biratnagar"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "CGNet",
+        "district": "Bara",
+        "localities": [
+          "Simara"
+        ],
+        "kind": "branch",
+        "source": "https://cgnet.com.np/branch-office",
+        "note": "Official branch offices; not guaranteed serviceability.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "DishHome",
+        "district": "Kathmandu",
+        "localities": [
+          "Kathmandu"
+        ],
+        "kind": "area",
+        "source": "https://www.dishhome.com.np/company/faqs",
+        "note": "Official FAQ names fiber expansion cities/areas; exact address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "DishHome",
+        "district": "Kaski",
+        "localities": [
+          "Pokhara"
+        ],
+        "kind": "area",
+        "source": "https://www.dishhome.com.np/company/faqs",
+        "note": "Official FAQ names fiber expansion cities/areas; exact address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "DishHome",
+        "district": "Rupandehi",
+        "localities": [
+          "Butwal"
+        ],
+        "kind": "area",
+        "source": "https://www.dishhome.com.np/company/faqs",
+        "note": "Official FAQ names fiber expansion cities/areas; exact address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "DishHome",
+        "district": "Chitwan",
+        "localities": [
+          "Narayanghat"
+        ],
+        "kind": "area",
+        "source": "https://www.dishhome.com.np/company/faqs",
+        "note": "Official FAQ names fiber expansion cities/areas; exact address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "DishHome",
+        "district": "Kailali",
+        "localities": [
+          "Dhangadhi"
+        ],
+        "kind": "area",
+        "source": "https://www.dishhome.com.np/company/faqs",
+        "note": "Official FAQ names fiber expansion cities/areas; exact address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "DishHome",
+        "district": "Jhapa",
+        "localities": [
+          "Jhapa"
+        ],
+        "kind": "area",
+        "source": "https://www.dishhome.com.np/company/faqs",
+        "note": "Official FAQ names fiber expansion cities/areas; exact address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "DishHome",
+        "district": "Dhanusha",
+        "localities": [
+          "Janakpur"
+        ],
+        "kind": "area",
+        "source": "https://www.dishhome.com.np/company/faqs",
+        "note": "Official FAQ names fiber expansion cities/areas; exact address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Classic Tech",
+        "district": "Kathmandu",
+        "localities": [
+          "New Baneshwor"
+        ],
+        "kind": "branch",
+        "source": "https://classic.com.np/support/",
+        "note": "Official support branches; address serviceability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Classic Tech",
+        "district": "Morang",
+        "localities": [
+          "Biratnagar"
+        ],
+        "kind": "branch",
+        "source": "https://classic.com.np/support/",
+        "note": "Official support branches; address serviceability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Classic Tech",
+        "district": "Kaski",
+        "localities": [
+          "Pokhara"
+        ],
+        "kind": "branch",
+        "source": "https://classic.com.np/support/",
+        "note": "Official support branches; address serviceability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Classic Tech",
+        "district": "Banke",
+        "localities": [
+          "Nepalgunj"
+        ],
+        "kind": "branch",
+        "source": "https://classic.com.np/support/",
+        "note": "Official support branches; address serviceability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Sajilo Net",
+        "district": "Sankhuwasabha",
+        "localities": [
+          "Khandbari"
+        ],
+        "kind": "branch",
+        "source": "https://sajilonet.com.np/contact-us",
+        "note": "Official outlet locations; technology and serviceability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Sajilo Net",
+        "district": "Terhathum",
+        "localities": [
+          "Myaglung"
+        ],
+        "kind": "branch",
+        "source": "https://sajilonet.com.np/contact-us",
+        "note": "Official outlet locations; technology and serviceability unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Taplejung",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Sankhuwasabha",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Solukhumbu",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Okhaldhunga",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Khotang",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Bhojpur",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Dhankuta",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Terhathum",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Pachthar",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Ilam",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Jhapa",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Morang",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Sunsari",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Udayapur",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Saptari",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Siraha",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Dhanusha",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Mahottari",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Sarlahi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Rautahat",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Bara",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Parsa",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Dolakha",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Sindhupalchok",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Rasuwa",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Dhading",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Nuwakot",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Kathmandu",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Bhaktapur",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Lalitpur",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Kavrepalanchok",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Ramechhap",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Sindhuli",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Makwanpur",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Chitwan",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Gorkha",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Manang",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Mustang",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Myagdi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Kaski",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Lamjung",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Tanahu",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Nawalparasi East",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Syangja",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Parbat",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Baglung",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Rukum East",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Rolpa",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Pyuthan",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Gulmi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Arghakhanchi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Palpa",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Nawalparasi West",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Rupandehi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Kapilbastu",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Dang",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Banke",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Bardiya",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Dolpa",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Mugu",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Humla",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Jumla",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Kalikot",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Dailekh",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Jajarkot",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Rukum West",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Salyan",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Surkhet",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Bajura",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Bajhang",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Darchula",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Baitadi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Dadeldhura",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Doti",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Achham",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Kailali",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Nepal Telecom",
+        "district": "Kanchanpur",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.ntc.net.np/services/fiber-to-the-home-ftth",
+        "note": "FTTH reported across 77 districts; annual report indexed, direct PDF not accessible. District lead only.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Taplejung",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Sankhuwasabha",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Solukhumbu",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Okhaldhunga",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Khotang",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Bhojpur",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Dhankuta",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Terhathum",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Pachthar",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Ilam",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Jhapa",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Morang",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Sunsari",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Udayapur",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Saptari",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Siraha",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Dhanusha",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Mahottari",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Sarlahi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Rautahat",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Bara",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Parsa",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Dolakha",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Sindhupalchok",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Rasuwa",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Dhading",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Nuwakot",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Kathmandu",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Bhaktapur",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Lalitpur",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Kavrepalanchok",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Ramechhap",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Sindhuli",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Makwanpur",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Chitwan",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Gorkha",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Manang",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Mustang",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Myagdi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Kaski",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Lamjung",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Tanahu",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Nawalparasi East",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Syangja",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Parbat",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Baglung",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Rukum East",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Rolpa",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Pyuthan",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Gulmi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Arghakhanchi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Palpa",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Nawalparasi West",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Rupandehi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Kapilbastu",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Dang",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Banke",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Bardiya",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Dolpa",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Mugu",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Humla",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Jumla",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Kalikot",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Dailekh",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Jajarkot",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Rukum West",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Salyan",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Surkhet",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Bajura",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Bajhang",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Darchula",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Baitadi",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Dadeldhura",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Doti",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Achham",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Kailali",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      },
+      {
+        "provider": "Subisu",
+        "district": "Kanchanpur",
+        "localities": [],
+        "kind": "area",
+        "source": "https://www.subisu.net.np/about-us",
+        "note": "Network presence across 77 districts; residential FTTH/address unconfirmed.",
+        "observedOn": "2026-12-08",
+        "addressVerified": false
+      }
+    ],
+    "method": "Official provider claims and named district observations kept separate. Unknown serviceability remains unknown."
   }
 }
