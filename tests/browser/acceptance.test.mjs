@@ -72,17 +72,17 @@ test('actual design-reference ISP images load from the built directory without n
 test('v0.19 default provider choices, region filtering, package switching and full view preserve selection',{timeout:90000},async()=>withBrowser(async(page,base)=>{
  await page.goto(base+'/#plans');await page.locator('#cards article').first().waitFor();assert.equal(await page.locator('#cards .provider-group').count(),11);assert.equal(await page.locator('#cards article').count(),11);assert.equal(await page.locator('#unpricedRows .unpriced-row').count(),13);
  const g=page.locator('[data-provider-group="Alisha Link"]');const initial=await g.locator('article button[data-id]').getAttribute('data-id');assert.equal(initial,'o086');await g.locator('article button[data-id]').click();await g.locator('[data-expand]').click();assert.equal(await g.locator('.provider-alternatives article').count(),3);await g.locator('[data-switch="o087"]').click();assert.equal(await g.locator(':scope > article button[data-id]').getAttribute('data-id'),'o087');assert.equal(await page.locator('#trayText').textContent(),'1 package selected');await g.locator(':scope > article button[data-id]').click();assert.equal(await page.locator('#trayText').textContent(),'2 packages selected');
- await page.locator('#region').getByRole('combobox').fill('Biratnagar');assert.equal(await page.locator('#cards .provider-group').count(),4);assert.equal(await page.locator('[data-provider-group="Alisha Link"]').count(),0);await page.locator('#advancedFilters summary').click();await page.locator('#branchLeads').check();await page.locator('#advancedFilters summary').click();assert.equal(await page.locator('#trayText').textContent(),'2 packages selected');await page.locator('#region').getByRole('combobox').fill('unrecorded location');assert.equal(await page.locator('#cards article').count(),0);await page.locator('#region').getByRole('combobox').fill('');await page.locator('#view').selectOption('all');assert.equal(await page.locator('#count').textContent(),'100 archived offers');assert.equal(await page.locator('#cards article').count(),25);await page.reload();assert.equal(await page.locator('#view').inputValue(),'all');assert.equal(await page.locator('#trayText').textContent(),'2 packages selected');
+ await page.locator('#region').getByRole('combobox').fill('Biratnagar');await page.locator('cds-combo-box-item[value="Biratnagar"]').click();assert.equal(await page.locator('#cards .provider-group').count(),4);assert.equal(await page.locator('[data-provider-group="Alisha Link"]').count(),0);await page.locator('#advancedFilters summary').click();await page.locator('#branchLeads').check();await page.locator('#advancedFilters summary').click();assert.equal(await page.locator('#trayText').textContent(),'2 packages selected');await page.locator('#region').getByRole('combobox').fill('unrecorded location');assert.equal(await page.locator('#cards article').count(),0);await page.locator('#region').getByRole('combobox').fill('');await page.locator('#region').getByRole('combobox').press('Tab');await page.locator('#view').selectOption('all');assert.equal(await page.locator('#count').textContent(),'100 archived offers');assert.equal(await page.locator('#cards article').count(),25);await page.reload();assert.equal(await page.locator('#view').inputValue(),'all');assert.equal(await page.locator('#trayText').textContent(),'2 packages selected');
  for(const width of [320,390,768,1280]){await page.setViewportSize({width,height:900});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'overflow at '+width)}
 }));
 
-test('Material-inspired provider cards prioritize price and keep controls reachable across widths',{timeout:90000},async()=>withBrowser(async(page,base)=>{
+test('Carbon provider tiles prioritize price and keep controls reachable across widths',{timeout:90000},async()=>withBrowser(async(page,base)=>{
  await page.goto(base+'/#plans');await page.locator('#cards .provider-group').first().waitFor();
  assert.equal(await page.locator('#cards').getAttribute('data-view'),'providers');
  for(const width of [1280,768,390,320]){
   await page.setViewportSize({width,height:900});
   const layout=await page.evaluate(()=>{const c=document.querySelector('#cards'),g=c.querySelector('.provider-group'),price=g.querySelector('.flat-monthly strong'),name=g.querySelector('h4'),rect=g.getBoundingClientRect(),action=g.querySelector('[data-expand]');return {columns:getComputedStyle(c).gridTemplateColumns.split(' ').length,radius:parseFloat(getComputedStyle(g).borderTopLeftRadius),price:parseFloat(getComputedStyle(price).fontSize),name:parseFloat(getComputedStyle(name).fontSize),action:action.getBoundingClientRect().height,first:rect.top,overflow:document.documentElement.scrollWidth>innerWidth+2};});
-  assert.equal(layout.columns,width>=1100?2:1);assert.ok(layout.radius>=12);assert.ok(layout.price>layout.name);assert.ok(layout.action>=44);assert.ok(layout.first<900);assert.equal(layout.overflow,false);
+  assert.equal(layout.columns,width>=1100?2:1);assert.equal(layout.radius,0,'Carbon tile corners use the default square treatment');assert.ok(layout.price>layout.name);assert.ok(layout.action>=44);assert.ok(layout.first<900);assert.equal(layout.overflow,false);
   if(width===1280||width===390){await page.evaluate(()=>scrollTo(0,0));const b=(await page.screenshot({type:'jpeg',quality:35,scale:'css',animations:'disabled'})).toString('base64'),chunks=b.match(/.{1,6000}/g)||[];chunks.forEach((chunk,i)=>console.log('NETKHOJ_MATERIAL_'+width+'_'+i+'_'+chunks.length+':'+chunk+':END_CHUNK'));}
  }
  const g=page.locator('[data-provider-group="Alisha Link"]');await g.locator('[data-expand]').click();assert.equal(await g.locator('.provider-alternatives article').count(),3);await g.locator('[data-switch="o087"]').click();await g.locator(':scope > article button[data-id]').click();assert.equal(await page.locator('#trayText').textContent(),'1 package selected');await page.locator('#view').selectOption('all');assert.equal(await page.locator('#cards article').count(),25);assert.equal(await page.locator('#cards').getAttribute('data-view'),'all');
@@ -91,15 +91,19 @@ test('Material-inspired provider cards prioritize price and keep controls reacha
 test('Carbon migration registers real searchable discovery components',{timeout:120000},async()=>withBrowser(async(page,base)=>{
  await page.goto(base+'/?selected=o001#plans');
  // Real custom elements, not native controls restyled to resemble Carbon.
- const components=await page.evaluate(()=>['cds-search','cds-combo-box','cds-combo-box-item'].map(name=>({name,registered:!!customElements.get(name)})));
+ const components=await page.evaluate(()=>['cds-search','cds-combo-box','cds-combo-box-item','cds-tile','cds-tag'].map(name=>({name,registered:!!customElements.get(name)})));
  assert.ok(components.every(c=>c.registered),'Official Carbon search and combo box must be registered: '+JSON.stringify(components));
  const search=page.locator('cds-search#query'),location=page.locator('cds-combo-box#region');
  assert.equal(await search.count(),1);
+ assert.equal(await page.locator('cds-tile.provider-group').count(),11);
+ assert.equal(await page.locator('cds-tile.provider-group cds-tag.plan-status').count(),11);
+ assert.ok(await page.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--cds-text-primary').trim().length>0));
  assert.equal(await location.count(),1);
  assert.ok(await location.locator('cds-combo-box-item').filter({hasText:'Biratnagar'}).count()>0);
  await location.getByRole('combobox').fill('Biratnagar');
- await page.keyboard.press('ArrowDown');
  await page.keyboard.press('Enter');
  await page.getByText(/4 ISPs/).first().waitFor();
+ assert.equal(await location.evaluate(e=>e.value),'Biratnagar');
+ assert.equal(await location.evaluate(e=>e.open),false);
  assert.equal(await page.locator('#trayText').textContent(),'1 package selected');
 }));
