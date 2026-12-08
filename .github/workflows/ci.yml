@@ -25,7 +25,8 @@ jobs:
       - name: Build public assets
         run: |
           node scripts/build.cjs
-          test "$(find dist -type f ! -path 'dist/assets/logos/*' | wc -l)" -eq 51
+          test "$(find dist -type f ! -path 'dist/assets/logos/*' | wc -l)" -eq 52
+          test -s dist/carbon-components.js
           node -e 'const fs=require("node:fs"),assert=require("node:assert/strict"),path=require("node:path"),{approvedLogos}=require("./scripts/logo-assets.cjs");const urls=Object.values(approvedLogos(process.cwd(),require("./docs/logo-rights-register.json"),require("./data.json").providers));const dir="dist/assets/logos";assert.deepEqual(fs.existsSync(dir)?fs.readdirSync(dir).sort():[],urls.map(u=>path.basename(u)).sort());for(const u of urls)assert.deepEqual(fs.readFileSync("dist"+u),fs.readFileSync("."+u));'
           test -f dist/providers/nepal-telecom/index.html
           test -f dist/coverage.html
