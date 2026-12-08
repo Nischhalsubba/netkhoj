@@ -10,3 +10,9 @@
 
 ## Remaining scope
 1. Record each licence number, legal name, aliases, status, source and verification date; resolve duplicates and expired/revoked status. 2. Map provider-reported area coverage and branch contacts separately, including all provinces/districts and documented localities. 3. Collect retail packages, terms, tax, installation, renewals and FUP; unavailable values remain NA. 4. Reconcile source-backed records to catalog and publish only verified current offers through existing review process. Do not assume nationwide availability or insert candidate names as confirmed active providers. No production data altered during this checkpoint.
+
+## Implemented checkpoint
+- Postal directory rows: 7 provinces, 77 districts, 753 unique local postal codes. 457 exact English-name matches; other local names retain Nepali. Official count checked; the English source contains a duplicate and is not the authority for geographic identity.
+- Partial licence evidence: 13 records, two cancellation-notice leads. Active/expired/cancelled status reconciliation remains incomplete; do not treat listing as proof of current validity.
+- Four coverage/policy evidence observations and 28 price observations stored separately from comparison (24 tax/validity unknown and four expired); installation, renewal, eligibility and FUP thresholds not universally verified.
+- Public /research.html and expanded Carbon location options integrated. Existing archive unchanged; final live deployment and new screenshot results pending.

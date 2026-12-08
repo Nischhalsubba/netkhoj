@@ -25,7 +25,7 @@ jobs:
       - name: Build public assets
         run: |
           node scripts/build.cjs
-          test "$(find dist -type f ! -path 'dist/assets/logos/*' | wc -l)" -eq 58
+          test "$(find dist -type f ! -path 'dist/assets/logos/*' | wc -l)" -eq 59
           test -s dist/assets/fonts/IBMPlexSans-Regular.woff2
           test -s dist/assets/fonts/LICENSE.txt
           test -s dist/carbon-foundations.css

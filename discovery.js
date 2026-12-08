@@ -35,7 +35,20 @@
  'Kathmandu Valley':['Kathmandu','Lalitpur','Bhaktapur'],'Chitwan':['Bharatpur','Sauraha'],'Makwanpur':['Hetauda'],
  'Kaski':['Pokhara'],'Rupandehi':['Butwal','Bhairahawa'],'Banke':['Nepalgunj'],'Kailali':['Dhangadhi']
  };
- const locationOptions=[...new Set([...Object.keys(places),...Object.values(places).flat()])].sort((a,b)=>a.localeCompare(b));
+ const geography=typeof module==='object'&&module.exports?require('./research/geography.json'):(globalThis.NetKhojGeography||{rows:[]});
+ const geoRows=geography.rows||[],geoOptions=new Map(),localNames=new Map();
+ for(const r of geoRows){if(r.localEn)localNames.set(norm(r.localEn),(localNames.get(norm(r.localEn))||0)+1);}
+ for(const r of geoRows){geoOptions.set(r.province+' province',{kind:'province',name:r.province});geoOptions.set(r.district+' district',{kind:'district',name:r.district});const name=r.localEn||r.localNe;let label=name+' — '+r.district;if(geoOptions.has(label))label+=' ('+r.code+')';geoOptions.set(label,{kind:'local',row:r});}
+ const locationOptions=[...new Set([...Object.keys(places),...Object.values(places).flat(),...geoOptions.keys()])].sort((a,b)=>a.localeCompare(b));
+ const knownAliases={'birtamod':'Birtamode','janakpurdham':'Janakpur'};
+ function geographicAccepted(region){
+  const hit=[...geoOptions.entries()].find(([key])=>norm(key)===norm(region))?.[1];if(!hit)return null;
+  const accepted=new Set();
+  const addLocal=r=>{if(r.localEn&&localNames.get(norm(r.localEn))===1){accepted.add(norm(r.localEn));if(knownAliases[norm(r.localEn)])accepted.add(norm(knownAliases[norm(r.localEn)]));}};
+  if(hit.kind==='local'){addLocal(hit.row);if(['Kathmandu','Lalitpur','Bhaktapur'].includes(hit.row.localEn))accepted.add('kathmandu valley');}
+  else {accepted.add(norm(hit.name));const selected=geoRows.filter(r=>hit.kind==='province'?r.province===hit.name:r.district===hit.name);for(const r of selected){if(hit.kind==='province')accepted.add(norm(r.district));addLocal(r)}}
+  return accepted;
+ }
  // Source observations retain their weaker branch status. Only explicit area records
  // and named service areas are included by default. Never treat a city as a premises check.
  const regionalSources={
@@ -51,7 +64,7 @@
  const descendants=(name)=>{const children=places[name]||[];return children.flatMap(x=>[x,...descendants(x)])};
  function regionalMatches(providers,region){
   const target=locationOptions.find(x=>norm(x)===norm(region));if(!target)return [];
-  const accepted=new Set([target,...descendants(target)].map(norm));
+  const accepted=geographicAccepted(target)||new Set([target,...descendants(target)].map(norm));
   // Valley is a named service region, not a claim of every street within each city.
   if(['Kathmandu','Lalitpur','Bhaktapur'].includes(target))accepted.add('kathmandu valley');
   const result=[];
@@ -65,7 +78,7 @@
   return result;
  }
 
- return {coverageLeads,slug,addressEvidence,providerMark,regionalMatches,locationOptions};
+ return {coverageLeads,slug,addressEvidence,providerMark,regionalMatches,locationOptions,geographyCounts:geography.counts||{},geoOptions};
 });
 
 /* Shared archive shortlist on generated provider catalog pages. No verified-mode writes. */
