@@ -15,6 +15,8 @@ for(const name of ['buttonTokens','tagTokens','notificationTokens','statusTokens
   if(typeof value==='string')whiteTokens[key]=value;
  }
 }
+// Layer-relative aliases normally supplied by Carbon's layer mixin. This application uses layer 01 at its root.
+for(const key of Object.keys(whiteTokens)){if(/01$/.test(key)){const alias=key.slice(0,-2);if(!(alias in whiteTokens))whiteTokens[alias]=whiteTokens[key];}}
 const tokenEntries = Object.entries(whiteTokens).filter(([,v])=>typeof v==='string').sort(([a],[b])=>a.localeCompare(b));
 let themeCSS = ':root{'+tokenEntries.map(([k,v])=>'--cds-'+carbon.formatTokenName(k)+':'+v+';').join('')+'}\ncds-button{display:inline-block;min-width:0;max-width:100%;vertical-align:middle}cds-button::part(button){max-width:100%;min-height:44px;white-space:normal;overflow-wrap:anywhere}cds-button[hidden]{display:none!important}\n';
 if(!themeCSS.includes('--cds-text-primary:')||!themeCSS.includes('--cds-button-primary:'))throw Error('Carbon theme missing required tokens: '+Object.keys(whiteTokens).join(', '));

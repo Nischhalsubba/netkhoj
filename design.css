@@ -356,3 +356,14 @@ cds-number-input,cds-text-input{display:block;width:100%;min-width:0}cds-checkbo
 
 /* Carbon owns accordion disclosure and focus; no fake summary. */
 .advanced-filter-accordion{display:block;min-width:0;width:100%}cds-accordion-item#advancedFilters{display:block;min-width:0;height:auto!important;position:static}cds-accordion.flat-evidence{display:block;min-width:0}.flat-evidence cds-accordion-item{font-size:12px}
+
+/* Official Carbon dropdown parts: opaque menu surface and independent stacking context. */
+#plans .filter-rail{isolation:isolate;overflow:visible;align-items:start;position:relative}
+#plans .location-filter{position:relative;z-index:2;overflow:visible}
+#plans .primary-filters,#plans .term-filter,#plans .advanced-filter-accordion{position:relative;z-index:0;min-width:0}
+cds-combo-box::part(menu-body){background:var(--cds-layer-01);color:var(--cds-text-primary);box-shadow:0 2px 6px var(--cds-shadow);z-index:10}
+cds-combo-box-item{background:var(--cds-layer-01)}cds-combo-box-item:hover,cds-combo-box-item[highlighted]{background:var(--cds-layer-hover-01)}cds-combo-box-item[selected]{background:var(--cds-layer-selected-01)}
+/* Explicit closed layout in reduced-motion and cross-browser mode; Carbon still owns the trigger and state. */
+cds-accordion-item:not([open])::part(wrapper){display:none}
+#plans .advanced-filter-accordion{grid-column:1/-1;width:100%;margin:0}
+#plans cds-accordion-item#advancedFilters{width:100%;margin:0;min-height:0}

@@ -42,3 +42,5 @@ body:has(.isp-list) .isp-list{margin-top:12px}
 .provider-mark{position:relative;overflow:hidden;flex-shrink:0}.provider-mark>img{position:absolute;inset:0;width:100%;height:100%;padding:2px;object-fit:contain;background:#fff;border-radius:inherit}.provider-mark>img[hidden]{display:none!important}.provider-mark:has(img:not([hidden])) .provider-initials{visibility:hidden}
 
 cds-combo-box,cds-select{display:block;width:100%;min-width:0}cds-tile.coverage-tile{display:block;min-width:0}cds-tile.coverage-tile h2{margin-block:8px}cds-accordion{display:block;min-width:0}
+
+cds-combo-box{position:relative;z-index:2}cds-combo-box::part(menu-body){background:var(--cds-layer-01);color:var(--cds-text-primary);z-index:10}cds-combo-box-item{background:var(--cds-layer-01)}cds-combo-box-item[highlighted],cds-combo-box-item:hover{background:var(--cds-layer-hover-01)}cds-combo-box-item[selected]{background:var(--cds-layer-selected-01)}cds-accordion-item:not([open])::part(wrapper){display:none}
