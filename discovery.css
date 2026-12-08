@@ -6,3 +6,6 @@ main>p{margin-block:var(--cds-spacing-03)}.provider-grid{display:grid;grid-templ
 .provider-grid>.coverage-tile{background:var(--cds-background);border:1px solid var(--cds-border-subtle-01)}.provider-duration .provider-toggle{justify-self:stretch;width:100%}.provider-duration .provider-toggle::part(button){width:100%;min-height:44px}@media(max-width:671px){.provider-duration .provider-toggle{grid-column:1/-1}.provider-package-heading{gap:var(--cds-spacing-03)}}
 
 /* Shared secondary page spacing cadence. */.provider-identity{margin-block-end:var(--cds-spacing-06)}.provider-package{margin-block:var(--cds-spacing-05)}.provider-grid{align-items:start}.isp-row{gap:var(--cds-spacing-05)}.workflow-grid{align-items:start}main>h1{margin-block-end:var(--cds-spacing-03)}@media(max-width:671px){.provider-identity{margin-block-end:var(--cds-spacing-04)}.isp-row{gap:var(--cds-spacing-03)}}
+
+/* Carbon secondary link token provides stronger contrast on alternating evidence-table rows. */
+#regulatorDirectory cds-table-cell a,.research-register cds-table-cell a{color:var(--cds-link-secondary);text-decoration:underline}#regulatorDirectory cds-table-cell a:hover,.research-register cds-table-cell a:hover{color:var(--cds-link-primary-hover)}
