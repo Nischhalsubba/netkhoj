@@ -39,14 +39,38 @@
  const geoRows=geography.rows||[],geoOptions=new Map(),localNames=new Map();
  for(const r of geoRows){if(r.localEn)localNames.set(norm(r.localEn),(localNames.get(norm(r.localEn))||0)+1);}
  for(const r of geoRows){geoOptions.set(r.province+' province',{kind:'province',name:r.province});geoOptions.set(r.district+' district',{kind:'district',name:r.district});const name=r.localEn||r.localNe;let label=name+' — '+r.district;if(geoOptions.has(label))label+=' ('+r.code+')';geoOptions.set(label,{kind:'local',row:r});}
- const locationOptions=[...new Set([...Object.keys(places),...Object.values(places).flat(),...geoOptions.keys()])].sort((a,b)=>a.localeCompare(b));
+ // One selectable value per administrative entity. Retain established city URLs
+ // as canonical values when they identify a unique local level; old composite
+ // values continue to resolve through the aliases map.
+ const legacyNames=[...new Set([...Object.keys(places),...Object.values(places).flat()])];
+ const legacySet=new Set(legacyNames.map(norm)),aliases=new Map(),locationMeta=new Map();
+ const localType=r=>r.localNe.includes('उपमहानगरपालिका')?'Sub-metropolitan City':r.localNe.includes('महानगरपालिका')?'Metropolitan City':r.localNe.includes('गाउँपालिका')?'Rural Municipality':'Municipality';
+ for(const [key,g] of geoOptions){
+  if(g.kind==='local'){
+   const r=g.row,local=r.localEn||(r.code==='30608'?'Kathmandu':r.localNe),unique=r.localEn?localNames.get(norm(r.localEn))===1:r.code==='30608';
+   const value=unique&&legacySet.has(norm(local))?legacyNames.find(n=>norm(n)===norm(local)):key;
+   aliases.set(norm(key),value);
+   locationMeta.set(value,{value,kind:'local',name:local,label:local+(r.localEn||r.code==='30608'?' '+localType(r):'')+' · '+r.district+' District',row:r});
+  }else{
+   const value=key,label=g.name+(g.kind==='district'?' District':' Province');
+   locationMeta.set(value,{value,kind:g.kind,name:g.name,label});
+   if(!geoRows.some(r=>norm(r.localEn)===norm(g.name))&&g.name!=='Kathmandu')aliases.set(norm(g.name),value);
+  }
+ }
+ for(const name of legacyNames)if(!locationMeta.has(name)&&!aliases.has(norm(name)))locationMeta.set(name,{value:name,kind:'legacy',name,label:name+(name==='Kathmandu Valley'?' · Region':' · Recorded service area')});
+ for(const value of locationMeta.keys())aliases.set(norm(value),value);
+ const locationOptions=[...locationMeta.keys()].sort((a,b)=>locationMeta.get(a).label.localeCompare(locationMeta.get(b).label));
+ function canonicalRegion(value){return aliases.get(norm(value))||String(value??'').trim()}
+ function locationLabel(value){return locationMeta.get(canonicalRegion(value))?.label||String(value??'')}
+ function locationFilter(value,query){const q=norm(query),m=locationMeta.get(canonicalRegion(value));if(!q)return true;if(!m)return norm(value).includes(q);return norm(m.name).includes(q)||norm(m.label)===q||norm(m.value)===q||(m.kind!=='local'&&norm(m.label).includes(q));}
+
  const knownAliases={'birtamod':'Birtamode','janakpurdham':'Janakpur'};
  function geographicAccepted(region){
-  const hit=[...geoOptions.entries()].find(([key])=>norm(key)===norm(region))?.[1];if(!hit)return null;
+  const meta=locationMeta.get(canonicalRegion(region)),hit=meta?.kind==='local'?{kind:'local',row:meta.row}:meta?.kind==='district'||meta?.kind==='province'?meta:null;if(!hit)return null;
   const accepted=new Set();
   const addLocal=r=>{if(r.localEn&&localNames.get(norm(r.localEn))===1){accepted.add(norm(r.localEn));if(knownAliases[norm(r.localEn)])accepted.add(norm(knownAliases[norm(r.localEn)]));}};
-  if(hit.kind==='local'){addLocal(hit.row);if(['Kathmandu','Lalitpur','Bhaktapur'].includes(hit.row.localEn))accepted.add('kathmandu valley');}
-  else {accepted.add(norm(hit.name));const selected=geoRows.filter(r=>hit.kind==='province'?r.province===hit.name:r.district===hit.name);for(const r of selected){if(hit.kind==='province')accepted.add(norm(r.district));addLocal(r)}}
+  if(hit.kind==='local'){addLocal(hit.row);if(hit.row.code==='30608')accepted.add('kathmandu');if(['30608','30802','30702'].includes(hit.row.code))accepted.add('kathmandu valley');}
+  else {accepted.add(norm(hit.name));const selected=geoRows.filter(r=>hit.kind==='province'?r.province===hit.name:r.district===hit.name);for(const r of selected){if(hit.kind==='province')accepted.add(norm(r.district));addLocal(r);if(r.code==='30608')accepted.add('kathmandu');if(['30608','30802','30702'].includes(r.code))accepted.add('kathmandu valley');}}
   return accepted;
  }
  // Source observations retain their weaker branch status. Only explicit area records
@@ -61,9 +85,30 @@
  'TechMinds':{kind:'branch',areas:['Bharatpur'],source:'https://www.techminds.com.np/contact-us'},
  'Alisha Link':{kind:'area',areas:['Sauraha','Chitwan','Makwanpur','Nawalparasi'],source:'https://alishalink.com.np/'}
  };
+ // Local evidence is scoped by district and official local-level code.
+ // A district claim never implies serviceability in every municipality.
+ const scopedCoverage=[
+  {provider:'Subisu',district:'Lalitpur',localCodes:['30802'],kind:'area',source:'https://subisu.net.np/blog-detail/top-5-benefits-of-using-optical-fiber-internet-in-nepal',note:'Provider historical FTTH statement names Lalitpur; confirm current service at the address.',observedOn:'2026-12-08'},
+  {provider:'Subisu',allDistricts:true,kind:'area',source:'https://subisu.net.np/about-us',note:'Provider claims presence in all 77 districts; not municipality or address availability.',observedOn:'2026-12-08'},
+  {provider:'Websurfer',district:'Lalitpur',localCodes:['30801','30802','30803'],kind:'area',source:'https://www.websurfer.com.np/internet-service-provider/websurfer-isp-in-nepal-Nepal',note:'Official service-location list names Lalitpur, Mahalaxmi and Godawari plus localities. Confirm exact premises.',observedOn:'2026-12-08'},
+  {provider:'Nepal Telecom',district:'Lalitpur',localCodes:['30801','30802'],kind:'area',source:'https://www.ntc.net.np/services/fiber-to-the-home-ftth',note:'FTTH listing includes Lubhu, Patan and Gwarko; exact address unconfirmed.',observedOn:'2026-12-08'},
+  {provider:'Vianet',district:'Lalitpur',localCodes:['30802'],kind:'area',source:'https://www.vianet.com.np/new-customer-service-centers-at-kl-tower-chabahil-and-hattigauda-commercial-complex/',note:'Historical provider fiber coverage statement for Lalitpur; current address not checked.',observedOn:'2026-12-08'},
+  {provider:'DishHome',district:'Lalitpur',kind:'area',source:'https://english.nepalnews.com/s/business/dishhome-fibernet-extends-services-to-birgunj/',note:'2021 service expansion report names Lalitpur; historical district lead, not current address confirmation.',observedOn:'2026-12-08'},
+  {provider:'Classic Tech',district:'Lalitpur',kind:'area',source:'https://republicaorigin.nagariknetwork.com/news/classic-tech-increasing-market-presence-with-faster-internet',note:'Historical service report names Lalitpur district; current local service unconfirmed.',observedOn:'2026-12-08'},
+  {provider:'WiFi Nepal',district:'Lalitpur',localCodes:['30802'],kind:'branch',source:'https://wifinepal.com.np/contact/',note:'Provider office at Lagankhel; office alone is not coverage.',observedOn:'2026-12-08'},
+  {provider:'Broadlink',district:'Lalitpur',localCodes:['30802'],kind:'branch',source:'https://broadlink.com.np/contact/',note:'Provider contact office in Sanepa; office alone is not coverage.',observedOn:'2026-12-08'}
+ ];
+ function scopedMatches(provider,meta){
+  if(!meta)return [];
+  return scopedCoverage.filter(e=>e.provider===provider&&(
+   meta.kind==='local'?e.localCodes?.includes(meta.row.code):
+   meta.kind==='district'?e.allDistricts||e.district===meta.name:
+   meta.kind==='province'?e.allDistricts||geoRows.some(r=>r.district===e.district&&r.province===meta.name):
+   meta.value==='Kathmandu Valley'?e.district==='Lalitpur':false));
+ }
  const descendants=(name)=>{const children=places[name]||[];return children.flatMap(x=>[x,...descendants(x)])};
  function regionalMatches(providers,region){
-  const target=locationOptions.find(x=>norm(x)===norm(region));if(!target)return [];
+  const target=canonicalRegion(region);if(!locationMeta.has(target))return [];const meta=locationMeta.get(target);
   const accepted=geographicAccepted(target)||new Set([target,...descendants(target)].map(norm));
   // Valley is a named service region, not a claim of every street within each city.
   if(['Kathmandu','Lalitpur','Bhaktapur'].includes(target))accepted.add('kathmandu valley');
@@ -71,14 +116,17 @@
   for(const p of providers){
    const source=regionalSources[p.name],area=String(p.coverage||'').split(/[,;]/).map(x=>x.trim()).filter(x=>accepted.has(norm(x)));
    const observed=source?.areas.filter(x=>accepted.has(norm(x)))||[];
+   const scoped=scopedMatches(p.name,meta),specific=scoped.find(x=>x.kind==='area');
+   if(specific){result.push({provider:p.name,kind:'area',areas:[specific.district||meta.name],source:specific.source,note:specific.note,scope:meta.kind,observedOn:specific.observedOn});continue;}
    if(source?.kind==='area'&&observed.length){result.push({provider:p.name,kind:'area',areas:observed,source:source.source,note:source.note||'Published service area; exact address not confirmed'});continue;}
    if(area.length){result.push({provider:p.name,kind:'area',areas:area,source:p.source,note:'Archived coverage record; exact address not confirmed'});continue;}
+   const branch=scoped.find(x=>x.kind==='branch');if(branch){result.push({provider:p.name,kind:'branch',areas:[branch.district],source:branch.source,note:branch.note,observedOn:branch.observedOn});continue;}
    if(observed.length)result.push({provider:p.name,kind:'branch',areas:observed,source:source.source,note:source.note||'Provider outlet or branch; service coverage unconfirmed'});
   }
   return result;
  }
 
- return {coverageLeads,slug,addressEvidence,providerMark,regionalMatches,locationOptions,geographyCounts:geography.counts||{},geoOptions};
+ return {coverageLeads,slug,addressEvidence,providerMark,regionalMatches,locationOptions,locationLabel,locationFilter,canonicalRegion,scopedCoverage,geographyCounts:geography.counts||{},geoOptions};
 });
 
 /* Shared archive shortlist on generated provider catalog pages. No verified-mode writes. */
