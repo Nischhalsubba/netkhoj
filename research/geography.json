@@ -1,0 +1,6797 @@
+{
+  "source": "Government of Nepal, Department of Postal Services — local level postal code directory",
+  "sourceUrl": "https://gpo.gov.np/pages/postal-code-1259614658/",
+  "sourceRetrieved": "2026-09-27",
+  "transcriptionSource": "https://github.com/Forgesaroj/nepal-reference-data/blob/Main/data/nepal-postal-codes.json",
+  "transcriptionBlob": "56960f08ba4a7b20c06712cfaeeeb02f0798f6a2",
+  "englishNamesSource": "https://github.com/abinrimal/nepal-administrative-divisions-json",
+  "englishNamesBlob": "ea22335ec04f14eca3b3a189738782b3e872cd1c",
+  "officialCountSource": "https://ec.nsonepal.gov.np/html/admin_code.html",
+  "notes": "Postal-directory identifiers, not NSO administrative codes. English aliases included only where exact normalized Nepali name + district match is unique. Unmatched local names retain the source Nepali spelling. No geography record establishes ISP coverage.",
+  "counts": {
+    "provinces": 7,
+    "districts": 77,
+    "localLevels": 753,
+    "uniqueCodes": 753,
+    "englishMatches": 457
+  },
+  "rows": [
+    {
+      "code": "10101",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Taplejung",
+      "districtNe": "ताप्लेजुङ",
+      "localNe": "फक्ताङ्लुङ्ग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10102",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Taplejung",
+      "districtNe": "ताप्लेजुङ",
+      "localNe": "मिक्वाखोला गाउँपालिका",
+      "localEn": "Mikwakhola"
+    },
+    {
+      "code": "10103",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Taplejung",
+      "districtNe": "ताप्लेजुङ",
+      "localNe": "मेरिङ्गदेन गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10104",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Taplejung",
+      "districtNe": "ताप्लेजुङ",
+      "localNe": "मैवाखोला गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10105",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Taplejung",
+      "districtNe": "ताप्लेजुङ",
+      "localNe": "आठराई त्रिवेणी गाउँपालिका",
+      "localEn": "Aathrai Tribeni"
+    },
+    {
+      "code": "10106",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Taplejung",
+      "districtNe": "ताप्लेजुङ",
+      "localNe": "फुङलिङ्ग नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10107",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Taplejung",
+      "districtNe": "ताप्लेजुङ",
+      "localNe": "पाथिभरा याङ्वराक गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10108",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Taplejung",
+      "districtNe": "ताप्लेजुङ",
+      "localNe": "सिरीजङ्गा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10109",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Taplejung",
+      "districtNe": "ताप्लेजुङ",
+      "localNe": "सिदिङ्गवा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10201",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sankhuwasabha",
+      "districtNe": "संखुवासभा",
+      "localNe": "भोटखोला गाउँपालिका",
+      "localEn": "Bhotkhola"
+    },
+    {
+      "code": "10202",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sankhuwasabha",
+      "districtNe": "संखुवासभा",
+      "localNe": "मकालु गाउँपालिका",
+      "localEn": "Makalu"
+    },
+    {
+      "code": "10203",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sankhuwasabha",
+      "districtNe": "संखुवासभा",
+      "localNe": "सिलीचोङ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10204",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sankhuwasabha",
+      "districtNe": "संखुवासभा",
+      "localNe": "चिचिला गाउँपालिका",
+      "localEn": "Chichila"
+    },
+    {
+      "code": "10205",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sankhuwasabha",
+      "districtNe": "संखुवासभा",
+      "localNe": "सभापोखरी गाउँपालिका",
+      "localEn": "Sabhapokhari"
+    },
+    {
+      "code": "10206",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sankhuwasabha",
+      "districtNe": "संखुवासभा",
+      "localNe": "खाँदबारी नगरपालिका",
+      "localEn": "Khandbari"
+    },
+    {
+      "code": "10207",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sankhuwasabha",
+      "districtNe": "संखुवासभा",
+      "localNe": "पाँचखपन नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10208",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sankhuwasabha",
+      "districtNe": "संखुवासभा",
+      "localNe": "चैनपुर नगरपालिका",
+      "localEn": "Chainpur"
+    },
+    {
+      "code": "10209",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sankhuwasabha",
+      "districtNe": "संखुवासभा",
+      "localNe": "मादी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10210",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sankhuwasabha",
+      "districtNe": "संखुवासभा",
+      "localNe": "धर्मदेवी नगरपालिका",
+      "localEn": "Dharmadevi"
+    },
+    {
+      "code": "10301",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Solukhumbu",
+      "districtNe": "सोलुखुम्बु",
+      "localNe": "खुम्बु पासाङल्हामु गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10302",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Solukhumbu",
+      "districtNe": "सोलुखुम्बु",
+      "localNe": "माहाकुलुङ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10303",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Solukhumbu",
+      "districtNe": "सोलुखुम्बु",
+      "localNe": "सोताङ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10304",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Solukhumbu",
+      "districtNe": "सोलुखुम्बु",
+      "localNe": "माप्य दुधकोशी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10305",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Solukhumbu",
+      "districtNe": "सोलुखुम्बु",
+      "localNe": "थुलुङ दुधकोशी गाउँपालिका",
+      "localEn": "Thulung Dudhkoshi"
+    },
+    {
+      "code": "10306",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Solukhumbu",
+      "districtNe": "सोलुखुम्बु",
+      "localNe": "नेचासल्यान गाउँपालिका",
+      "localEn": "Nechasalyan"
+    },
+    {
+      "code": "10307",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Solukhumbu",
+      "districtNe": "सोलुखुम्बु",
+      "localNe": "सोलुदुधकुण्ड नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10308",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Solukhumbu",
+      "districtNe": "सोलुखुम्बु",
+      "localNe": "लिखु पिके गाउँपालिका",
+      "localEn": "Likhupike"
+    },
+    {
+      "code": "10401",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Okhaldhunga",
+      "districtNe": "ओखलढुङ्गा",
+      "localNe": "चिशंखुगढी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10402",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Okhaldhunga",
+      "districtNe": "ओखलढुङ्गा",
+      "localNe": "सिद्धिचरण नगरपालिका",
+      "localEn": "Siddhicharan"
+    },
+    {
+      "code": "10403",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Okhaldhunga",
+      "districtNe": "ओखलढुङ्गा",
+      "localNe": "मोलुङ्ग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10404",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Okhaldhunga",
+      "districtNe": "ओखलढुङ्गा",
+      "localNe": "खिजीदेम्बा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10405",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Okhaldhunga",
+      "districtNe": "ओखलढुङ्गा",
+      "localNe": "लिखु गाउँपालिका",
+      "localEn": "Likhu"
+    },
+    {
+      "code": "10406",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Okhaldhunga",
+      "districtNe": "ओखलढुङ्गा",
+      "localNe": "चम्पादेवी गाउँपालिका",
+      "localEn": "Champadevi"
+    },
+    {
+      "code": "10407",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Okhaldhunga",
+      "districtNe": "ओखलढुङ्गा",
+      "localNe": "सुनकोशी गाउँपालिका",
+      "localEn": "Sunkoshi"
+    },
+    {
+      "code": "10408",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Okhaldhunga",
+      "districtNe": "ओखलढुङ्गा",
+      "localNe": "मानेभन्ज्याङ्ग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10501",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Khotang",
+      "districtNe": "खोटाङ",
+      "localNe": "केपिलासगढी गाउँपालिका",
+      "localEn": "Kepilasagadhi"
+    },
+    {
+      "code": "10502",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Khotang",
+      "districtNe": "खोटाङ",
+      "localNe": "ऐसेलुखर्क गाउँपालिका",
+      "localEn": "Ainselukhark"
+    },
+    {
+      "code": "10503",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Khotang",
+      "districtNe": "खोटाङ",
+      "localNe": "रावा बेसी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10504",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Khotang",
+      "districtNe": "खोटाङ",
+      "localNe": "हलेसी तुवाचुङ नगरपालिका",
+      "localEn": "Halesi Tuwachung"
+    },
+    {
+      "code": "10505",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Khotang",
+      "districtNe": "खोटाङ",
+      "localNe": "दिक्तेल रुपाकोट मझुवागढी नगरपालिका",
+      "localEn": "Diktel Rupakot Majhuwagadhi"
+    },
+    {
+      "code": "10506",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Khotang",
+      "districtNe": "खोटाङ",
+      "localNe": "साकेला गाउँपालिका",
+      "localEn": "Sakela"
+    },
+    {
+      "code": "10507",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Khotang",
+      "districtNe": "खोटाङ",
+      "localNe": "दिप्रुङ चुइचुम्मा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10508",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Khotang",
+      "districtNe": "खोटाङ",
+      "localNe": "खोटेहाङ गाउँपालिका",
+      "localEn": "Khotehang"
+    },
+    {
+      "code": "10509",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Khotang",
+      "districtNe": "खोटाङ",
+      "localNe": "जन्तेढुङ्गा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10510",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Khotang",
+      "districtNe": "खोटाङ",
+      "localNe": "बराहपोखरी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10601",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Bhojpur",
+      "districtNe": "भोजपुर",
+      "localNe": "षडानन्द नगरपालिका",
+      "localEn": "Shadananda"
+    },
+    {
+      "code": "10602",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Bhojpur",
+      "districtNe": "भोजपुर",
+      "localNe": "साल्पासिलिछो गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10603",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Bhojpur",
+      "districtNe": "भोजपुर",
+      "localNe": "टेम्केमैयुङ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10604",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Bhojpur",
+      "districtNe": "भोजपुर",
+      "localNe": "भोजपुर नगरपालिका",
+      "localEn": "Bhojpur"
+    },
+    {
+      "code": "10605",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Bhojpur",
+      "districtNe": "भोजपुर",
+      "localNe": "अरुण गाउँपालिका",
+      "localEn": "Arun"
+    },
+    {
+      "code": "10606",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Bhojpur",
+      "districtNe": "भोजपुर",
+      "localNe": "पौवा दुङ्मा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10607",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Bhojpur",
+      "districtNe": "भोजपुर",
+      "localNe": "रामप्रसाद राई गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10608",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Bhojpur",
+      "districtNe": "भोजपुर",
+      "localNe": "हतुवागढी गाउँपालिका",
+      "localEn": "Hatuwagadhi"
+    },
+    {
+      "code": "10609",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Bhojpur",
+      "districtNe": "भोजपुर",
+      "localNe": "आमचोक गाउँपालिका",
+      "localEn": "Aamchowk"
+    },
+    {
+      "code": "10701",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Dhankuta",
+      "districtNe": "धनकुटा",
+      "localNe": "महालक्ष्मी नगरपालिका",
+      "localEn": "Mahalaxmi"
+    },
+    {
+      "code": "10702",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Dhankuta",
+      "districtNe": "धनकुटा",
+      "localNe": "पाख्रिबास नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10703",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Dhankuta",
+      "districtNe": "धनकुटा",
+      "localNe": "छथर जोरपाटी गाउँपालिका",
+      "localEn": "Chhathar Jorpati"
+    },
+    {
+      "code": "10704",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Dhankuta",
+      "districtNe": "धनकुटा",
+      "localNe": "धनकुटा नगरपालिका",
+      "localEn": "Dhankuta"
+    },
+    {
+      "code": "10705",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Dhankuta",
+      "districtNe": "धनकुटा",
+      "localNe": "सहिदभुमी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10706",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Dhankuta",
+      "districtNe": "धनकुटा",
+      "localNe": "साँगुरीगढी गाउँपालिका",
+      "localEn": "Sangurigadhi"
+    },
+    {
+      "code": "10707",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Dhankuta",
+      "districtNe": "धनकुटा",
+      "localNe": "चौविसे गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10801",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Terhathum",
+      "districtNe": "तेह्रथुम",
+      "localNe": "आठराई गाउँपालिका",
+      "localEn": "Aathrai"
+    },
+    {
+      "code": "10802",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Terhathum",
+      "districtNe": "तेह्रथुम",
+      "localNe": "फेदाप गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10803",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Terhathum",
+      "districtNe": "तेह्रथुम",
+      "localNe": "मेन्छयायेम गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10804",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Terhathum",
+      "districtNe": "तेह्रथुम",
+      "localNe": "म्याङ्गलुङ्ग नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10805",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Terhathum",
+      "districtNe": "तेह्रथुम",
+      "localNe": "लालीगुराँस नगरपालिका",
+      "localEn": "Laligurans"
+    },
+    {
+      "code": "10806",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Terhathum",
+      "districtNe": "तेह्रथुम",
+      "localNe": "छथर गाउँपालिका",
+      "localEn": "Chhathar"
+    },
+    {
+      "code": "10901",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Pachthar",
+      "districtNe": "पाँचथर",
+      "localNe": "याङवरक गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10902",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Pachthar",
+      "districtNe": "पाँचथर",
+      "localNe": "हिलिहाङ्ग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10903",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Pachthar",
+      "districtNe": "पाँचथर",
+      "localNe": "फालेलुङ्ग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10904",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Pachthar",
+      "districtNe": "पाँचथर",
+      "localNe": "फिदिम नगरपालिका",
+      "localEn": "Phidim"
+    },
+    {
+      "code": "10905",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Pachthar",
+      "districtNe": "पाँचथर",
+      "localNe": "फाल्गुनन्द गाउँपालिका",
+      "localEn": "Falgunanda"
+    },
+    {
+      "code": "10906",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Pachthar",
+      "districtNe": "पाँचथर",
+      "localNe": "कुम्मायक गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "10907",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Pachthar",
+      "districtNe": "पाँचथर",
+      "localNe": "तुम्बेवा गाउँपालिका",
+      "localEn": "Tumbewa"
+    },
+    {
+      "code": "10908",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Pachthar",
+      "districtNe": "पाँचथर",
+      "localNe": "मिक्लाजुङ गाउँपालिका",
+      "localEn": "Miklajung"
+    },
+    {
+      "code": "11001",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Ilam",
+      "districtNe": "इलाम",
+      "localNe": "माई जोगमाई गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11002",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Ilam",
+      "districtNe": "इलाम",
+      "localNe": "सन्दकपुर गाउँपालिका",
+      "localEn": "Sandakpur"
+    },
+    {
+      "code": "11003",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Ilam",
+      "districtNe": "इलाम",
+      "localNe": "ईलाम नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11004",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Ilam",
+      "districtNe": "इलाम",
+      "localNe": "देउमाई नगरपालिका",
+      "localEn": "Deumai"
+    },
+    {
+      "code": "11005",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Ilam",
+      "districtNe": "इलाम",
+      "localNe": "फाकफोकथुम गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11006",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Ilam",
+      "districtNe": "इलाम",
+      "localNe": "माङसेबुङ गाउापालिका",
+      "localEn": null
+    },
+    {
+      "code": "11007",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Ilam",
+      "districtNe": "इलाम",
+      "localNe": "चुलाचुली गाउँपालिका",
+      "localEn": "Chulachuli"
+    },
+    {
+      "code": "11008",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Ilam",
+      "districtNe": "इलाम",
+      "localNe": "माई नगरपालिका",
+      "localEn": "Mai"
+    },
+    {
+      "code": "11009",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Ilam",
+      "districtNe": "इलाम",
+      "localNe": "सूर्योदय नगरपालिका",
+      "localEn": "Suryodaya"
+    },
+    {
+      "code": "11010",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Ilam",
+      "districtNe": "इलाम",
+      "localNe": "रोङ गाउँपालिका",
+      "localEn": "Rong"
+    },
+    {
+      "code": "11101",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "मेचीनगर नगरपालिका",
+      "localEn": "Mechinagar"
+    },
+    {
+      "code": "11102",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "बुद्धशान्ति गाउँपालिका",
+      "localEn": "Buddhashanti"
+    },
+    {
+      "code": "11103",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "अर्जुनधारा नगरपालिका",
+      "localEn": "Arjundhara"
+    },
+    {
+      "code": "11104",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "कन्काई नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11105",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "शिवसताक्षी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11106",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "कमल गाउँपालिका",
+      "localEn": "Kamal"
+    },
+    {
+      "code": "11107",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "दमक नगरपालिका",
+      "localEn": "Damak"
+    },
+    {
+      "code": "11108",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "गौरादह नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11109",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "गौरिगञ्ज गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11110",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "झापा गाउँपालिका",
+      "localEn": "Jhapa"
+    },
+    {
+      "code": "11111",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "बाह्रदशी गाउँपालिका",
+      "localEn": "Barhadashi"
+    },
+    {
+      "code": "11112",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "बिर्तामोड नगरपालिका",
+      "localEn": "Birtamod"
+    },
+    {
+      "code": "11113",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "हल्दीबारी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11114",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "भद्रपुर नगरपालिका",
+      "localEn": "Bhadrapur"
+    },
+    {
+      "code": "11115",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Jhapa",
+      "districtNe": "झापा",
+      "localNe": "कचनकवल गाउँपालिका",
+      "localEn": "Kachankawal"
+    },
+    {
+      "code": "11201",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "मिक्लाजुङ्ग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11202",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "लेटाङ नगरपालिका",
+      "localEn": "Letang"
+    },
+    {
+      "code": "11203",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "केराबारी गाउँपालिका",
+      "localEn": "Kerabari"
+    },
+    {
+      "code": "11204",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "सुन्दरहरैंचा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11205",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "बेलबारी नगरपालिका",
+      "localEn": "Belbari"
+    },
+    {
+      "code": "11206",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "कानेपोखरी गाउँपालिका",
+      "localEn": "Kanepokhari"
+    },
+    {
+      "code": "11207",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "पथरी शनिश्चरे नगरपालिका",
+      "localEn": "Pathari Shanishchare"
+    },
+    {
+      "code": "11208",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "उर्लाबारी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11209",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "रतुवामाई नगरपालिका",
+      "localEn": "Ratuwamai"
+    },
+    {
+      "code": "11210",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "सुनवर्षी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11211",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "रंगेली नगरपालिका",
+      "localEn": "Rangeli"
+    },
+    {
+      "code": "11212",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "ग्रामथान गाउँपालिका",
+      "localEn": "Gramthan"
+    },
+    {
+      "code": "11213",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "बुढीगंगा गाउँपालिका",
+      "localEn": "Budhiganga"
+    },
+    {
+      "code": "11214",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "विराटनगर महानगरपालिका",
+      "localEn": "Biratnagar"
+    },
+    {
+      "code": "11215",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "कटहरी गाउँपालिका",
+      "localEn": "Katahari"
+    },
+    {
+      "code": "11216",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "धनपालथान गाउँपालिका",
+      "localEn": "Dhanpalthan"
+    },
+    {
+      "code": "11217",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Morang",
+      "districtNe": "मोरङ",
+      "localNe": "जहदा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11301",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sunsari",
+      "districtNe": "सुनसरी",
+      "localNe": "धरान उपमहानगरपालिका",
+      "localEn": "Dharan"
+    },
+    {
+      "code": "11302",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sunsari",
+      "districtNe": "सुनसरी",
+      "localNe": "बराहक्षेत्र नगरपालिका",
+      "localEn": "Barahchhetra"
+    },
+    {
+      "code": "11303",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sunsari",
+      "districtNe": "सुनसरी",
+      "localNe": "कोशी गाउँपालिका",
+      "localEn": "Koshi"
+    },
+    {
+      "code": "11304",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sunsari",
+      "districtNe": "सुनसरी",
+      "localNe": "भोक्राहा नरसिंह गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11305",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sunsari",
+      "districtNe": "सुनसरी",
+      "localNe": "रामधुनी नगरपालिका",
+      "localEn": "Ramdhuni"
+    },
+    {
+      "code": "11306",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sunsari",
+      "districtNe": "सुनसरी",
+      "localNe": "ईटहरी उपमहानगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11307",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sunsari",
+      "districtNe": "सुनसरी",
+      "localNe": "दुहबी नगरपालिका",
+      "localEn": "Duhabi"
+    },
+    {
+      "code": "11308",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sunsari",
+      "districtNe": "सुनसरी",
+      "localNe": "गढी गाउँपालिका",
+      "localEn": "Gadhi"
+    },
+    {
+      "code": "11309",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sunsari",
+      "districtNe": "सुनसरी",
+      "localNe": "इनरुवा नगरपालिका",
+      "localEn": "Inaruwa"
+    },
+    {
+      "code": "11310",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sunsari",
+      "districtNe": "सुनसरी",
+      "localNe": "हरिनगर गाउँपालिका",
+      "localEn": "Harinagar"
+    },
+    {
+      "code": "11311",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sunsari",
+      "districtNe": "सुनसरी",
+      "localNe": "देवानगन्ज गाउँपालिका",
+      "localEn": "Dewanganj"
+    },
+    {
+      "code": "11312",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Sunsari",
+      "districtNe": "सुनसरी",
+      "localNe": "बर्जु गाउँपालिका",
+      "localEn": "Barju"
+    },
+    {
+      "code": "11401",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Udayapur",
+      "districtNe": "उदयपुर",
+      "localNe": "बेलका नगरपालिका",
+      "localEn": "Belaka"
+    },
+    {
+      "code": "11402",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Udayapur",
+      "districtNe": "उदयपुर",
+      "localNe": "चौदण्डीगढी नगरपालिका",
+      "localEn": "Chaudandigadhi"
+    },
+    {
+      "code": "11403",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Udayapur",
+      "districtNe": "उदयपुर",
+      "localNe": "त्रियुगा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11404",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Udayapur",
+      "districtNe": "उदयपुर",
+      "localNe": "रौतामाई गाउँपालिका",
+      "localEn": "Rautamai"
+    },
+    {
+      "code": "11405",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Udayapur",
+      "districtNe": "उदयपुर",
+      "localNe": "लिम्चुङ्बुङ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11406",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Udayapur",
+      "districtNe": "उदयपुर",
+      "localNe": "ताप्ली गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "11407",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Udayapur",
+      "districtNe": "उदयपुर",
+      "localNe": "कटारी नगरपालिका",
+      "localEn": "Katari"
+    },
+    {
+      "code": "11408",
+      "province": "Koshi",
+      "provinceNe": "कोशी",
+      "district": "Udayapur",
+      "districtNe": "उदयपुर",
+      "localNe": "उदयपुरगढी गाउँपालिका",
+      "localEn": "Udayapurgadhi"
+    },
+    {
+      "code": "20101",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "सप्तकोशी नगरपालिका",
+      "localEn": "Saptakoshi"
+    },
+    {
+      "code": "20102",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "कन्चनरुप नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20103",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "अग्मीसयर कृष्ण सवरन गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20104",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "रुपनी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20105",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "शम्भुनाथ नगरपालिका",
+      "localEn": "Shambhunath"
+    },
+    {
+      "code": "20106",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "खडक नगरपालिका",
+      "localEn": "Khadak"
+    },
+    {
+      "code": "20107",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "सुरुङ्गा नगरपालिका",
+      "localEn": "Surunga"
+    },
+    {
+      "code": "20108",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "बलान बिहुल गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20109",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "बोदेबरसाईन नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20110",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "डाक्नेश्वरी नगरपालिका",
+      "localEn": "Dakneshwori"
+    },
+    {
+      "code": "20111",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "राजगढ गाउँपालिका",
+      "localEn": "Rajgadh"
+    },
+    {
+      "code": "20112",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "बिष्णुपुर गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20113",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "राजविराज नगरपालिका",
+      "localEn": "Rajbiraj"
+    },
+    {
+      "code": "20114",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "महादेवा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20115",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "तिरहुत गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20116",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "हनुमाननगर कङ्कालिनी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20117",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "तिलाठी कोईलाडी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20118",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Saptari",
+      "districtNe": "सप्तरी",
+      "localNe": "छिन्नमस्ता गाउँपालिका",
+      "localEn": "Chhinnamasta"
+    },
+    {
+      "code": "20201",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "लहान नगरपालिका",
+      "localEn": "Lahan"
+    },
+    {
+      "code": "20202",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "धनगढीमाई नगरपालिका",
+      "localEn": "Dhangadhimai"
+    },
+    {
+      "code": "20203",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "गोलबजार नगरपालिका",
+      "localEn": "Golbazar"
+    },
+    {
+      "code": "20204",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "मिर्चेया नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20205",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "कर्जन्हा नगरपालिका",
+      "localEn": "Karjanha"
+    },
+    {
+      "code": "20206",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "कल्याणपुर नगरपालिका",
+      "localEn": "Kalyanpur"
+    },
+    {
+      "code": "20207",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "नरहा गाउँपालिका",
+      "localEn": "Naraha"
+    },
+    {
+      "code": "20208",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "विष्णुपुर गाउँपालिका",
+      "localEn": "Bishnupur"
+    },
+    {
+      "code": "20209",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "अर्नमा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20210",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "सुखीपुर नगरपालिका",
+      "localEn": "Sukhipur"
+    },
+    {
+      "code": "20211",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "लक्ष्मीपुर पतारी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20212",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "सखुवानान्कारकट्टी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20213",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "भगवानपुर गाउँपालिका",
+      "localEn": "Bhagawanpur"
+    },
+    {
+      "code": "20214",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "नवराजपुर गाउँपालिका",
+      "localEn": "Nawarajpur"
+    },
+    {
+      "code": "20215",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "बरियारपट्टी गाउँपालिका",
+      "localEn": "Bariyarpatti"
+    },
+    {
+      "code": "20216",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "औरही गाउँपालिका",
+      "localEn": "Aurahi"
+    },
+    {
+      "code": "20217",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Siraha",
+      "districtNe": "सिरहा",
+      "localNe": "सिराहा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20301",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "गणेशमान चारनाथ नगरपालिका",
+      "localEn": "Ganeshman Charnath"
+    },
+    {
+      "code": "20302",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "धनुषाधाम नगरपालिका",
+      "localEn": "Dhanusadham"
+    },
+    {
+      "code": "20303",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "मिथिला नगरपालिका",
+      "localEn": "Mithila"
+    },
+    {
+      "code": "20304",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "बटेश्वर गाउँपालिका",
+      "localEn": "Bateshwor"
+    },
+    {
+      "code": "20305",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "क्षिरेश्वरनाथ नगरपालिका",
+      "localEn": "Chhireshwarnath"
+    },
+    {
+      "code": "20306",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "लक्ष्मीनिया गाउँपालिका",
+      "localEn": "Lakshminiya"
+    },
+    {
+      "code": "20307",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "मिथिला बिहारी नगरपालिका",
+      "localEn": "Mithila Bihari"
+    },
+    {
+      "code": "20308",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "हंसपुर नगरपालिका",
+      "localEn": "Hansapur"
+    },
+    {
+      "code": "20309",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "सबैला नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20310",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "शहीदनगर नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20311",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "कमला नगरपालिका",
+      "localEn": "Kamala"
+    },
+    {
+      "code": "20312",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "जनक नन्दिनी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20313",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "बिदेह नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20314",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "औरही गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20315",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "जनकपुरधाम उपमहानगरपालिका",
+      "localEn": "Janakpurdham"
+    },
+    {
+      "code": "20316",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "धनौजी गाउँपालिका",
+      "localEn": "Dhanauji"
+    },
+    {
+      "code": "20317",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "नगराइन नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20318",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Dhanusha",
+      "districtNe": "धनुषा",
+      "localNe": "मुखियापट्टी मुसहरमिया गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20401",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "बर्दिबास नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20402",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "गौशाला नगरपालिका",
+      "localEn": "Gaushala"
+    },
+    {
+      "code": "20403",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "सोनमा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20404",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "औरही नगरपालिका",
+      "localEn": "Aurahi"
+    },
+    {
+      "code": "20405",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "भँगाहा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20406",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "लोहरपट्टी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20407",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "बलवा नगरपालिका",
+      "localEn": "Balwa"
+    },
+    {
+      "code": "20408",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "राम गोपालपुर नगरपालिका",
+      "localEn": "Ramgopalpur"
+    },
+    {
+      "code": "20409",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "साम्सी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20410",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "मनरा शिसवा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20411",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "एकडारा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20412",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "महोत्तरी गाउँपालिका",
+      "localEn": "Mahottari"
+    },
+    {
+      "code": "20413",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "पिपरा गाउँपालिका",
+      "localEn": "Pipra"
+    },
+    {
+      "code": "20414",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "मटिहानी नगरपालिका",
+      "localEn": "Matihani"
+    },
+    {
+      "code": "20415",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Mahottari",
+      "districtNe": "महोत्तरी",
+      "localNe": "जलेश्वर नगरपालिका",
+      "localEn": "Jaleswor"
+    },
+    {
+      "code": "20501",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "लालबन्दी नगरपालिका",
+      "localEn": "Lalbandi"
+    },
+    {
+      "code": "20502",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "हरिवन नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20503",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "बागमती नगरपालिका",
+      "localEn": "Bagmati"
+    },
+    {
+      "code": "20504",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "बरहथवा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20505",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "हरिपुर नगरपालिका",
+      "localEn": "Haripur"
+    },
+    {
+      "code": "20506",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "ईश्वरपुर नगरपालिका",
+      "localEn": "Ishworpur"
+    },
+    {
+      "code": "20507",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "हरिपुर्वा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20508",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "पर्सा गाउँपालिका",
+      "localEn": "Parsa"
+    },
+    {
+      "code": "20509",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "ब्रह्मपुरी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20510",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "चन्द्रनगर गाउँपालिका",
+      "localEn": "Chandranagar"
+    },
+    {
+      "code": "20511",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "कविलासी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20512",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "चक्रघट्टा गाउँपालिका",
+      "localEn": "Chakraghatta"
+    },
+    {
+      "code": "20513",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "बसबरिया गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20514",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "धनकौल गाउँपालिका",
+      "localEn": "Dhankaul"
+    },
+    {
+      "code": "20515",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "रामनगर गाउँपालिका",
+      "localEn": "Ramnagar"
+    },
+    {
+      "code": "20516",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "बलरा नगरपालिका",
+      "localEn": "Balara"
+    },
+    {
+      "code": "20517",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "गोडैटा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20518",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "विष्णु गाउँपालिका",
+      "localEn": "Bishnu"
+    },
+    {
+      "code": "20519",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "कौडेना गाउँपालिका",
+      "localEn": "Kaudena"
+    },
+    {
+      "code": "20520",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Sarlahi",
+      "districtNe": "सर्लाही",
+      "localNe": "मलंगवा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20601",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "चन्द्रपुर नगरपालिका",
+      "localEn": "Chandrapur"
+    },
+    {
+      "code": "20602",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "गुजरा नगरपालिका",
+      "localEn": "Gujara"
+    },
+    {
+      "code": "20603",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "फतुवा बिजयपुर नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20604",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "कटहरिया नगरपालिका",
+      "localEn": "Katahariya"
+    },
+    {
+      "code": "20605",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "बृन्दावन नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20606",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "गढीमाई नगरपालिका",
+      "localEn": "Gadhimai"
+    },
+    {
+      "code": "20607",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "माधव नारायण नगरपालिका",
+      "localEn": "Madhav Narayan"
+    },
+    {
+      "code": "20608",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "गरुडा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20609",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "देवाही गोनाही नगरपालिका",
+      "localEn": "Dewahi Gonahi"
+    },
+    {
+      "code": "20610",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "मौलापुर नगरपालिका",
+      "localEn": "Maulapur"
+    },
+    {
+      "code": "20611",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "बौधीमाई नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20612",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "परोहा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20613",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "राजपुर नगरपालिका",
+      "localEn": "Rajpur"
+    },
+    {
+      "code": "20614",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "यमुनामाई गाउँपालिका",
+      "localEn": "Yemunamai"
+    },
+    {
+      "code": "20615",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "दुर्गा भगवती गाउँपालिका",
+      "localEn": "Durga Bhagwati"
+    },
+    {
+      "code": "20616",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "राजदेवी नगरपालिका",
+      "localEn": "Rajdevi"
+    },
+    {
+      "code": "20617",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "गौर नगरपालिका",
+      "localEn": "Gaur"
+    },
+    {
+      "code": "20618",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Rautahat",
+      "districtNe": "रौतहट",
+      "localNe": "ईशनाथ नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20701",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "निजगढ नगरपालिका",
+      "localEn": "Nijgadh"
+    },
+    {
+      "code": "20702",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "कोल्हवी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20703",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "जीतपुर सिमरा उपमहानगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20704",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "परवानीपुर गाउँपालिका",
+      "localEn": "Parwanipur"
+    },
+    {
+      "code": "20705",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "प्रसौनी गाउँपालिका",
+      "localEn": "Prasauni"
+    },
+    {
+      "code": "20706",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "विश्रामपुर गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20707",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "फेटा गाउँपालिका",
+      "localEn": "Pheta"
+    },
+    {
+      "code": "20708",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "कलैया उपमहानगरपालिका",
+      "localEn": "Kalaiya"
+    },
+    {
+      "code": "20709",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "करैयामाई गाउँपालिका",
+      "localEn": "Karaiyamai"
+    },
+    {
+      "code": "20710",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "बारागढी गाउँपालिका",
+      "localEn": "Baragadhi"
+    },
+    {
+      "code": "20711",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "आदर्श कोटवाल गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20712",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "सिम्रौनगढ नगरपालिका",
+      "localEn": "Simraungadh"
+    },
+    {
+      "code": "20713",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "पचरौता नगरपालिका",
+      "localEn": "Pacharauta"
+    },
+    {
+      "code": "20714",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "महागढीमाई नगरपालिका",
+      "localEn": "Mahagadhimai"
+    },
+    {
+      "code": "20715",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "देवताल गाउँपालिका",
+      "localEn": "Devtal"
+    },
+    {
+      "code": "20716",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Bara",
+      "districtNe": "बारा",
+      "localNe": "सुवर्ण गाउँपालिका",
+      "localEn": "Suwarna"
+    },
+    {
+      "code": "20801",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "ठोरी (सुवर्णपुर) गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20802",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "जिराभवानी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20803",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "जगरनाथपुर गाउँपालिका",
+      "localEn": "Jagarnathpur"
+    },
+    {
+      "code": "20804",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "पटेर्वा सुगौली गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20805",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "सखुवा प्रसौनी गाउँपालिका",
+      "localEn": "Sakhuwa Prasauni"
+    },
+    {
+      "code": "20806",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "पर्सागढी नगरपालिका",
+      "localEn": "Parsagadhi"
+    },
+    {
+      "code": "20807",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "बिरगन्ज महानगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20808",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "बहुदरमाई नगरपालिका",
+      "localEn": "Bahudaramai"
+    },
+    {
+      "code": "20809",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "पोखरिया नगरपालिका",
+      "localEn": "Pokhariya"
+    },
+    {
+      "code": "20810",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "कालिकामाई गाउँपालिका",
+      "localEn": "Kalikamai"
+    },
+    {
+      "code": "20811",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "धोबीनी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20812",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "छिपहरमाई गाउँपालिका",
+      "localEn": "Chhipaharmai"
+    },
+    {
+      "code": "20813",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "पकाहा मैनपुर गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "20814",
+      "province": "Madhesh",
+      "provinceNe": "मधेश",
+      "district": "Parsa",
+      "districtNe": "पर्सा",
+      "localNe": "बिन्दबासिनी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30101",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dolakha",
+      "districtNe": "दोलखा",
+      "localNe": "गौरिशंकर गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30102",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dolakha",
+      "districtNe": "दोलखा",
+      "localNe": "बिगु गाउँपालिका",
+      "localEn": "Bigu"
+    },
+    {
+      "code": "30103",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dolakha",
+      "districtNe": "दोलखा",
+      "localNe": "कालिन्चोक गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30104",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dolakha",
+      "districtNe": "दोलखा",
+      "localNe": "बैतेस्वर गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30105",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dolakha",
+      "districtNe": "दोलखा",
+      "localNe": "जिरी नगरपालिका",
+      "localEn": "Jiri"
+    },
+    {
+      "code": "30106",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dolakha",
+      "districtNe": "दोलखा",
+      "localNe": "तामाकोशी गाउँपालिका",
+      "localEn": "Tamakoshi"
+    },
+    {
+      "code": "30107",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dolakha",
+      "districtNe": "दोलखा",
+      "localNe": "मेलुङ्ग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30108",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dolakha",
+      "districtNe": "दोलखा",
+      "localNe": "शैलुङ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30109",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dolakha",
+      "districtNe": "दोलखा",
+      "localNe": "भिमेश्वर नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30201",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhupalchok",
+      "districtNe": "सिन्धुपाल्चोक",
+      "localNe": "भोटेकोशी गाउँपालिका",
+      "localEn": "Bhotekoshi"
+    },
+    {
+      "code": "30202",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhupalchok",
+      "districtNe": "सिन्धुपाल्चोक",
+      "localNe": "जुगल गाउँपालिका",
+      "localEn": "Jugal"
+    },
+    {
+      "code": "30203",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhupalchok",
+      "districtNe": "सिन्धुपाल्चोक",
+      "localNe": "पाँचपोखरी थाङपाल गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30204",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhupalchok",
+      "districtNe": "सिन्धुपाल्चोक",
+      "localNe": "हेलम्बु गाउँपालिका",
+      "localEn": "Helambu"
+    },
+    {
+      "code": "30205",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhupalchok",
+      "districtNe": "सिन्धुपाल्चोक",
+      "localNe": "मेलम्ची नगरपालिका",
+      "localEn": "Melamchi"
+    },
+    {
+      "code": "30206",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhupalchok",
+      "districtNe": "सिन्धुपाल्चोक",
+      "localNe": "ईन्द्रावती गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30207",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhupalchok",
+      "districtNe": "सिन्धुपाल्चोक",
+      "localNe": "चौतारा साँगाचोकगढी नगरपालिका",
+      "localEn": "Chautara SangachokGadhi"
+    },
+    {
+      "code": "30208",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhupalchok",
+      "districtNe": "सिन्धुपाल्चोक",
+      "localNe": "बलेफी गाउँपालिका",
+      "localEn": "Balefi"
+    },
+    {
+      "code": "30209",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhupalchok",
+      "districtNe": "सिन्धुपाल्चोक",
+      "localNe": "बाह्रबिसे नगरपालिका",
+      "localEn": "Barhabise"
+    },
+    {
+      "code": "30210",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhupalchok",
+      "districtNe": "सिन्धुपाल्चोक",
+      "localNe": "त्रिपुरासुन्दरी गाउँपालिका",
+      "localEn": "Tripurasundari"
+    },
+    {
+      "code": "30211",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhupalchok",
+      "districtNe": "सिन्धुपाल्चोक",
+      "localNe": "लिसंखु पाखर गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30212",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhupalchok",
+      "districtNe": "सिन्धुपाल्चोक",
+      "localNe": "सुनकोशी गाउँपालिका",
+      "localEn": "Sunkoshi"
+    },
+    {
+      "code": "30301",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Rasuwa",
+      "districtNe": "रसुवा",
+      "localNe": "गोसाईकुण्ड गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30302",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Rasuwa",
+      "districtNe": "रसुवा",
+      "localNe": "आमाछोदिङमो गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30303",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Rasuwa",
+      "districtNe": "रसुवा",
+      "localNe": "उत्तरगया गाउँपालिका",
+      "localEn": "Uttargaya"
+    },
+    {
+      "code": "30304",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Rasuwa",
+      "districtNe": "रसुवा",
+      "localNe": "कालिका गाउँपालिका",
+      "localEn": "Kalika"
+    },
+    {
+      "code": "30305",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Rasuwa",
+      "districtNe": "रसुवा",
+      "localNe": "नौकुण्ड गाउँपालिका",
+      "localEn": "Naukunda"
+    },
+    {
+      "code": "30401",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dhading",
+      "districtNe": "धादिङ",
+      "localNe": "रुबी भ्याली गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30402",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dhading",
+      "districtNe": "धादिङ",
+      "localNe": "खनियाबास गाउँपालिका",
+      "localEn": "Khaniyabash"
+    },
+    {
+      "code": "30403",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dhading",
+      "districtNe": "धादिङ",
+      "localNe": "गंङ्गा जमुना गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30404",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dhading",
+      "districtNe": "धादिङ",
+      "localNe": "त्रिपुरासुन्दरी गाउँपालिका",
+      "localEn": "Tripura Sundari"
+    },
+    {
+      "code": "30405",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dhading",
+      "districtNe": "धादिङ",
+      "localNe": "नेत्रावती डबजोङ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30406",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dhading",
+      "districtNe": "धादिङ",
+      "localNe": "नीलकण्ठ नगरपालिका",
+      "localEn": "Nilakantha"
+    },
+    {
+      "code": "30407",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dhading",
+      "districtNe": "धादिङ",
+      "localNe": "ज्वालामुखी गाउँपालिका",
+      "localEn": "Jwalamukhi"
+    },
+    {
+      "code": "30408",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dhading",
+      "districtNe": "धादिङ",
+      "localNe": "सिद्धलेक गाउँपालिका",
+      "localEn": "Siddhalek"
+    },
+    {
+      "code": "30409",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dhading",
+      "districtNe": "धादिङ",
+      "localNe": "बेनीघाट रोराङ्ग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30410",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dhading",
+      "districtNe": "धादिङ",
+      "localNe": "गजुरी गाउँपालिका",
+      "localEn": "Gajuri"
+    },
+    {
+      "code": "30411",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dhading",
+      "districtNe": "धादिङ",
+      "localNe": "गल्छी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30412",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dhading",
+      "districtNe": "धादिङ",
+      "localNe": "थाक्रे गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30413",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Dhading",
+      "districtNe": "धादिङ",
+      "localNe": "धुनीबेंशी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30501",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Nuwakot",
+      "districtNe": "नुवाकोट",
+      "localNe": "दुप्चेश्वर गाउँपालिका",
+      "localEn": "Dupcheshwar"
+    },
+    {
+      "code": "30502",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Nuwakot",
+      "districtNe": "नुवाकोट",
+      "localNe": "तादी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30503",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Nuwakot",
+      "districtNe": "नुवाकोट",
+      "localNe": "सुर्यगढी गाउँपालिका",
+      "localEn": "Suryagadhi"
+    },
+    {
+      "code": "30504",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Nuwakot",
+      "districtNe": "नुवाकोट",
+      "localNe": "बिदुर नगरपालिका",
+      "localEn": "Bidur"
+    },
+    {
+      "code": "30505",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Nuwakot",
+      "districtNe": "नुवाकोट",
+      "localNe": "किस्पाङ्ग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30506",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Nuwakot",
+      "districtNe": "नुवाकोट",
+      "localNe": "म्यगङ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30507",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Nuwakot",
+      "districtNe": "नुवाकोट",
+      "localNe": "तारकेश्वर गाउँपालिका",
+      "localEn": "Tarkeshwar"
+    },
+    {
+      "code": "30508",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Nuwakot",
+      "districtNe": "नुवाकोट",
+      "localNe": "बेलकोटगढी नगरपालिका",
+      "localEn": "Belkotgadhi"
+    },
+    {
+      "code": "30509",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Nuwakot",
+      "districtNe": "नुवाकोट",
+      "localNe": "लिखु गाउँपालिका",
+      "localEn": "Likhu"
+    },
+    {
+      "code": "30510",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Nuwakot",
+      "districtNe": "नुवाकोट",
+      "localNe": "पन्चकन्या गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30511",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Nuwakot",
+      "districtNe": "नुवाकोट",
+      "localNe": "शिवपुरी गाउँपालिका",
+      "localEn": "Shivapuri"
+    },
+    {
+      "code": "30512",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Nuwakot",
+      "districtNe": "नुवाकोट",
+      "localNe": "ककनी गाउँपालिका",
+      "localEn": "Kakani"
+    },
+    {
+      "code": "30601",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kathmandu",
+      "districtNe": "काठमाडौँ",
+      "localNe": "शंङ्खरापुर नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30602",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kathmandu",
+      "districtNe": "काठमाडौँ",
+      "localNe": "कागेश्वरी मनहरा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30603",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kathmandu",
+      "districtNe": "काठमाडौँ",
+      "localNe": "गोकर्णेश्वर नगरपालिका",
+      "localEn": "Gokarneshwor"
+    },
+    {
+      "code": "30604",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kathmandu",
+      "districtNe": "काठमाडौँ",
+      "localNe": "बुढानिलकण्ठ नगरपालिका",
+      "localEn": "Budhanilakantha"
+    },
+    {
+      "code": "30605",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kathmandu",
+      "districtNe": "काठमाडौँ",
+      "localNe": "टोखा नगरपालिका",
+      "localEn": "Tokha"
+    },
+    {
+      "code": "30606",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kathmandu",
+      "districtNe": "काठमाडौँ",
+      "localNe": "तारकेश्वर नगरपालिका",
+      "localEn": "Tarakeshwor"
+    },
+    {
+      "code": "30607",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kathmandu",
+      "districtNe": "काठमाडौँ",
+      "localNe": "नागार्जुन नगरपालिका",
+      "localEn": "Nagarjun"
+    },
+    {
+      "code": "30608",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kathmandu",
+      "districtNe": "काठमाडौँ",
+      "localNe": "काठमाण्डौ महानगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30609",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kathmandu",
+      "districtNe": "काठमाडौँ",
+      "localNe": "किर्तिपुर नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30610",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kathmandu",
+      "districtNe": "काठमाडौँ",
+      "localNe": "चन्द्रागिरी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30611",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kathmandu",
+      "districtNe": "काठमाडौँ",
+      "localNe": "दक्षिणकाली नगरपालिका",
+      "localEn": "Dakshinkali"
+    },
+    {
+      "code": "30701",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Bhaktapur",
+      "districtNe": "भक्तपुर",
+      "localNe": "चाँगुनारायण नगरपालिका",
+      "localEn": "Changunarayan"
+    },
+    {
+      "code": "30702",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Bhaktapur",
+      "districtNe": "भक्तपुर",
+      "localNe": "भक्तपुर नगरपालिका",
+      "localEn": "Bhaktapur"
+    },
+    {
+      "code": "30703",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Bhaktapur",
+      "districtNe": "भक्तपुर",
+      "localNe": "मध्यपुर थिमी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30704",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Bhaktapur",
+      "districtNe": "भक्तपुर",
+      "localNe": "सूर्यविनायक नगरपालिका",
+      "localEn": "Suryabinayak"
+    },
+    {
+      "code": "30801",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Lalitpur",
+      "districtNe": "ललितपुर",
+      "localNe": "महालक्ष्मी नगरपालिका",
+      "localEn": "Mahalaxmi"
+    },
+    {
+      "code": "30802",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Lalitpur",
+      "districtNe": "ललितपुर",
+      "localNe": "ललितपुर महानगरपालिका",
+      "localEn": "Lalitpur"
+    },
+    {
+      "code": "30803",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Lalitpur",
+      "districtNe": "ललितपुर",
+      "localNe": "गोदावरी नगरपालिका",
+      "localEn": "Godawari"
+    },
+    {
+      "code": "30804",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Lalitpur",
+      "districtNe": "ललितपुर",
+      "localNe": "कोन्ज्योसोम गाउँपालिका",
+      "localEn": "Konjyosom"
+    },
+    {
+      "code": "30805",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Lalitpur",
+      "districtNe": "ललितपुर",
+      "localNe": "महाङ्काल गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30806",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Lalitpur",
+      "districtNe": "ललितपुर",
+      "localNe": "बाग्मती गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30901",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kavrepalanchok",
+      "districtNe": "काभ्रेपलाञ्चोक",
+      "localNe": "चौरीदेउराली गाउँपालिका",
+      "localEn": "Chaurideurali"
+    },
+    {
+      "code": "30902",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kavrepalanchok",
+      "districtNe": "काभ्रेपलाञ्चोक",
+      "localNe": "भुम्लु गाउँपालिका",
+      "localEn": "Bhumlu"
+    },
+    {
+      "code": "30903",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kavrepalanchok",
+      "districtNe": "काभ्रेपलाञ्चोक",
+      "localNe": "मण्डन देउपुर नगरपालिका",
+      "localEn": "Mandandeupur"
+    },
+    {
+      "code": "30904",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kavrepalanchok",
+      "districtNe": "काभ्रेपलाञ्चोक",
+      "localNe": "बनेपा नगरपालिका",
+      "localEn": "Banepa"
+    },
+    {
+      "code": "30905",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kavrepalanchok",
+      "districtNe": "काभ्रेपलाञ्चोक",
+      "localNe": "धुलिखेल नगरपालिका",
+      "localEn": "Dhulikhel"
+    },
+    {
+      "code": "30906",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kavrepalanchok",
+      "districtNe": "काभ्रेपलाञ्चोक",
+      "localNe": "पाँचखाल नगरपालिका",
+      "localEn": "Panchkhal"
+    },
+    {
+      "code": "30907",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kavrepalanchok",
+      "districtNe": "काभ्रेपलाञ्चोक",
+      "localNe": "तेमाल गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "30908",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kavrepalanchok",
+      "districtNe": "काभ्रेपलाञ्चोक",
+      "localNe": "नमोबुद्ध नगरपालिका",
+      "localEn": "Namobuddha"
+    },
+    {
+      "code": "30909",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kavrepalanchok",
+      "districtNe": "काभ्रेपलाञ्चोक",
+      "localNe": "पनौती नगरपालिका",
+      "localEn": "Panauti"
+    },
+    {
+      "code": "30910",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kavrepalanchok",
+      "districtNe": "काभ्रेपलाञ्चोक",
+      "localNe": "बेथानचोक गाउँपालिका",
+      "localEn": "Bethanchowk"
+    },
+    {
+      "code": "30911",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kavrepalanchok",
+      "districtNe": "काभ्रेपलाञ्चोक",
+      "localNe": "रोशी गाउँपालिका",
+      "localEn": "Roshi"
+    },
+    {
+      "code": "30912",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kavrepalanchok",
+      "districtNe": "काभ्रेपलाञ्चोक",
+      "localNe": "महाभारत गाउँपालिका",
+      "localEn": "Mahabharat"
+    },
+    {
+      "code": "30913",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Kavrepalanchok",
+      "districtNe": "काभ्रेपलाञ्चोक",
+      "localNe": "खानीखोला गाउँपालिका",
+      "localEn": "Khanikhola"
+    },
+    {
+      "code": "31001",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Ramechhap",
+      "districtNe": "रामेछाप",
+      "localNe": "उमाकुण्ड गाउँपालिका",
+      "localEn": "Umakunda"
+    },
+    {
+      "code": "31002",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Ramechhap",
+      "districtNe": "रामेछाप",
+      "localNe": "गोकुलगङ्गा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "31003",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Ramechhap",
+      "districtNe": "रामेछाप",
+      "localNe": "लिखु तामाकोसी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "31004",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Ramechhap",
+      "districtNe": "रामेछाप",
+      "localNe": "रामेछाप नगरपालिका",
+      "localEn": "Ramechhap"
+    },
+    {
+      "code": "31005",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Ramechhap",
+      "districtNe": "रामेछाप",
+      "localNe": "मन्थली नगरपालिका",
+      "localEn": "Manthali"
+    },
+    {
+      "code": "31006",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Ramechhap",
+      "districtNe": "रामेछाप",
+      "localNe": "खाँडादेवी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "31007",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Ramechhap",
+      "districtNe": "रामेछाप",
+      "localNe": "दोरम्बा गाउँपालिका",
+      "localEn": "Doramba"
+    },
+    {
+      "code": "31008",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Ramechhap",
+      "districtNe": "रामेछाप",
+      "localNe": "सुनापती गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "31101",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhuli",
+      "districtNe": "सिन्धुली",
+      "localNe": "दुधौली नगरपालिका",
+      "localEn": "Dudhouli"
+    },
+    {
+      "code": "31102",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhuli",
+      "districtNe": "सिन्धुली",
+      "localNe": "फिक्कल गाउँपालिका",
+      "localEn": "Phikkal"
+    },
+    {
+      "code": "31103",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhuli",
+      "districtNe": "सिन्धुली",
+      "localNe": "तीनपाटन गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "31104",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhuli",
+      "districtNe": "सिन्धुली",
+      "localNe": "गोलन्जोर गाउँपालिका",
+      "localEn": "Golanjor"
+    },
+    {
+      "code": "31105",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhuli",
+      "districtNe": "सिन्धुली",
+      "localNe": "कमलामाई नगरपालिका",
+      "localEn": "Kamalamai"
+    },
+    {
+      "code": "31106",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhuli",
+      "districtNe": "सिन्धुली",
+      "localNe": "सुनकोशी गाउँपालिका",
+      "localEn": "Sunkoshi"
+    },
+    {
+      "code": "31107",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhuli",
+      "districtNe": "सिन्धुली",
+      "localNe": "ध्याङलेख गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "31108",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhuli",
+      "districtNe": "सिन्धुली",
+      "localNe": "मरिण गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "31109",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Sindhuli",
+      "districtNe": "सिन्धुली",
+      "localNe": "हरिहरपुरगढी गाउँपालिका",
+      "localEn": "Hariharpurgadhi"
+    },
+    {
+      "code": "31201",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Makwanpur",
+      "districtNe": "मकवानपुर",
+      "localNe": "ईन्द्रसरोवर गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "31202",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Makwanpur",
+      "districtNe": "मकवानपुर",
+      "localNe": "थाहा नगरपालिका",
+      "localEn": "Thaha"
+    },
+    {
+      "code": "31203",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Makwanpur",
+      "districtNe": "मकवानपुर",
+      "localNe": "कैलाश गाउँपालिका",
+      "localEn": "Kailash"
+    },
+    {
+      "code": "31204",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Makwanpur",
+      "districtNe": "मकवानपुर",
+      "localNe": "राक्सिराङ्ग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "31205",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Makwanpur",
+      "districtNe": "मकवानपुर",
+      "localNe": "मनहरी गाउँपालिका",
+      "localEn": "Manahari"
+    },
+    {
+      "code": "31206",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Makwanpur",
+      "districtNe": "मकवानपुर",
+      "localNe": "हेटौडा उपमहानगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "31207",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Makwanpur",
+      "districtNe": "मकवानपुर",
+      "localNe": "भिमफेदी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "31208",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Makwanpur",
+      "districtNe": "मकवानपुर",
+      "localNe": "मकवानपुरगढी गाउँपालिका",
+      "localEn": "Makawanpurgadhi"
+    },
+    {
+      "code": "31209",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Makwanpur",
+      "districtNe": "मकवानपुर",
+      "localNe": "बकैया गाउँपालिका",
+      "localEn": "Bakaiya"
+    },
+    {
+      "code": "31210",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Makwanpur",
+      "districtNe": "मकवानपुर",
+      "localNe": "बाग्मती गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "31301",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Chitwan",
+      "districtNe": "चितवन",
+      "localNe": "राप्ती नगरपालिका",
+      "localEn": "Rapti"
+    },
+    {
+      "code": "31302",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Chitwan",
+      "districtNe": "चितवन",
+      "localNe": "कालिका नगरपालिका",
+      "localEn": "Kalika"
+    },
+    {
+      "code": "31303",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Chitwan",
+      "districtNe": "चितवन",
+      "localNe": "इच्छाकामना गाउँपालिका",
+      "localEn": "Ichchhyakamana"
+    },
+    {
+      "code": "31304",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Chitwan",
+      "districtNe": "चितवन",
+      "localNe": "भरतपुर महानगरपालिका",
+      "localEn": "Bharatpur"
+    },
+    {
+      "code": "31305",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Chitwan",
+      "districtNe": "चितवन",
+      "localNe": "रत्ननगर नगरपालिका",
+      "localEn": "Ratnanagar"
+    },
+    {
+      "code": "31306",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Chitwan",
+      "districtNe": "चितवन",
+      "localNe": "खैरहनी नगरपालिका",
+      "localEn": "Khairahani"
+    },
+    {
+      "code": "31307",
+      "province": "Bagmati",
+      "provinceNe": "बागमती",
+      "district": "Chitwan",
+      "districtNe": "चितवन",
+      "localNe": "माडी नगरपालिका",
+      "localEn": "Madi"
+    },
+    {
+      "code": "40101",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Gorkha",
+      "districtNe": "गोरखा",
+      "localNe": "चुमनुब्री गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40102",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Gorkha",
+      "districtNe": "गोरखा",
+      "localNe": "अजिरकोट गाउँपालिका",
+      "localEn": "Ajirkot"
+    },
+    {
+      "code": "40103",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Gorkha",
+      "districtNe": "गोरखा",
+      "localNe": "बारपाक सुलिकोट गाउँपालिका",
+      "localEn": "Barpak Sulikot"
+    },
+    {
+      "code": "40104",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Gorkha",
+      "districtNe": "गोरखा",
+      "localNe": "धार्चे गाउँपालिका",
+      "localEn": "Dharche"
+    },
+    {
+      "code": "40105",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Gorkha",
+      "districtNe": "गोरखा",
+      "localNe": "आरुघाट गाउँपालिका",
+      "localEn": "Aarughat"
+    },
+    {
+      "code": "40106",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Gorkha",
+      "districtNe": "गोरखा",
+      "localNe": "भिमसेनथापा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40107",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Gorkha",
+      "districtNe": "गोरखा",
+      "localNe": "सिरानचोक गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40108",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Gorkha",
+      "districtNe": "गोरखा",
+      "localNe": "पालुङ्गटार नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40109",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Gorkha",
+      "districtNe": "गोरखा",
+      "localNe": "गोरखा नगरपालिका",
+      "localEn": "Gorkha"
+    },
+    {
+      "code": "40110",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Gorkha",
+      "districtNe": "गोरखा",
+      "localNe": "शहीद लखन गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40111",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Gorkha",
+      "districtNe": "गोरखा",
+      "localNe": "गण्डकी गाउँपालिका",
+      "localEn": "Gandaki"
+    },
+    {
+      "code": "40201",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Manang",
+      "districtNe": "मनाङ",
+      "localNe": "नार्पा भूमि गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40202",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Manang",
+      "districtNe": "मनाङ",
+      "localNe": "मनाङ ङिस्याङ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40203",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Manang",
+      "districtNe": "मनाङ",
+      "localNe": "चामे गाउँपालिका",
+      "localEn": "Chame"
+    },
+    {
+      "code": "40204",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Manang",
+      "districtNe": "मनाङ",
+      "localNe": "नासों गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40301",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Mustang",
+      "districtNe": "मुस्ताङ",
+      "localNe": "लो घेकर दामोदरकुण्ड गाउँपालिका",
+      "localEn": "Lo-Ghekar Damodarkunda"
+    },
+    {
+      "code": "40302",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Mustang",
+      "districtNe": "मुस्ताङ",
+      "localNe": "घरपझोङ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40303",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Mustang",
+      "districtNe": "मुस्ताङ",
+      "localNe": "वारागुङ मुक्तिक्षेत्र गाउँपालिका",
+      "localEn": "Waragung Muktikhsetra"
+    },
+    {
+      "code": "40304",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Mustang",
+      "districtNe": "मुस्ताङ",
+      "localNe": "लोमन्थाङ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40305",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Mustang",
+      "districtNe": "मुस्ताङ",
+      "localNe": "थासाङ गाउँपालिका",
+      "localEn": "Thasang"
+    },
+    {
+      "code": "40401",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Myagdi",
+      "districtNe": "म्याग्दी",
+      "localNe": "अन्नपूर्ण गाउँपालिका",
+      "localEn": "Annapurna"
+    },
+    {
+      "code": "40402",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Myagdi",
+      "districtNe": "म्याग्दी",
+      "localNe": "रघुगंगा गाउँपालिका",
+      "localEn": "Raghuganga"
+    },
+    {
+      "code": "40403",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Myagdi",
+      "districtNe": "म्याग्दी",
+      "localNe": "धवलागिरी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40404",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Myagdi",
+      "districtNe": "म्याग्दी",
+      "localNe": "मालिका गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40405",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Myagdi",
+      "districtNe": "म्याग्दी",
+      "localNe": "मंगला गाउँपालिका",
+      "localEn": "Mangala"
+    },
+    {
+      "code": "40406",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Myagdi",
+      "districtNe": "म्याग्दी",
+      "localNe": "बेनी नगरपालिका",
+      "localEn": "Beni"
+    },
+    {
+      "code": "40501",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Kaski",
+      "districtNe": "कास्की",
+      "localNe": "मादी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40502",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Kaski",
+      "districtNe": "कास्की",
+      "localNe": "माछापुच्छ्रे गाउँपालिका",
+      "localEn": "Machhapuchchhre"
+    },
+    {
+      "code": "40503",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Kaski",
+      "districtNe": "कास्की",
+      "localNe": "अन्नपूर्ण गाउँपालिका",
+      "localEn": "Annapurna"
+    },
+    {
+      "code": "40504",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Kaski",
+      "districtNe": "कास्की",
+      "localNe": "पोखरा महानगरपालिका",
+      "localEn": "Pokhara"
+    },
+    {
+      "code": "40505",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Kaski",
+      "districtNe": "कास्की",
+      "localNe": "रूपा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40601",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Lamjung",
+      "districtNe": "लमजुङ",
+      "localNe": "दोर्दी गाउँपालिका",
+      "localEn": "Dordi"
+    },
+    {
+      "code": "40602",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Lamjung",
+      "districtNe": "लमजुङ",
+      "localNe": "मस्र्याङ्गदी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40603",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Lamjung",
+      "districtNe": "लमजुङ",
+      "localNe": "क्ब्होलासोथार गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40604",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Lamjung",
+      "districtNe": "लमजुङ",
+      "localNe": "मध्यनेपाल नगरपालिका",
+      "localEn": "MadhyaNepal"
+    },
+    {
+      "code": "40605",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Lamjung",
+      "districtNe": "लमजुङ",
+      "localNe": "बेंसीशहर नगरापालिका",
+      "localEn": null
+    },
+    {
+      "code": "40606",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Lamjung",
+      "districtNe": "लमजुङ",
+      "localNe": "सुन्दरबजार नगरपालिका",
+      "localEn": "Sundarbazar"
+    },
+    {
+      "code": "40607",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Lamjung",
+      "districtNe": "लमजुङ",
+      "localNe": "राईनास नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40608",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Lamjung",
+      "districtNe": "लमजुङ",
+      "localNe": "दुधपोखरी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40701",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Tanahu",
+      "districtNe": "तनहुँ",
+      "localNe": "भानु नगरपालिका",
+      "localEn": "Bhanu"
+    },
+    {
+      "code": "40702",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Tanahu",
+      "districtNe": "तनहुँ",
+      "localNe": "ब्यास नगरपालिका",
+      "localEn": "Byas"
+    },
+    {
+      "code": "40703",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Tanahu",
+      "districtNe": "तनहुँ",
+      "localNe": "म्याग्दे गाउँपालिका",
+      "localEn": "Myagde"
+    },
+    {
+      "code": "40704",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Tanahu",
+      "districtNe": "तनहुँ",
+      "localNe": "शुक्लागण्डकी नगरपालिका",
+      "localEn": "Shuklagandaki"
+    },
+    {
+      "code": "40705",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Tanahu",
+      "districtNe": "तनहुँ",
+      "localNe": "भिमाद नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40706",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Tanahu",
+      "districtNe": "तनहुँ",
+      "localNe": "घिरिङ्ग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40707",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Tanahu",
+      "districtNe": "तनहुँ",
+      "localNe": "ऋषिङ्ग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40708",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Tanahu",
+      "districtNe": "तनहुँ",
+      "localNe": "देवघाट गाउँपालिका",
+      "localEn": "Devghat"
+    },
+    {
+      "code": "40709",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Tanahu",
+      "districtNe": "तनहुँ",
+      "localNe": "बन्दिपुर गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40710",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Tanahu",
+      "districtNe": "तनहुँ",
+      "localNe": "आँबुखैरेनी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40801",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Nawalparasi East",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "localNe": "गैडाकोट नगरपालिका",
+      "localEn": "Gaidakot"
+    },
+    {
+      "code": "40802",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Nawalparasi East",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "localNe": "बुलिङ्गटार गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40803",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Nawalparasi East",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "localNe": "बौदीकाली गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40804",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Nawalparasi East",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "localNe": "हुप्सेकोट गाउँपालिका",
+      "localEn": "Hupsekot"
+    },
+    {
+      "code": "40805",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Nawalparasi East",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "localNe": "देवचुली नगरपालिका",
+      "localEn": "Devchuli"
+    },
+    {
+      "code": "40806",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Nawalparasi East",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "localNe": "कावासोती नगरपालिका",
+      "localEn": "Kawasoti"
+    },
+    {
+      "code": "40807",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Nawalparasi East",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "localNe": "मध्यबिन्दु नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40808",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Nawalparasi East",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+      "localNe": "बिनयी त्रिवेणी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40901",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Syangja",
+      "districtNe": "स्याङजा",
+      "localNe": "पुतलीबजार नगरपालिका",
+      "localEn": "Putalibazar"
+    },
+    {
+      "code": "40902",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Syangja",
+      "districtNe": "स्याङजा",
+      "localNe": "फेदीखोला गाउँपालिका",
+      "localEn": "Phedikhola"
+    },
+    {
+      "code": "40903",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Syangja",
+      "districtNe": "स्याङजा",
+      "localNe": "आँधिखोला गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40904",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Syangja",
+      "districtNe": "स्याङजा",
+      "localNe": "अर्जुनचौपारी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40905",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Syangja",
+      "districtNe": "स्याङजा",
+      "localNe": "भीरकोट नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40906",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Syangja",
+      "districtNe": "स्याङजा",
+      "localNe": "बिरुवा गाउँपालिका",
+      "localEn": "Biruwa"
+    },
+    {
+      "code": "40907",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Syangja",
+      "districtNe": "स्याङजा",
+      "localNe": "हरिनास गाउँपालिका",
+      "localEn": "Harinas"
+    },
+    {
+      "code": "40908",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Syangja",
+      "districtNe": "स्याङजा",
+      "localNe": "चापाकोट नगरपालिका",
+      "localEn": "Chapakot"
+    },
+    {
+      "code": "40909",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Syangja",
+      "districtNe": "स्याङजा",
+      "localNe": "वालिङ्ग नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "40910",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Syangja",
+      "districtNe": "स्याङजा",
+      "localNe": "गल्याङ नगरपालिका",
+      "localEn": "Galyang"
+    },
+    {
+      "code": "40911",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Syangja",
+      "districtNe": "स्याङजा",
+      "localNe": "कालीगण्डकी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "41001",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Parbat",
+      "districtNe": "पर्वत",
+      "localNe": "मोदी गाउँपालिका",
+      "localEn": "Modi"
+    },
+    {
+      "code": "41002",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Parbat",
+      "districtNe": "पर्वत",
+      "localNe": "जलजला गाउँपालिका",
+      "localEn": "Jaljala"
+    },
+    {
+      "code": "41003",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Parbat",
+      "districtNe": "पर्वत",
+      "localNe": "कुश्मा नगरपालिका",
+      "localEn": "Kushma"
+    },
+    {
+      "code": "41004",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Parbat",
+      "districtNe": "पर्वत",
+      "localNe": "फलेबास नगरपालिका",
+      "localEn": "Phalebas"
+    },
+    {
+      "code": "41005",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Parbat",
+      "districtNe": "पर्वत",
+      "localNe": "महाशिला गाउँपालिका",
+      "localEn": "Mahashila"
+    },
+    {
+      "code": "41006",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Parbat",
+      "districtNe": "पर्वत",
+      "localNe": "बिहादी गाउँपालिका",
+      "localEn": "Bihadi"
+    },
+    {
+      "code": "41007",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Parbat",
+      "districtNe": "पर्वत",
+      "localNe": "पैयुं गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "41101",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Baglung",
+      "districtNe": "बागलुङ",
+      "localNe": "बाग्लुङ्ग नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "41102",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Baglung",
+      "districtNe": "बागलुङ",
+      "localNe": "काठेखोला गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "41103",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Baglung",
+      "districtNe": "बागलुङ",
+      "localNe": "ताराखोला गाउँपालिका",
+      "localEn": "Tara Khola"
+    },
+    {
+      "code": "41104",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Baglung",
+      "districtNe": "बागलुङ",
+      "localNe": "तमानखोला गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "41105",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Baglung",
+      "districtNe": "बागलुङ",
+      "localNe": "ढोरपाटन नगरपालिका",
+      "localEn": "Dhorpatan"
+    },
+    {
+      "code": "41106",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Baglung",
+      "districtNe": "बागलुङ",
+      "localNe": "निसीखोला गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "41107",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Baglung",
+      "districtNe": "बागलुङ",
+      "localNe": "बडिगाड गाउँपालिका",
+      "localEn": "Badigad"
+    },
+    {
+      "code": "41108",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Baglung",
+      "districtNe": "बागलुङ",
+      "localNe": "गल्कोट नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "41109",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Baglung",
+      "districtNe": "बागलुङ",
+      "localNe": "बरेङ गाउँपालिका",
+      "localEn": "Bareng"
+    },
+    {
+      "code": "41110",
+      "province": "Gandaki",
+      "provinceNe": "गण्डकी",
+      "district": "Baglung",
+      "districtNe": "बागलुङ",
+      "localNe": "जैमिनी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50101",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rukum East",
+      "districtNe": "रुकुम (पूर्वी भाग)",
+      "localNe": "पुथा उत्तरगंगा गाउँपालिका",
+      "localEn": "Putha Uttarganga"
+    },
+    {
+      "code": "50102",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rukum East",
+      "districtNe": "रुकुम (पूर्वी भाग)",
+      "localNe": "सिस्ने गाउँपालिका",
+      "localEn": "Sisne"
+    },
+    {
+      "code": "50103",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rukum East",
+      "districtNe": "रुकुम (पूर्वी भाग)",
+      "localNe": "भूमे गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50201",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rolpa",
+      "districtNe": "रोल्पा",
+      "localNe": "सुनछहरी गाउँपालिका",
+      "localEn": "Sunchhahari"
+    },
+    {
+      "code": "50202",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rolpa",
+      "districtNe": "रोल्पा",
+      "localNe": "थबाङ्ग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50203",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rolpa",
+      "districtNe": "रोल्पा",
+      "localNe": "परिवर्तन गाउँपालिका",
+      "localEn": "Pariwartan"
+    },
+    {
+      "code": "50204",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rolpa",
+      "districtNe": "रोल्पा",
+      "localNe": "ग‌गादेव गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50205",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rolpa",
+      "districtNe": "रोल्पा",
+      "localNe": "माडी गाउँपालिका",
+      "localEn": "Madi"
+    },
+    {
+      "code": "50206",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rolpa",
+      "districtNe": "रोल्पा",
+      "localNe": "त्रिवेणी गाउँपालिका",
+      "localEn": "Tribeni"
+    },
+    {
+      "code": "50207",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rolpa",
+      "districtNe": "रोल्पा",
+      "localNe": "रोल्पा नगरपालिका",
+      "localEn": "Rolpa"
+    },
+    {
+      "code": "50208",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rolpa",
+      "districtNe": "रोल्पा",
+      "localNe": "रुन्टीगढी गाउँपालिका",
+      "localEn": "Runtigadi"
+    },
+    {
+      "code": "50209",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rolpa",
+      "districtNe": "रोल्पा",
+      "localNe": "सुनिल स्मृति गाउँपालिका",
+      "localEn": "Sunil Smriti"
+    },
+    {
+      "code": "50210",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rolpa",
+      "districtNe": "रोल्पा",
+      "localNe": "लुङ्ग्री गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50301",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Pyuthan",
+      "districtNe": "प्यूठान",
+      "localNe": "गौमुखी गाउँपालिका",
+      "localEn": "Gaumukhi"
+    },
+    {
+      "code": "50302",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Pyuthan",
+      "districtNe": "प्यूठान",
+      "localNe": "नौबहिनी गाउँपालिका",
+      "localEn": "Naubahini"
+    },
+    {
+      "code": "50303",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Pyuthan",
+      "districtNe": "प्यूठान",
+      "localNe": "झिमरुक गाउँपालिका",
+      "localEn": "Jhimruk"
+    },
+    {
+      "code": "50304",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Pyuthan",
+      "districtNe": "प्यूठान",
+      "localNe": "प्यूठान नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50305",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Pyuthan",
+      "districtNe": "प्यूठान",
+      "localNe": "स्वर्गद्धारी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50306",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Pyuthan",
+      "districtNe": "प्यूठान",
+      "localNe": "माण्डवी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50307",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Pyuthan",
+      "districtNe": "प्यूठान",
+      "localNe": "मल्लरानी गाउँपालिका",
+      "localEn": "Mallarani"
+    },
+    {
+      "code": "50308",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Pyuthan",
+      "districtNe": "प्यूठान",
+      "localNe": "ऐरावती गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50309",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Pyuthan",
+      "districtNe": "प्यूठान",
+      "localNe": "सरुमारानी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50401",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Gulmi",
+      "districtNe": "गुल्मी",
+      "localNe": "कालिगण्डकी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50402",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Gulmi",
+      "districtNe": "गुल्मी",
+      "localNe": "सत्यवती गाउँपालिका",
+      "localEn": "Satyawati"
+    },
+    {
+      "code": "50403",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Gulmi",
+      "districtNe": "गुल्मी",
+      "localNe": "चन्द्रकोट गाउँपालिका",
+      "localEn": "Chandrakot"
+    },
+    {
+      "code": "50404",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Gulmi",
+      "districtNe": "गुल्मी",
+      "localNe": "मुसिकोट नगरपालिका",
+      "localEn": "Musikot"
+    },
+    {
+      "code": "50405",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Gulmi",
+      "districtNe": "गुल्मी",
+      "localNe": "ईस्मा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50406",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Gulmi",
+      "districtNe": "गुल्मी",
+      "localNe": "मालिका गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50407",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Gulmi",
+      "districtNe": "गुल्मी",
+      "localNe": "मदाने गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50408",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Gulmi",
+      "districtNe": "गुल्मी",
+      "localNe": "धुर्कोट गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50409",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Gulmi",
+      "districtNe": "गुल्मी",
+      "localNe": "रेसुङ्गा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50410",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Gulmi",
+      "districtNe": "गुल्मी",
+      "localNe": "गुल्मी दरबार गाउँपालिका",
+      "localEn": "Gulmidarbar"
+    },
+    {
+      "code": "50411",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Gulmi",
+      "districtNe": "गुल्मी",
+      "localNe": "छत्रकोट गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50412",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Gulmi",
+      "districtNe": "गुल्मी",
+      "localNe": "रूरू क्षेत्र गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50501",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Arghakhanchi",
+      "districtNe": "अर्घाखाँची",
+      "localNe": "छत्रदेव गाउँपालिका",
+      "localEn": "Chhatradev"
+    },
+    {
+      "code": "50502",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Arghakhanchi",
+      "districtNe": "अर्घाखाँची",
+      "localNe": "मालारानी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50503",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Arghakhanchi",
+      "districtNe": "अर्घाखाँची",
+      "localNe": "भुमिकास्थान नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50504",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Arghakhanchi",
+      "districtNe": "अर्घाखाँची",
+      "localNe": "सन्धिखर्क नगरपालिका",
+      "localEn": "Sandhikharka"
+    },
+    {
+      "code": "50505",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Arghakhanchi",
+      "districtNe": "अर्घाखाँची",
+      "localNe": "पाणिनी गाउँपालिका",
+      "localEn": "Panini"
+    },
+    {
+      "code": "50506",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Arghakhanchi",
+      "districtNe": "अर्घाखाँची",
+      "localNe": "शितगंगा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50601",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Palpa",
+      "districtNe": "पाल्पा",
+      "localNe": "रामपुर नगरपालिका",
+      "localEn": "Rampur"
+    },
+    {
+      "code": "50602",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Palpa",
+      "districtNe": "पाल्पा",
+      "localNe": "पुर्वखोला गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50603",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Palpa",
+      "districtNe": "पाल्पा",
+      "localNe": "रम्भा गाउँपालिका",
+      "localEn": "Rambha"
+    },
+    {
+      "code": "50604",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Palpa",
+      "districtNe": "पाल्पा",
+      "localNe": "बगनासकाली गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50605",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Palpa",
+      "districtNe": "पाल्पा",
+      "localNe": "तानसेन नगरपालिका",
+      "localEn": "Tansen"
+    },
+    {
+      "code": "50606",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Palpa",
+      "districtNe": "पाल्पा",
+      "localNe": "रिब्दीकोट गाउँपालिका",
+      "localEn": "Ribdikot"
+    },
+    {
+      "code": "50607",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Palpa",
+      "districtNe": "पाल्पा",
+      "localNe": "रैनादेवी छहरा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50608",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Palpa",
+      "districtNe": "पाल्पा",
+      "localNe": "तिनाउ गाउँपालिका",
+      "localEn": "Tinau"
+    },
+    {
+      "code": "50609",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Palpa",
+      "districtNe": "पाल्पा",
+      "localNe": "माथागढी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50610",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Palpa",
+      "districtNe": "पाल्पा",
+      "localNe": "निस्दी गाउँपालिका",
+      "localEn": "Nisdi"
+    },
+    {
+      "code": "50701",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Nawalparasi West",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "localNe": "बर्दघाट नगरपालिका",
+      "localEn": "Bardaghat"
+    },
+    {
+      "code": "50702",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Nawalparasi West",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "localNe": "सुनवल नगरपालिका",
+      "localEn": "Sunwal"
+    },
+    {
+      "code": "50703",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Nawalparasi West",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "localNe": "रामग्राम नगरपालिका",
+      "localEn": "Ramgram"
+    },
+    {
+      "code": "50704",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Nawalparasi West",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "localNe": "पाल्हीनन्दन गाउँपालिका",
+      "localEn": "Palhi Nandan"
+    },
+    {
+      "code": "50705",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Nawalparasi West",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "localNe": "सरावल गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50706",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Nawalparasi West",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "localNe": "प्रतापपुर गाउँपालिका",
+      "localEn": "Pratappur"
+    },
+    {
+      "code": "50707",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Nawalparasi West",
+      "districtNe": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+      "localNe": "सुस्ता गाउँपालिका",
+      "localEn": "Susta"
+    },
+    {
+      "code": "50801",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "देबदह नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50802",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "बुटवल उपमहानगरपालिका",
+      "localEn": "Butwal"
+    },
+    {
+      "code": "50803",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "सैनामैना नगरपालिका",
+      "localEn": "Sainamaina"
+    },
+    {
+      "code": "50804",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "कन्चन गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50805",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "गैडहवा गाउँपालिका",
+      "localEn": "Gaidahawa"
+    },
+    {
+      "code": "50806",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "सुद्धोधन गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50807",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "सियारी गाउँपालिका",
+      "localEn": "Siyari"
+    },
+    {
+      "code": "50808",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "तिलोत्तमा नगरापालिका",
+      "localEn": null
+    },
+    {
+      "code": "50809",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "ओमसतिया गाउँपालिका",
+      "localEn": "Omsatiya"
+    },
+    {
+      "code": "50810",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "रोहिणी गाउँपालिका",
+      "localEn": "Rohini"
+    },
+    {
+      "code": "50811",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "सिद्धार्थनगर नगरपालिका",
+      "localEn": "Siddharthanagar"
+    },
+    {
+      "code": "50812",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "मायादेवी गाउँपालिका",
+      "localEn": "Mayadevi"
+    },
+    {
+      "code": "50813",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "लुम्बिनी साँस्कृतिक नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50814",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "कोटहीमाई गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50815",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "सम्मरीमाई गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50816",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Rupandehi",
+      "districtNe": "रुपन्देही",
+      "localNe": "मर्चवारी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50901",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Kapilbastu",
+      "districtNe": "कपिलवस्तु",
+      "localNe": "बाणगंगा नगरपालिका",
+      "localEn": "Banganga"
+    },
+    {
+      "code": "50902",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Kapilbastu",
+      "districtNe": "कपिलवस्तु",
+      "localNe": "बुद्धभूमी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50903",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Kapilbastu",
+      "districtNe": "कपिलवस्तु",
+      "localNe": "शिवराज नगरपालिका",
+      "localEn": "Shivaraj"
+    },
+    {
+      "code": "50904",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Kapilbastu",
+      "districtNe": "कपिलवस्तु",
+      "localNe": "बिजयनगर गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50905",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Kapilbastu",
+      "districtNe": "कपिलवस्तु",
+      "localNe": "कृष्णनगर नगरपालिका",
+      "localEn": "Krishnanagar"
+    },
+    {
+      "code": "50906",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Kapilbastu",
+      "districtNe": "कपिलवस्तु",
+      "localNe": "महाराजगन्ज नगरपालिका",
+      "localEn": "Maharajgunj"
+    },
+    {
+      "code": "50907",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Kapilbastu",
+      "districtNe": "कपिलवस्तु",
+      "localNe": "कपिलबस्तु नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50908",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Kapilbastu",
+      "districtNe": "कपिलवस्तु",
+      "localNe": "यसोधरा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "50909",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Kapilbastu",
+      "districtNe": "कपिलवस्तु",
+      "localNe": "मायादेवी गाउँपालिका",
+      "localEn": "Mayadevi"
+    },
+    {
+      "code": "50910",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Kapilbastu",
+      "districtNe": "कपिलवस्तु",
+      "localNe": "शुद्धोधन गाउँपालिका",
+      "localEn": "Suddhodhan"
+    },
+    {
+      "code": "51001",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Dang",
+      "districtNe": "दाङ",
+      "localNe": "बंगलाचुली गाउँपालिका",
+      "localEn": "Banglachuli"
+    },
+    {
+      "code": "51002",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Dang",
+      "districtNe": "दाङ",
+      "localNe": "घोराही उपमहानगरपालिका",
+      "localEn": "Ghorahi"
+    },
+    {
+      "code": "51003",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Dang",
+      "districtNe": "दाङ",
+      "localNe": "तुल्सीपुर उपमहानगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "51004",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Dang",
+      "districtNe": "दाङ",
+      "localNe": "शान्तिनगर गाउँपालिका",
+      "localEn": "Shantinagar"
+    },
+    {
+      "code": "51005",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Dang",
+      "districtNe": "दाङ",
+      "localNe": "बबई गाउँपालिका",
+      "localEn": "Babai"
+    },
+    {
+      "code": "51006",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Dang",
+      "districtNe": "दाङ",
+      "localNe": "दंगीशरण गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "51007",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Dang",
+      "districtNe": "दाङ",
+      "localNe": "लमही नगरपालिका",
+      "localEn": "Lamahi"
+    },
+    {
+      "code": "51008",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Dang",
+      "districtNe": "दाङ",
+      "localNe": "राप्ती गाउँपालिका",
+      "localEn": "Rapti"
+    },
+    {
+      "code": "51009",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Dang",
+      "districtNe": "दाङ",
+      "localNe": "गढवा गाउँपालिका",
+      "localEn": "Gadhawa"
+    },
+    {
+      "code": "51010",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Dang",
+      "districtNe": "दाङ",
+      "localNe": "राजपुर गाउँपालिका",
+      "localEn": "Rajpur"
+    },
+    {
+      "code": "51101",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Banke",
+      "districtNe": "बाँके",
+      "localNe": "राप्ती सोनारी गाउँपालिका",
+      "localEn": "Rapti Sonari"
+    },
+    {
+      "code": "51102",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Banke",
+      "districtNe": "बाँके",
+      "localNe": "कोहलपुर नगरपालिका",
+      "localEn": "Kohalpur"
+    },
+    {
+      "code": "51103",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Banke",
+      "districtNe": "बाँके",
+      "localNe": "बैजनाथ गाउँपालिका",
+      "localEn": "Baijanath"
+    },
+    {
+      "code": "51104",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Banke",
+      "districtNe": "बाँके",
+      "localNe": "खजुरा गाउँपालिका",
+      "localEn": "Khajura"
+    },
+    {
+      "code": "51105",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Banke",
+      "districtNe": "बाँके",
+      "localNe": "जानकी गाउँपालिका",
+      "localEn": "Janki"
+    },
+    {
+      "code": "51106",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Banke",
+      "districtNe": "बाँके",
+      "localNe": "नेपालगञ्ज उपमहानगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "51107",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Banke",
+      "districtNe": "बाँके",
+      "localNe": "डुडुवा गाउँपालिका",
+      "localEn": "Duduwa"
+    },
+    {
+      "code": "51108",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Banke",
+      "districtNe": "बाँके",
+      "localNe": "नरैनापुर गाउँपालिका",
+      "localEn": "Narainapur"
+    },
+    {
+      "code": "51201",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Bardiya",
+      "districtNe": "बर्दिया",
+      "localNe": "बाँसगढी नगरपालिका",
+      "localEn": "Bansagadhi"
+    },
+    {
+      "code": "51202",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Bardiya",
+      "districtNe": "बर्दिया",
+      "localNe": "बारबर्दिया नगरपालिका",
+      "localEn": "Barbardiya"
+    },
+    {
+      "code": "51203",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Bardiya",
+      "districtNe": "बर्दिया",
+      "localNe": "ठाकुरबाबा नगरपालिका",
+      "localEn": "Thakurbaba"
+    },
+    {
+      "code": "51204",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Bardiya",
+      "districtNe": "बर्दिया",
+      "localNe": "गेरुवा गाउँपालिका",
+      "localEn": "Geruwa"
+    },
+    {
+      "code": "51205",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Bardiya",
+      "districtNe": "बर्दिया",
+      "localNe": "राजापुर नगरपालिका",
+      "localEn": "Rajapur"
+    },
+    {
+      "code": "51206",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Bardiya",
+      "districtNe": "बर्दिया",
+      "localNe": "मधुवन नगरपालिका",
+      "localEn": "Madhuwan"
+    },
+    {
+      "code": "51207",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Bardiya",
+      "districtNe": "बर्दिया",
+      "localNe": "गुलरीया नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "51208",
+      "province": "Lumbini",
+      "provinceNe": "लुम्बिनी",
+      "district": "Bardiya",
+      "districtNe": "बर्दिया",
+      "localNe": "बढैयाताल गाउँपालिका",
+      "localEn": "Badhaiyatal"
+    },
+    {
+      "code": "60101",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dolpa",
+      "districtNe": "डोल्पा",
+      "localNe": "डोल्पो बुद्ध गाउँपालिका",
+      "localEn": "Dolpo Buddha"
+    },
+    {
+      "code": "60102",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dolpa",
+      "districtNe": "डोल्पा",
+      "localNe": "शे फोक्सुण्डो गाउँपालिका",
+      "localEn": "Shey Phoksundo"
+    },
+    {
+      "code": "60103",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dolpa",
+      "districtNe": "डोल्पा",
+      "localNe": "जगदुल्ला गाउँपालिका",
+      "localEn": "Jagadulla"
+    },
+    {
+      "code": "60104",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dolpa",
+      "districtNe": "डोल्पा",
+      "localNe": "मुड्केचुला गाउँपालिका",
+      "localEn": "Mudkechula"
+    },
+    {
+      "code": "60105",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dolpa",
+      "districtNe": "डोल्पा",
+      "localNe": "त्रिपुरासुन्दरी नगरपालिका",
+      "localEn": "Tripurasundari"
+    },
+    {
+      "code": "60106",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dolpa",
+      "districtNe": "डोल्पा",
+      "localNe": "ठुलीभेरी नगरपालिका",
+      "localEn": "Thuli Bheri"
+    },
+    {
+      "code": "60107",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dolpa",
+      "districtNe": "डोल्पा",
+      "localNe": "काइके गाउँपालिका",
+      "localEn": "Kaike"
+    },
+    {
+      "code": "60108",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dolpa",
+      "districtNe": "डोल्पा",
+      "localNe": "छार्का ताङसोङ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60201",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Mugu",
+      "districtNe": "मुगु",
+      "localNe": "मुगुमकार्मारोग गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60202",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Mugu",
+      "districtNe": "मुगु",
+      "localNe": "छायाँनाथ रारा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60203",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Mugu",
+      "districtNe": "मुगु",
+      "localNe": "सोरु गाउँपालिका",
+      "localEn": "Soru"
+    },
+    {
+      "code": "60204",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Mugu",
+      "districtNe": "मुगु",
+      "localNe": "खत्याड गाउँपालिका",
+      "localEn": "Khatyad"
+    },
+    {
+      "code": "60301",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Humla",
+      "districtNe": "हुम्ला",
+      "localNe": "चंखेली गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60302",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Humla",
+      "districtNe": "हुम्ला",
+      "localNe": "खार्पुनाथ गाउँपालिका",
+      "localEn": "Kharpunath"
+    },
+    {
+      "code": "60303",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Humla",
+      "districtNe": "हुम्ला",
+      "localNe": "सिमकोट गाउँपालिका",
+      "localEn": "Simkot"
+    },
+    {
+      "code": "60304",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Humla",
+      "districtNe": "हुम्ला",
+      "localNe": "नाम्खा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60305",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Humla",
+      "districtNe": "हुम्ला",
+      "localNe": "सर्केगाड गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60306",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Humla",
+      "districtNe": "हुम्ला",
+      "localNe": "अदानचुली गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60307",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Humla",
+      "districtNe": "हुम्ला",
+      "localNe": "ताँजाकोट गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60401",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jumla",
+      "districtNe": "जुम्ला",
+      "localNe": "पातारासी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60402",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jumla",
+      "districtNe": "जुम्ला",
+      "localNe": "कनका सुन्दरी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60403",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jumla",
+      "districtNe": "जुम्ला",
+      "localNe": "सिंजा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60404",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jumla",
+      "districtNe": "जुम्ला",
+      "localNe": "चन्दननाथ नगरपालिका",
+      "localEn": "Chandannath"
+    },
+    {
+      "code": "60405",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jumla",
+      "districtNe": "जुम्ला",
+      "localNe": "गुठिचौर गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60406",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jumla",
+      "districtNe": "जुम्ला",
+      "localNe": "तातोपानी गाउँपालिका",
+      "localEn": "Tatopani"
+    },
+    {
+      "code": "60407",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jumla",
+      "districtNe": "जुम्ला",
+      "localNe": "तिला गाउँपालिका",
+      "localEn": "Tila"
+    },
+    {
+      "code": "60408",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jumla",
+      "districtNe": "जुम्ला",
+      "localNe": "हिमा गाउँपालिका",
+      "localEn": "Hima"
+    },
+    {
+      "code": "60501",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Kalikot",
+      "districtNe": "कालिकोट",
+      "localNe": "पलाता गाउँपालिका",
+      "localEn": "Palata"
+    },
+    {
+      "code": "60502",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Kalikot",
+      "districtNe": "कालिकोट",
+      "localNe": "पचाल झरना गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60503",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Kalikot",
+      "districtNe": "कालिकोट",
+      "localNe": "रास्कोट नगरपालिका",
+      "localEn": "Raskot"
+    },
+    {
+      "code": "60504",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Kalikot",
+      "districtNe": "कालिकोट",
+      "localNe": "सान्नी त्रिवेणी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60505",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Kalikot",
+      "districtNe": "कालिकोट",
+      "localNe": "नरहरिनाथ गाउँपालिका",
+      "localEn": "Naraharinath"
+    },
+    {
+      "code": "60506",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Kalikot",
+      "districtNe": "कालिकोट",
+      "localNe": "खाँडाचक्र नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60507",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Kalikot",
+      "districtNe": "कालिकोट",
+      "localNe": "तिलागुफा नगरपालिका",
+      "localEn": "Tilagufa"
+    },
+    {
+      "code": "60508",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Kalikot",
+      "districtNe": "कालिकोट",
+      "localNe": "महावै गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60509",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Kalikot",
+      "districtNe": "कालिकोट",
+      "localNe": "शुभ कालीका गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60601",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dailekh",
+      "districtNe": "दैलेख",
+      "localNe": "नौमुले गाउँपालिका",
+      "localEn": "Naumule"
+    },
+    {
+      "code": "60602",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dailekh",
+      "districtNe": "दैलेख",
+      "localNe": "महाबु गाउँपालिका",
+      "localEn": "Mahabu"
+    },
+    {
+      "code": "60603",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dailekh",
+      "districtNe": "दैलेख",
+      "localNe": "भैरवी गाउँपालिका",
+      "localEn": "Bhairabi"
+    },
+    {
+      "code": "60604",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dailekh",
+      "districtNe": "दैलेख",
+      "localNe": "ठाँटीकाँध गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60605",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dailekh",
+      "districtNe": "दैलेख",
+      "localNe": "आठबीस नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60606",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dailekh",
+      "districtNe": "दैलेख",
+      "localNe": "चामुण्डा बिन्द्रासैनी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60607",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dailekh",
+      "districtNe": "दैलेख",
+      "localNe": "दुल्लु नगरपालिका",
+      "localEn": "Dullu"
+    },
+    {
+      "code": "60608",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dailekh",
+      "districtNe": "दैलेख",
+      "localNe": "नारायण नगरपालिका",
+      "localEn": "Narayan"
+    },
+    {
+      "code": "60609",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dailekh",
+      "districtNe": "दैलेख",
+      "localNe": "भगवतीमाई गाउँपालिका",
+      "localEn": "Bhagawatimai"
+    },
+    {
+      "code": "60610",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dailekh",
+      "districtNe": "दैलेख",
+      "localNe": "डुङ्गेश्वर गाउँपालिका",
+      "localEn": "Dungeshwor"
+    },
+    {
+      "code": "60611",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Dailekh",
+      "districtNe": "दैलेख",
+      "localNe": "गुराँस गाउँपालिका",
+      "localEn": "Gurans"
+    },
+    {
+      "code": "60701",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jajarkot",
+      "districtNe": "जाजरकोट",
+      "localNe": "बारेकोट गाउँपालिका",
+      "localEn": "Barekot"
+    },
+    {
+      "code": "60702",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jajarkot",
+      "districtNe": "जाजरकोट",
+      "localNe": "कुसे गाउँपालिका",
+      "localEn": "Kuse"
+    },
+    {
+      "code": "60703",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jajarkot",
+      "districtNe": "जाजरकोट",
+      "localNe": "जुनीचाँदे गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60704",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jajarkot",
+      "districtNe": "जाजरकोट",
+      "localNe": "छेडागाड नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60705",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jajarkot",
+      "districtNe": "जाजरकोट",
+      "localNe": "शिवालय गाउँपालिका",
+      "localEn": "Shiwalaya"
+    },
+    {
+      "code": "60706",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jajarkot",
+      "districtNe": "जाजरकोट",
+      "localNe": "भेरीमालिका नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60707",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Jajarkot",
+      "districtNe": "जाजरकोट",
+      "localNe": "नलगाड नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60801",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Rukum West",
+      "districtNe": "रुकुम (पश्चिम भाग)",
+      "localNe": "आठबिसकोट नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60802",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Rukum West",
+      "districtNe": "रुकुम (पश्चिम भाग)",
+      "localNe": "सानीभेरी गाउँपालिका",
+      "localEn": "Sani Bheri"
+    },
+    {
+      "code": "60803",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Rukum West",
+      "districtNe": "रुकुम (पश्चिम भाग)",
+      "localNe": "बाँफिकोट गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60804",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Rukum West",
+      "districtNe": "रुकुम (पश्चिम भाग)",
+      "localNe": "मुसिकोट नगरपालिका",
+      "localEn": "Musikot"
+    },
+    {
+      "code": "60805",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Rukum West",
+      "districtNe": "रुकुम (पश्चिम भाग)",
+      "localNe": "त्रिवेणी गाउँपालिका",
+      "localEn": "Tribeni"
+    },
+    {
+      "code": "60806",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Rukum West",
+      "districtNe": "रुकुम (पश्चिम भाग)",
+      "localNe": "चौरजहारी नगरपालिका",
+      "localEn": "Chaurjahari"
+    },
+    {
+      "code": "60901",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Salyan",
+      "districtNe": "सल्यान",
+      "localNe": "दार्मा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60902",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Salyan",
+      "districtNe": "सल्यान",
+      "localNe": "कुमाख गाउँपालिका",
+      "localEn": "Kumakh"
+    },
+    {
+      "code": "60903",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Salyan",
+      "districtNe": "सल्यान",
+      "localNe": "बनगाड कुपिण्डे नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60904",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Salyan",
+      "districtNe": "सल्यान",
+      "localNe": "सिद्धकुमाख गाउँपालिका",
+      "localEn": "Siddha Kumakh"
+    },
+    {
+      "code": "60905",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Salyan",
+      "districtNe": "सल्यान",
+      "localNe": "बागचौर नगरपालिका",
+      "localEn": "Bagchaur"
+    },
+    {
+      "code": "60906",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Salyan",
+      "districtNe": "सल्यान",
+      "localNe": "छत्रेश्वरी गाउँपालिका",
+      "localEn": "Chhatreshwori"
+    },
+    {
+      "code": "60907",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Salyan",
+      "districtNe": "सल्यान",
+      "localNe": "शारदा नगरपालिका",
+      "localEn": "Sharada"
+    },
+    {
+      "code": "60908",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Salyan",
+      "districtNe": "सल्यान",
+      "localNe": "कालिमाटी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "60909",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Salyan",
+      "districtNe": "सल्यान",
+      "localNe": "त्रिवेणी गाउँपालिका",
+      "localEn": "Tribeni"
+    },
+    {
+      "code": "60910",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Salyan",
+      "districtNe": "सल्यान",
+      "localNe": "कपुरकोट गाउँपालिका",
+      "localEn": "Kapurkot"
+    },
+    {
+      "code": "61001",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Surkhet",
+      "districtNe": "सुर्खेत",
+      "localNe": "सिम्ता गाउँपालिका",
+      "localEn": "Simta"
+    },
+    {
+      "code": "61002",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Surkhet",
+      "districtNe": "सुर्खेत",
+      "localNe": "चिङ्गगाड गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "61003",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Surkhet",
+      "districtNe": "सुर्खेत",
+      "localNe": "लेकबेशी नगरपालिका",
+      "localEn": "Lekbeshi"
+    },
+    {
+      "code": "61004",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Surkhet",
+      "districtNe": "सुर्खेत",
+      "localNe": "गुर्भाकोट नगरपालिका",
+      "localEn": "Gurbhakot"
+    },
+    {
+      "code": "61005",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Surkhet",
+      "districtNe": "सुर्खेत",
+      "localNe": "भेरीगंगा नगरपालिका",
+      "localEn": "Bheriganga"
+    },
+    {
+      "code": "61006",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Surkhet",
+      "districtNe": "सुर्खेत",
+      "localNe": "बीरेन्द्रनगर नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "61007",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Surkhet",
+      "districtNe": "सुर्खेत",
+      "localNe": "बराहताल गाउँपालिका",
+      "localEn": "Barahtal"
+    },
+    {
+      "code": "61008",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Surkhet",
+      "districtNe": "सुर्खेत",
+      "localNe": "पञ्चपुरी नगरपालिका",
+      "localEn": "Panchpuri"
+    },
+    {
+      "code": "61009",
+      "province": "Karnali",
+      "provinceNe": "कर्णाली",
+      "district": "Surkhet",
+      "districtNe": "सुर्खेत",
+      "localNe": "चौकुने गाउँपालिका",
+      "localEn": "Chaukune"
+    },
+    {
+      "code": "70101",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajura",
+      "districtNe": "बाजुरा",
+      "localNe": "हिमाली गाउँपालिका",
+      "localEn": "Himali"
+    },
+    {
+      "code": "70102",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajura",
+      "districtNe": "बाजुरा",
+      "localNe": "गौमुल गाउँपालिका",
+      "localEn": "Gaumul"
+    },
+    {
+      "code": "70103",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajura",
+      "districtNe": "बाजुरा",
+      "localNe": "बुढीनन्दा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70104",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajura",
+      "districtNe": "बाजुरा",
+      "localNe": "स्वामीकार्तिक खापर गाउँपालिका",
+      "localEn": "Swami Kartik Khaapar"
+    },
+    {
+      "code": "70105",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajura",
+      "districtNe": "बाजुरा",
+      "localNe": "जगन्नाथ गाउँपालिका",
+      "localEn": "Jagannath"
+    },
+    {
+      "code": "70106",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajura",
+      "districtNe": "बाजुरा",
+      "localNe": "बडिमालिका नगरपालिका",
+      "localEn": "Badimalika"
+    },
+    {
+      "code": "70107",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajura",
+      "districtNe": "बाजुरा",
+      "localNe": "खप्तड छेडेदह गाउँपालिका",
+      "localEn": "Khaptad Chhededaha"
+    },
+    {
+      "code": "70108",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajura",
+      "districtNe": "बाजुरा",
+      "localNe": "बुढीगंगा नगरपालिका",
+      "localEn": "Budhiganga"
+    },
+    {
+      "code": "70109",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajura",
+      "districtNe": "बाजुरा",
+      "localNe": "त्रिवेणी नगरपालिका",
+      "localEn": "Tribeni"
+    },
+    {
+      "code": "70201",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajhang",
+      "districtNe": "बझाङ",
+      "localNe": "साइपाल गाउँपालिका",
+      "localEn": "SaiPaal"
+    },
+    {
+      "code": "70202",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajhang",
+      "districtNe": "बझाङ",
+      "localNe": "बुंगल नगरपालिका",
+      "localEn": "Bungal"
+    },
+    {
+      "code": "70203",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajhang",
+      "districtNe": "बझाङ",
+      "localNe": "सूर्मा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70204",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajhang",
+      "districtNe": "बझाङ",
+      "localNe": "तालकोट गाउँपालिका",
+      "localEn": "Talkot"
+    },
+    {
+      "code": "70205",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajhang",
+      "districtNe": "बझाङ",
+      "localNe": "मष्टा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70206",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajhang",
+      "districtNe": "बझाङ",
+      "localNe": "जयपृथ्वी नगरपालिका",
+      "localEn": "JayaPrithivi"
+    },
+    {
+      "code": "70207",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajhang",
+      "districtNe": "बझाङ",
+      "localNe": "छबिस पाथिभरा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70208",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajhang",
+      "districtNe": "बझाङ",
+      "localNe": "दुर्गाथली गाउँपालिका",
+      "localEn": "Durgathali"
+    },
+    {
+      "code": "70209",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajhang",
+      "districtNe": "बझाङ",
+      "localNe": "केदारस्युँ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70210",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajhang",
+      "districtNe": "बझाङ",
+      "localNe": "बित्थडचिर गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70211",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajhang",
+      "districtNe": "बझाङ",
+      "localNe": "थलारा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70212",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Bajhang",
+      "districtNe": "बझाङ",
+      "localNe": "खप्तडछान्ना गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70301",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Darchula",
+      "districtNe": "दार्चुला",
+      "localNe": "ब्याँस गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70302",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Darchula",
+      "districtNe": "दार्चुला",
+      "localNe": "दुहुँ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70303",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Darchula",
+      "districtNe": "दार्चुला",
+      "localNe": "महाकाली नगरपालिका",
+      "localEn": "Mahakali"
+    },
+    {
+      "code": "70304",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Darchula",
+      "districtNe": "दार्चुला",
+      "localNe": "नौगाड गाउँपालिका",
+      "localEn": "Naugad"
+    },
+    {
+      "code": "70305",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Darchula",
+      "districtNe": "दार्चुला",
+      "localNe": "अपिहिमाल गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70306",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Darchula",
+      "districtNe": "दार्चुला",
+      "localNe": "मार्मा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70307",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Darchula",
+      "districtNe": "दार्चुला",
+      "localNe": "शैल्यशिखर नगरपालिका",
+      "localEn": "Shailyashikhar"
+    },
+    {
+      "code": "70308",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Darchula",
+      "districtNe": "दार्चुला",
+      "localNe": "मालिकार्जुन गाउँपालिका",
+      "localEn": "Malikaarjun"
+    },
+    {
+      "code": "70309",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Darchula",
+      "districtNe": "दार्चुला",
+      "localNe": "लेकम गाउँपालिका",
+      "localEn": "Lekam"
+    },
+    {
+      "code": "70401",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Baitadi",
+      "districtNe": "बैतडी",
+      "localNe": "डीलासैनी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70402",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Baitadi",
+      "districtNe": "बैतडी",
+      "localNe": "दोगडाकेदार गाउँपालिका",
+      "localEn": "Dogadakedar"
+    },
+    {
+      "code": "70403",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Baitadi",
+      "districtNe": "बैतडी",
+      "localNe": "पुचौंडी नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70404",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Baitadi",
+      "districtNe": "बैतडी",
+      "localNe": "सुर्नया गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70405",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Baitadi",
+      "districtNe": "बैतडी",
+      "localNe": "दशरथचन्द नगरपालिका",
+      "localEn": "Dasharathchanda"
+    },
+    {
+      "code": "70406",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Baitadi",
+      "districtNe": "बैतडी",
+      "localNe": "पन्चेश्वर गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70407",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Baitadi",
+      "districtNe": "बैतडी",
+      "localNe": "शिवनाथ गाउँपालिका",
+      "localEn": "Shivanath"
+    },
+    {
+      "code": "70408",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Baitadi",
+      "districtNe": "बैतडी",
+      "localNe": "मेलौली नगरपालिका",
+      "localEn": "Melauli"
+    },
+    {
+      "code": "70409",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Baitadi",
+      "districtNe": "बैतडी",
+      "localNe": "पाटन नगरपालिका",
+      "localEn": "Patan"
+    },
+    {
+      "code": "70410",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Baitadi",
+      "districtNe": "बैतडी",
+      "localNe": "सिगास गाउँपालिका",
+      "localEn": "Sigas"
+    },
+    {
+      "code": "70501",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Dadeldhura",
+      "districtNe": "डँडेलधुरा",
+      "localNe": "नवदुर्गा गाउँपालिका",
+      "localEn": "Nawadurga"
+    },
+    {
+      "code": "70502",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Dadeldhura",
+      "districtNe": "डँडेलधुरा",
+      "localNe": "अमरगढी नगरपालिका",
+      "localEn": "Amargadhi"
+    },
+    {
+      "code": "70503",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Dadeldhura",
+      "districtNe": "डँडेलधुरा",
+      "localNe": "अजयमेरु गाउँपालिका",
+      "localEn": "Ajaymeru"
+    },
+    {
+      "code": "70504",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Dadeldhura",
+      "districtNe": "डँडेलधुरा",
+      "localNe": "भागेश्वर गाउँपालिका",
+      "localEn": "Bhageshwar"
+    },
+    {
+      "code": "70505",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Dadeldhura",
+      "districtNe": "डँडेलधुरा",
+      "localNe": "परशुराम नगरपालिका",
+      "localEn": "Parashuram"
+    },
+    {
+      "code": "70506",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Dadeldhura",
+      "districtNe": "डँडेलधुरा",
+      "localNe": "आलिताल गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70507",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Dadeldhura",
+      "districtNe": "डँडेलधुरा",
+      "localNe": "गन्यापधुरा गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70601",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Doti",
+      "districtNe": "डोटी",
+      "localNe": "पुर्विचौकी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70602",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Doti",
+      "districtNe": "डोटी",
+      "localNe": "सायल गाउँपालिका",
+      "localEn": "Sayal"
+    },
+    {
+      "code": "70603",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Doti",
+      "districtNe": "डोटी",
+      "localNe": "आदर्श गाउँपालिका",
+      "localEn": "Adharsha"
+    },
+    {
+      "code": "70604",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Doti",
+      "districtNe": "डोटी",
+      "localNe": "शिखर नगरपालिका",
+      "localEn": "Shikhar"
+    },
+    {
+      "code": "70605",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Doti",
+      "districtNe": "डोटी",
+      "localNe": "दिपायल सिलगढी नगरपालिका",
+      "localEn": "Dipayal Silgadi"
+    },
+    {
+      "code": "70606",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Doti",
+      "districtNe": "डोटी",
+      "localNe": "के.आई.सिं. गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70607",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Doti",
+      "districtNe": "डोटी",
+      "localNe": "बोगटान फुड्सिल गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70608",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Doti",
+      "districtNe": "डोटी",
+      "localNe": "बडीकेदार गाउँपालिका",
+      "localEn": "Badikedar"
+    },
+    {
+      "code": "70609",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Doti",
+      "districtNe": "डोटी",
+      "localNe": "जोरायल गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70701",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Achham",
+      "districtNe": "अछाम",
+      "localNe": "पंचदेवल बिनायक नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70702",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Achham",
+      "districtNe": "अछाम",
+      "localNe": "रामारोशन गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70703",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Achham",
+      "districtNe": "अछाम",
+      "localNe": "मेल्लेख गाउँपालिका",
+      "localEn": "Mellekh"
+    },
+    {
+      "code": "70704",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Achham",
+      "districtNe": "अछाम",
+      "localNe": "साँफेबगर नगरपालिका",
+      "localEn": "Sanphebagar"
+    },
+    {
+      "code": "70705",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Achham",
+      "districtNe": "अछाम",
+      "localNe": "चौरपाटी गाउँपालिका",
+      "localEn": "Chaurpati"
+    },
+    {
+      "code": "70706",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Achham",
+      "districtNe": "अछाम",
+      "localNe": "मंगलसेन नगरपालिका",
+      "localEn": "Mangalsen"
+    },
+    {
+      "code": "70707",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Achham",
+      "districtNe": "अछाम",
+      "localNe": "बान्नीगढी जयगढ गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70708",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Achham",
+      "districtNe": "अछाम",
+      "localNe": "कमलबजार नगरपालिका",
+      "localEn": "Kamalbazar"
+    },
+    {
+      "code": "70709",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Achham",
+      "districtNe": "अछाम",
+      "localNe": "ढकारी गाउँपालिका",
+      "localEn": "Dhakari"
+    },
+    {
+      "code": "70710",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Achham",
+      "districtNe": "अछाम",
+      "localNe": "तुर्माखाँद गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70801",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kailali",
+      "districtNe": "कैलाली",
+      "localNe": "मोहन्याल गाउँपालिका",
+      "localEn": "Mohanyal"
+    },
+    {
+      "code": "70802",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kailali",
+      "districtNe": "कैलाली",
+      "localNe": "चुरे गाउँपालिका",
+      "localEn": "Chure"
+    },
+    {
+      "code": "70803",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kailali",
+      "districtNe": "कैलाली",
+      "localNe": "गोदावरी नगरपालिका",
+      "localEn": "Godawari"
+    },
+    {
+      "code": "70804",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kailali",
+      "districtNe": "कैलाली",
+      "localNe": "गौरीगंगा नगरपालिका",
+      "localEn": "Gauriganga"
+    },
+    {
+      "code": "70805",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kailali",
+      "districtNe": "कैलाली",
+      "localNe": "घोडाघोडी नगरपालिका",
+      "localEn": "Ghodaghodi"
+    },
+    {
+      "code": "70806",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kailali",
+      "districtNe": "कैलाली",
+      "localNe": "बर्दगोरिया गाउँपालिका",
+      "localEn": "Bardagoriya"
+    },
+    {
+      "code": "70807",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kailali",
+      "districtNe": "कैलाली",
+      "localNe": "लम्कि चुहा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70808",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kailali",
+      "districtNe": "कैलाली",
+      "localNe": "जानकी गाउँपालिका",
+      "localEn": "Janaki"
+    },
+    {
+      "code": "70809",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kailali",
+      "districtNe": "कैलाली",
+      "localNe": "जोशीपुर गाउँपालिका",
+      "localEn": "Joshipur"
+    },
+    {
+      "code": "70810",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kailali",
+      "districtNe": "कैलाली",
+      "localNe": "टिकापुर नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70811",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kailali",
+      "districtNe": "कैलाली",
+      "localNe": "भजनी नगरपालिका",
+      "localEn": "Bhajani"
+    },
+    {
+      "code": "70812",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kailali",
+      "districtNe": "कैलाली",
+      "localNe": "कैलारी गाउँपालिका",
+      "localEn": "Kailari"
+    },
+    {
+      "code": "70813",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kailali",
+      "districtNe": "कैलाली",
+      "localNe": "धनगढी उपमहानगरपालिका",
+      "localEn": "Dhangadhi"
+    },
+    {
+      "code": "70901",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kanchanpur",
+      "districtNe": "कञ्चनपुर",
+      "localNe": "कृष्णपुर नगरपालिका",
+      "localEn": "Krishnapur"
+    },
+    {
+      "code": "70902",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kanchanpur",
+      "districtNe": "कञ्चनपुर",
+      "localNe": "शुक्लाफाँटा नगरपालिका",
+      "localEn": "Shuklaphanta"
+    },
+    {
+      "code": "70903",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kanchanpur",
+      "districtNe": "कञ्चनपुर",
+      "localNe": "बेदकोट नगरपालिका",
+      "localEn": "Bedkot"
+    },
+    {
+      "code": "70904",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kanchanpur",
+      "districtNe": "कञ्चनपुर",
+      "localNe": "भिमदत्त नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70905",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kanchanpur",
+      "districtNe": "कञ्चनपुर",
+      "localNe": "चाँदनी-दोधारा नगरपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70906",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kanchanpur",
+      "districtNe": "कञ्चनपुर",
+      "localNe": "लालझाडी गाउँपालिका",
+      "localEn": null
+    },
+    {
+      "code": "70907",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kanchanpur",
+      "districtNe": "कञ्चनपुर",
+      "localNe": "पुनर्वास नगरपालिका",
+      "localEn": "Punarbas"
+    },
+    {
+      "code": "70908",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kanchanpur",
+      "districtNe": "कञ्चनपुर",
+      "localNe": "बेलौरी नगरपालिका",
+      "localEn": "Belauri"
+    },
+    {
+      "code": "70909",
+      "province": "Sudurpashchim",
+      "provinceNe": "सुदूरपश्चिम",
+      "district": "Kanchanpur",
+      "districtNe": "कञ्चनपुर",
+      "localNe": "बेलडाँडी गाउँपालिका",
+      "localEn": "Beldandi"
+    }
+  ]
+}
