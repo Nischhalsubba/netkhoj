@@ -25,3 +25,15 @@
 
 /* Coverage confirmation is a list of standalone actions, not inline prose. */
 body:has(#coverageRows) main section.panel ul li>a{display:inline-flex;align-items:center;min-height:44px;padding-block:6px;max-width:100%;overflow-wrap:anywhere}
+
+/* v0.18 directory: flat 65px rows, 40px marks and single clear navigation. */
+body:has(.isp-list) header{min-height:80px;padding-block:18px}
+body:has(.isp-list) main{padding-top:0}
+body:has(.isp-list) h1{line-height:1.22;letter-spacing:0;margin:0 0 12px}
+body:has(.isp-list) main>p{margin:0 0 10px}
+body:has(.isp-list) main>p:nth-of-type(2){font-size:11px}
+body:has(.isp-list) .isp-list{margin-top:12px}
+.isp-row{gap:8px;padding-block:10px}
+.isp-row h2{font-size:15px;line-height:1.25;margin-bottom:4px}
+.isp-row .workflow-action,body:has(.isp-list) header .workflow-action{font-size:14px;padding:0 16px;white-space:nowrap}
+@media(max-width:760px){body:has(.isp-list) header{min-height:70px;padding-block:13px}.isp-row .workflow-action,body:has(.isp-list) header .workflow-action{padding-inline:12px}}
