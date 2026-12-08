@@ -181,3 +181,184 @@ main.comparison-first{padding-top:0}
 
 /* Shared provider identification: fixed box, original aspect ratio, fallback on missing image. */
 .provider-mark{position:relative;overflow:hidden;flex-shrink:0}.provider-mark>img{position:absolute;inset:0;width:100%;height:100%;padding:2px;object-fit:contain;background:#fff;border-radius:inherit}.provider-mark>img[hidden]{display:none!important}.provider-mark:has(img:not([hidden])) .provider-initials{visibility:hidden}
+
+/* v0.19 provider-first browse */
+#plans .location-filter{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;min-width:0}#plans .location-filter>label:first-child{font-size:13px;font-weight:600}#plans .location-filter>input{flex:1;min-width:160px;height:44px}#plans .branch-leads{font-size:12px;display:flex;align-items:center;gap:6px;min-height:44px}#plans .branch-leads input{width:18px;height:18px;min-height:0;flex:none}.provider-group{border-bottom:1px solid var(--border);min-width:0;padding:8px 0}.provider-group .flat-offer{border-bottom:0}.provider-summary-meta{display:flex;gap:8px;flex-wrap:wrap;padding:4px 0;color:var(--muted);font-size:12px}.provider-summary-meta a{color:var(--accent-dark)}.package-options{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;padding:4px 0}.package-options button,.alternative-row>button{width:auto;min-height:44px;padding:0 12px;font-size:13px}.provider-alternatives{padding:8px 12px;background:#f5f7fa;border-radius:8px}.alternative-row{padding:4px 0;border-bottom:1px solid var(--border);display:flex;flex-direction:column;align-items:flex-end;min-width:0}.alternative-row .flat-offer{width:100%}.unpriced-providers{margin:20px 0}.unpriced-row{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border);font-size:13px}.unpriced-row a{flex:1}.result-options{display:flex;gap:8px;flex-wrap:wrap}.unpriced-row span:last-child{color:var(--muted)}@media(max-width:760px){#plans .location-filter{display:grid;grid-template-columns:1fr}#plans .location-filter>input{width:100%;min-width:0}.provider-alternatives{padding:8px}.result-options{width:100%}.result-options>div{flex:1;min-width:0}.provider-summary-meta{font-size:12px}}
+
+/* Keep the first ISP visible: full-width location field, branch leads in advanced filters, stacked results toolbar. */
+#plans .location-filter{display:block}#plans .location-filter>input{width:100%;min-width:0;border:1px solid var(--control-border);border-radius:8px;padding:0 12px;font-size:14px}#plans .branch-leads{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 0;font-size:12px}#plans .toolbar>div:first-child{min-width:0}#plans #filterSummary{line-height:1.35;font-size:12px}#plans .result-options select{min-width:0} @media(max-width:1000px){#plans .toolbar{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:6px 0}#plans .result-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%}#plans .result-options>div{min-width:0;display:flex;gap:4px}#plans .result-options select{width:100%;max-width:none}#plans .result-options>div label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}#plans .location-filter>input{height:44px}#plans .provider-summary-meta{padding-block:2px}.provider-group{padding:4px 0}}
+
+
+/* NetKhoj consumer comparison style guide.
+   Adapted from Material Design 3 semantic roles and component guidance.
+   Native HTML controls, no framework/CDN or external font dependency. */
+:root {
+ --md-sys-color-primary:#1557b0;
+ --md-sys-color-on-primary:#ffffff;
+ --md-sys-color-primary-container:#dbeafe;
+ --md-sys-color-on-primary-container:#153b71;
+ --md-sys-color-surface:#ffffff;
+ --md-sys-color-surface-container-low:#f5f7fb;
+ --md-sys-color-surface-container:#edf2f9;
+ --md-sys-color-on-surface:#17263a;
+ --md-sys-color-on-surface-variant:#526176;
+ --md-sys-color-outline:#8795a9;
+ --md-sys-color-outline-variant:#d3dce8;
+ --md-shape-small:8px;
+ --md-shape-medium:12px;
+ --md-shape-large:16px;
+ --md-shape-full:999px;
+ --md-space-1:4px;
+ --md-space-2:8px;
+ --md-space-3:12px;
+ --md-space-4:16px;
+ --md-space-6:24px;
+ --md-space-8:32px;
+ --md-elevation-1:0 1px 2px #233a5910,0 3px 9px #233a5909;
+ --ink:var(--md-sys-color-on-surface);
+ --muted:var(--md-sys-color-on-surface-variant);
+ --accent:var(--md-sys-color-primary);
+ --accent-dark:#104586;
+ --surface:var(--md-sys-color-surface);
+ --canvas:var(--md-sys-color-surface-container-low);
+ --border:var(--md-sys-color-outline-variant);
+ --control-border:var(--md-sys-color-outline);
+ --focus:var(--md-sys-color-primary);
+}
+html,body{background:var(--canvas);color:var(--ink)}
+body .site-header{height:76px;min-height:76px;border-bottom:1px solid var(--border)}
+.site-header .brand{color:var(--ink);font-weight:750;letter-spacing:-.045em;font-size:30px}
+.site-header .brand span{color:var(--accent)}
+.site-header nav .provider-shortcut,.site-header .utility-nav summary{border-radius:var(--md-shape-full);border-color:var(--border);background:var(--surface);padding-inline:18px}
+main.comparison-first{padding-top:20px}
+#browseTitle{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:4px 0 18px}
+.browse-eyebrow{display:block;color:var(--accent);font-size:11px;font-weight:700;letter-spacing:.075em;margin-bottom:6px}
+#browseTitle h1{font-size:clamp(30px,3.2vw,42px);line-height:1.12;letter-spacing:-.035em;font-weight:700;text-wrap:balance}
+#browseTitle p{font-size:15px;line-height:1.4;margin:6px 0 0;max-width:60ch}
+.browse-guide{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:var(--muted);border-left:2px solid var(--border);padding-left:20px;white-space:nowrap}
+#plans .filter-rail{background:var(--surface);border:1px solid var(--border);border-radius:var(--md-shape-large);padding:16px;box-shadow:var(--md-elevation-1);gap:10px 8px}
+#plans .discovery-search,#plans .location-filter{grid-column:1/-1}
+#plans .discovery-search input,#plans .location-filter input,#plans .primary-filters select,#plans .primary-filters input,#plans .primary-filters button{background:var(--surface);border:1px solid var(--control-border);border-radius:var(--md-shape-small);color:var(--ink);font-size:14px}
+#plans .location-filter input{background:var(--md-sys-color-surface-container-low);font-weight:550}
+#plans .duration-options .duration-chip{border-radius:var(--md-shape-small);border-color:var(--control-border);padding:0 10px;gap:6px}
+#plans .duration-options .duration-chip:has(input:checked){background:var(--md-sys-color-primary-container);border-color:var(--accent);color:var(--md-sys-color-on-primary-container)}
+#plans .duration-chip:has(input:checked) .duration-state{color:var(--md-sys-color-on-primary-container)}
+#plans .filter-plan-action,#plans .advanced-filters>summary{border-radius:var(--md-shape-full);border-color:var(--control-border);padding-inline:14px}
+#plans #dataNotice{background:transparent;color:var(--muted);padding:4px 0;margin:8px 0 0;line-height:1.4;font-size:12px}
+#plans .toolbar{padding:12px 0;gap:12px}
+#plans .toolbar h3{font-size:20px;letter-spacing:-.025em;font-weight:700}
+#plans #filterSummary{font-size:12px;max-width:65ch}
+#plans .result-options select{border-radius:var(--md-shape-small);border-color:var(--control-border);min-height:44px;background:var(--surface)}
+#plans[data-view=providers] .offer-columns,#plans[data-view=providers] .compact-list-heading{display:none}
+#plans #cards[data-view=providers]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+#cards[data-view=providers]>.empty{grid-column:1/-1}
+#plans #cards[data-view=providers]>.provider-group{background:var(--surface);border:1px solid var(--border);border-radius:var(--md-shape-large);padding:16px;min-width:0;box-shadow:var(--md-elevation-1);transition:border-color 160ms,box-shadow 160ms}
+#plans #cards[data-view=providers]>.provider-group:has(>article button[aria-pressed=true]){border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+#plans .provider-summary-meta{min-height:24px;padding:0 0 10px;align-items:center;gap:6px 10px}
+#plans .plan-status{font-size:11px;line-height:1.3;font-weight:650;color:var(--md-sys-color-on-primary-container);background:var(--md-sys-color-primary-container);border-radius:var(--md-shape-small);padding:4px 8px}
+#plans .provider-summary-meta a{font-size:11px;line-height:1.35}
+#plans .provider-group>.flat-offer.plan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr);grid-template-areas:"provider provider monthly" "speed term payment" "action action action";gap:12px 8px;padding:0;min-height:0;background:transparent!important;border:0;align-items:center}
+#plans .provider-group>.flat-offer .flat-provider{grid-area:provider;display:flex;gap:10px;min-width:0;align-items:center}
+#plans .provider-group>.flat-offer .provider-mark{width:48px;height:48px;flex:0 0 48px;background:var(--canvas);border-radius:var(--md-shape-medium)}
+#plans .provider-group>.flat-offer .flat-identity{min-width:0}
+#plans .provider-group>.flat-offer .flat-identity h4{font-size:18px;line-height:1.22;font-weight:700;letter-spacing:-.02em}
+#plans .provider-group>.flat-offer .flat-identity p{font-size:12px;line-height:1.4}
+#plans .provider-group>.flat-offer .flat-evidence summary{font-size:11px;line-height:1.35;min-height:0;padding:3px 0;color:var(--muted)}
+#plans .provider-group>.flat-offer .flat-monthly{grid-area:monthly;text-align:right;margin:0;min-width:0;overflow-wrap:anywhere}
+#plans .provider-group>.flat-offer .flat-monthly strong{font-size:26px;line-height:1.15;letter-spacing:-.045em;color:var(--accent-dark);font-weight:750}
+#plans .provider-group>.flat-offer .flat-monthly small{font-size:11px;margin-top:4px}
+#plans .provider-group>.flat-offer .flat-speed,#plans .provider-group>.flat-offer .flat-term,#plans .provider-group>.flat-offer .flat-payment{margin:0;background:var(--canvas);border-radius:var(--md-shape-small);padding:9px 8px;min-width:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center;overflow-wrap:anywhere;text-align:left}
+#plans .provider-group>.flat-offer .flat-speed{grid-area:speed}
+#plans .provider-group>.flat-offer .flat-term{grid-area:term;font-size:14px!important;font-weight:650}
+#plans .provider-group>.flat-offer .flat-payment{grid-area:payment}
+#plans .provider-group>.flat-offer .flat-speed:before,#plans .provider-group>.flat-offer .flat-term:before,#plans .provider-group>.flat-offer .flat-payment:before{display:block;color:var(--muted);font-size:11px;line-height:1.3;font-weight:500;margin-bottom:3px}
+#plans .provider-group>.flat-offer .flat-speed:before{content:"Speed"}
+#plans .provider-group>.flat-offer .flat-term:before{content:"Duration"}
+#plans .provider-group>.flat-offer .flat-payment:before{content:"Term payment"}
+#plans .provider-group>.flat-offer .flat-speed strong,#plans .provider-group>.flat-offer .flat-payment strong{font-size:15px;line-height:1.3;font-weight:700}
+#plans .provider-group>.flat-offer .flat-payment small{font-size:10px}
+#plans .provider-group>.flat-offer .flat-action{grid-area:action;width:100%;justify-self:stretch;margin:0}
+#plans .provider-group>.flat-offer .flat-action button{width:100%;border-radius:var(--md-shape-full);background:var(--accent);color:#fff;border:1px solid var(--accent);font-size:14px;min-height:44px;transition:background 160ms}
+#plans .provider-group>.flat-offer .flat-action button:hover{background:var(--accent-dark)}
+#plans .provider-group>.flat-offer .flat-action button[aria-pressed=true]{background:var(--md-sys-color-primary-container);color:var(--md-sys-color-on-primary-container)}
+#plans .package-options{justify-content:stretch;gap:8px;padding:8px 0 0}
+#plans .package-options button{flex:1;border:1px solid var(--control-border);border-radius:var(--md-shape-full);font-size:13px;font-weight:600;color:var(--accent-dark);min-height:44px;background:white}
+#plans .package-options button:hover{background:var(--md-sys-color-primary-container)}
+#plans .disclosure-mark{margin-left:4px;font-size:16px}
+#plans .provider-alternatives{margin-top:12px;padding:8px;background:var(--canvas);border-radius:var(--md-shape-medium)}
+#plans .provider-alternatives .alternative-row{background:white;border:1px solid var(--border);border-radius:var(--md-shape-medium);padding:8px;margin-bottom:8px}
+#plans .provider-alternatives .alternative-row:last-child{margin-bottom:0}
+#plans .provider-alternatives .flat-offer.plan{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"provider provider provider" "speed term payment" "monthly monthly action";gap:8px;min-height:0;padding:4px;background:white;align-items:center}
+#plans .provider-alternatives .flat-provider{grid-area:provider;display:flex}
+#plans .provider-alternatives .flat-speed{grid-area:speed;margin:0}
+#plans .provider-alternatives .flat-term{grid-area:term;margin:0;text-align:left}
+#plans .provider-alternatives .flat-payment{grid-area:payment;margin:0}
+#plans .provider-alternatives .flat-monthly{grid-area:monthly;margin:0;text-align:left}
+#plans .provider-alternatives .flat-action{grid-area:action;justify-self:stretch;width:100%}
+#plans .provider-alternatives .flat-action button,#plans .alternative-row>button{border-radius:var(--md-shape-full);font-size:12px}
+#plans .provider-alternatives .flat-identity h4{font-size:14px}
+#plans .provider-alternatives .flat-speed strong,#plans .provider-alternatives .flat-payment strong,#plans .provider-alternatives .flat-monthly strong{font-size:14px;overflow-wrap:anywhere}
+#plans .provider-alternatives .flat-term{font-size:12px!important}
+#plans #cards[data-view=all]>.flat-offer{border:1px solid var(--border);border-radius:var(--md-shape-medium);margin-bottom:6px;padding-inline:12px;background:var(--surface)}
+#plans #cards[data-view=all]>.flat-offer:has(button[aria-pressed=true]){border-color:var(--accent);background:var(--md-sys-color-primary-container)}
+#plans .empty{background:var(--surface);border:1px dashed var(--control-border);border-radius:var(--md-shape-large);padding:24px;text-align:center;color:var(--muted)}
+#plans .unpriced-providers{background:var(--surface);border:1px solid var(--border);border-radius:var(--md-shape-large);padding:16px;margin-top:20px}
+#plans .unpriced-providers h3{font-size:18px;margin-bottom:8px}
+#plans .unpriced-row:last-child{border-bottom:0}
+.sticky#tray{box-shadow:0 -6px 20px #233a5912;border-top:1px solid var(--border);background:white}
+.sticky#tray a,.sticky#tray button{border-radius:var(--md-shape-full)}
+.comparison-first>.panel{background:var(--surface);border-radius:var(--md-shape-large);padding:20px}
+.utility-links{border-radius:var(--md-shape-large)}
+button,summary,input,select,a{touch-action:manipulation}
+@media(max-width:1099px){#plans #cards[data-view=providers]{grid-template-columns:minmax(0,1fr)}#plans .provider-group>.flat-offer .flat-monthly strong{font-size:26px}}
+@media(max-width:760px){
+ body .site-header{height:62px;min-height:62px}
+ .site-header .brand{font-size:24px}
+ .site-header nav .provider-shortcut,.site-header .utility-nav summary{padding-inline:12px}
+ main.comparison-first{padding-top:8px}
+ #browseTitle{padding:0 0 8px;gap:0}
+ #browseTitle .browse-guide,#browseTitle .browse-eyebrow{display:none}
+ #browseTitle h1{font-size:26px}
+ #browseTitle p{font-size:13px;margin:3px 0 0;line-height:1.35}
+ #plans .filter-rail{padding:8px;gap:6px}
+ #plans .duration-options .duration-chip{padding:0 6px;gap:4px;font-size:11px}
+ #plans .toolbar{gap:4px;padding:6px 0}
+ #plans .toolbar h3{font-size:16px}
+ #plans #dataNotice{font-size:11px;margin:6px 0 0;padding:0}
+ #plans #filterSummary{font-size:11px}
+ #plans #cards[data-view=providers]{gap:10px}
+ #plans #cards[data-view=providers]>.provider-group{padding:12px}
+ #plans .provider-group>.flat-offer.plan{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"provider provider monthly" "speed term payment" "action action action";gap:8px 6px}
+ #plans .provider-group>.flat-offer .flat-provider{gap:7px}
+ #plans .provider-group>.flat-offer .provider-mark{width:40px;height:40px;flex-basis:40px}
+ #plans .provider-group>.flat-offer .flat-identity h4{font-size:16px}
+ #plans .provider-group>.flat-offer .flat-identity p{font-size:11px}
+ #plans .provider-group>.flat-offer .flat-monthly strong{font-size:20px}
+ #plans .provider-group>.flat-offer .flat-monthly small{font-size:10px}
+ #plans .provider-group>.flat-offer .flat-speed,#plans .provider-group>.flat-offer .flat-term,#plans .provider-group>.flat-offer .flat-payment{padding:7px 6px}
+ #plans .provider-group>.flat-offer .flat-speed strong,#plans .provider-group>.flat-offer .flat-payment strong{font-size:13px}
+ #plans .provider-group>.flat-offer .flat-term{font-size:12px!important}
+ #plans .provider-summary-meta{padding-bottom:6px}
+ #plans .unpriced-providers{padding:12px}
+ .comparison-first>.panel{padding:12px}
+}
+@media(max-width:360px){#plans .provider-group>.flat-offer .flat-monthly strong{font-size:19px}#plans .provider-group>.flat-offer .flat-identity h4{font-size:15px}#plans .duration-options .duration-chip{padding:0 4px;gap:2px}#plans .filter-plan-action,#plans .advanced-filters>summary{padding-inline:8px}}
+@media(prefers-reduced-motion:reduce){#plans .provider-group,#plans .flat-action button{transition:none}}
+
+/* Tighten the card action row and keep the price legible at 320px. */
+@media(min-width:761px){#plans .filter-rail{padding:14px}}
+#plans .provider-group>.flat-offer .flat-action{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#plans .provider-group>.flat-offer .flat-action>button{flex:1 1 120px;width:auto;order:2}
+#plans .provider-group>.flat-offer .flat-action>.package-options{display:flex;flex:1 1 140px;padding:0;order:1}
+#plans .provider-group>.flat-offer .flat-action>.package-options button{width:auto;flex:1;min-width:0;color:var(--accent-dark);background:var(--surface);border:1px solid var(--control-border);font-size:13px;line-height:1.3;padding:7px 10px}
+#plans .provider-group>.flat-offer .flat-action>.package-options button:hover{background:var(--md-sys-color-primary-container)}
+#plans .provider-group>.flat-offer .flat-monthly .monthly-unit{font-size:.56em;font-weight:600;letter-spacing:0;white-space:nowrap}
+@media(max-width:760px){
+ #plans .provider-group>.flat-offer.plan{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-areas:"provider provider provider monthly monthly monthly" "speed speed term term payment payment" "action action action action action action"}
+ #plans .provider-group>.flat-offer .flat-action>button{flex-basis:92px}
+ #plans .provider-group>.flat-offer .flat-action>.package-options{flex-basis:124px}
+ #plans .provider-group>.flat-offer .flat-action>.package-options button{font-size:12px;padding-inline:8px}
+}
+
+/* Keep the alternate-plan and compare actions in matching DOM and visual order. */
+#plans .provider-group>.flat-offer .flat-action>button,#plans .provider-group>.flat-offer .flat-action>.package-options{order:0}
