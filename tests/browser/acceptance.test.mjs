@@ -87,3 +87,19 @@ test('Material-inspired provider cards prioritize price and keep controls reacha
  }
  const g=page.locator('[data-provider-group="Alisha Link"]');await g.locator('[data-expand]').click();assert.equal(await g.locator('.provider-alternatives article').count(),3);await g.locator('[data-switch="o087"]').click();await g.locator(':scope > article button[data-id]').click();assert.equal(await page.locator('#trayText').textContent(),'1 package selected');await page.locator('#view').selectOption('all');assert.equal(await page.locator('#cards article').count(),25);assert.equal(await page.locator('#cards').getAttribute('data-view'),'all');
 }));
+
+test('Carbon migration registers real searchable discovery components',{timeout:120000},async()=>withBrowser(async(page,base)=>{
+ await page.goto(base+'/?selected=o001#plans');
+ // Real custom elements, not native controls restyled to resemble Carbon.
+ const components=await page.evaluate(()=>['cds-search','cds-combo-box','cds-combo-box-item'].map(name=>({name,registered:!!customElements.get(name)})));
+ assert.ok(components.every(c=>c.registered),'Official Carbon search and combo box must be registered: '+JSON.stringify(components));
+ const search=page.locator('cds-search#query'),location=page.locator('cds-combo-box#region');
+ assert.equal(await search.count(),1);
+ assert.equal(await location.count(),1);
+ assert.ok(await location.locator('cds-combo-box-item').filter({hasText:'Biratnagar'}).count()>0);
+ await location.getByRole('combobox').fill('Biratnagar');
+ await page.keyboard.press('ArrowDown');
+ await page.keyboard.press('Enter');
+ await page.getByText(/4 ISPs/).first().waitFor();
+ assert.equal(await page.locator('#trayText').textContent(),'1 package selected');
+}));
