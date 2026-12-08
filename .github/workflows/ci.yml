@@ -25,7 +25,10 @@ jobs:
       - name: Build public assets
         run: |
           node scripts/build.cjs
-          test "$(find dist -type f ! -path 'dist/assets/logos/*' | wc -l)" -eq 59
+          test "$(find dist -type f ! -path 'dist/assets/logos/*' | wc -l)" -eq 61
+          test -s dist/research/reconciled-tariffs-2026-12-08.json
+          test -s dist/research/district-evidence-2026-12-08.json
+          node -e 'const assert=require("node:assert/strict"),e=require("./dist/research/reconciled-tariffs-2026-12-08.json"),m=require("./dist/research/district-evidence-2026-12-08.json");assert.equal(e.regulatoryTariffs.length,151);assert.equal(e.retailObservations.length,35);assert.equal(m.rows.length,8008);assert.equal(new Set(m.rows.map(r=>r.legalName+"|"+r.district)).size,8008);assert.equal(m.rows.filter(r=>r.status!=="unknown").length,78);assert.ok(m.rows.every(r=>r.addressVerified===false));'
           test -s dist/assets/fonts/IBMPlexSans-Regular.woff2
           test -s dist/assets/fonts/LICENSE.txt
           test -s dist/carbon-foundations.css
