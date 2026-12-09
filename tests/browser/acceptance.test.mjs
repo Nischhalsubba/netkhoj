@@ -15,7 +15,7 @@ const published=publishedCatalog({...evidence,researchProviders:[...evidence.res
 const priced=(offers)=>new Set(offers.map(o=>o.isp)).size;
 assert.equal(allProviders.length,46);assert.equal(allOffers.length,330);assert.equal(published.offers.length,230);
 const routes=['/','/coverage.html','/providers/','/connection.html','/account.html','/reviews.html','/admin.html',...allProviders.map(p=>'/providers/'+D.slug(p.name)+'/'),'/research.html','/planner.html','/community.html','/evidence-review.html','/insights/','/districts/','/offline/'];
-const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.woff2':'font/woff2','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp'};
+const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.woff2':'font/woff2','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.svg':'image/svg+xml','.json':'application/json','.txt':'text/plain'};
 const digest=b=>createHash('sha256').update(b).digest('hex');
 async function withBrowser(fn){
  const server=createServer(async(req,res)=>{try{const u=new URL(req.url,'http://localhost');if(u.pathname.startsWith('/api/')){res.writeHead(503,{'Content-Type':'application/json'});res.end('{}');return}let p=path.resolve(root,'.'+decodeURIComponent(u.pathname));if(p!==root&&!p.startsWith(root+path.sep))throw Error();if((await stat(p)).isDirectory())p=path.join(p,'index.html');res.writeHead(200,{'Content-Type':mime[path.extname(p)]||'application/octet-stream'});res.end(await readFile(p))}catch{res.writeHead(404);res.end('Not found')}});
@@ -170,7 +170,25 @@ test('All generated social previews decode at 1200x630 and favicon loads at smal
  assert.equal(decoded.length,145);assert.ok(decoded.every(x=>x.w===1200&&x.h===630));
  const favicon=await page.locator('link[rel=icon]').getAttribute('href');assert.equal(favicon,'/assets/netkhoj-mark.svg');
  const dims=await page.evaluate(async src=>{const i=new Image();i.src=src;await i.decode();return [i.naturalWidth,i.naturalHeight]},favicon);assert.deepEqual(dims,[48,48]);
+ await page.goto(base+'/robots.txt');await page.setContent('<!doctype html><html lang="en"><head><title>Local social preview verification</title></head><body></body></html>');
  await page.evaluate(({pages,favicon})=>{document.body.replaceChildren();document.body.style.cssText='padding:16px;background:#f4f4f4;display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))';for(const route of ['/','/providers/vianet/','/districts/morang/','/guides/worldlink-vs-vianet/']){const p=pages.find(p=>p.route===route);if(!p)throw Error('Missing preview '+route);const img=document.createElement('img');img.src=p.image;img.alt=p.title;img.style.width='100%';document.body.append(img)}for(const size of [16,32,48]){const img=document.createElement('img');img.src=favicon;img.width=size;img.height=size;img.alt='NetKhoj favicon';document.body.append(img)}},{pages:manifest.pages,favicon});
  await page.evaluate(()=>Promise.all([...document.images].map(i=>i.decode())));
  const b=(await page.screenshot({type:'jpeg',quality:60,fullPage:true,animations:'disabled'})).toString('base64'),chunks=b.match(/.{1,6000}/g)||[];chunks.forEach((chunk,i)=>console.log('NETKHOJ_SOCIAL_PREVIEW_'+i+'_'+chunks.length+':'+chunk+':END_CHUNK'));
+}));
+
+test('Accessibility tree exposes landmarks, table names and keyboard focus without internal wrapper roles',{timeout:90000},async()=>withBrowser(async(page,base)=>{
+ await page.setViewportSize({width:320,height:900});
+ await page.goto(base+'/districts/achham/');await page.locator('.scroll > cds-table').first().waitFor();
+ assert.equal(await page.getByRole('main').count(),1);
+ assert.equal(await page.getByRole('heading',{level:1}).count(),1);
+ const region=page.getByRole('region',{name:'District service leads',exact:true});assert.equal(await region.count(),1);
+ assert.ok(await region.getByRole('row').count()>0);assert.ok(await region.getByRole('columnheader').count()>0);
+ const tree=await region.ariaSnapshot();assert.match(tree,/region "District service leads"/);assert.match(tree,/columnheader/);
+ await region.focus();assert.equal(await region.evaluate(e=>document.activeElement===e),true);
+ await page.goto(base+'/community.html');assert.equal(await page.getByRole('main').count(),1);assert.equal(await page.getByRole('heading',{name:'Community service reports'}).count(),1);
+ assert.equal(await page.locator('#communitySubmit').getByRole('button',{name:'Submit for moderation'}).count(),1);
+ assert.ok(await page.locator('#communityConsent').getByRole('checkbox').count()===1);
+ await page.locator('#navigationLanguageToggle').click();
+ await page.getByRole('heading',{level:1}).waitFor();assert.equal(await page.locator('html').getAttribute('lang'),'ne');
+ assert.equal(await page.locator('#communitySubmit').getByRole('button').count(),1);
 }));

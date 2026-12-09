@@ -142,3 +142,5 @@ UX-05/07/09: translated 415 additional UI strings with dynamic patterns, explici
 - Additional exact declaration consolidation, district search, account/review layout and asset whitespace optimization implemented. Runtime and byte verification pending.
 
 - First redesign exact-head all 12 rendered shards passed (1,764 route observations); later district-search test failure and asset expansion corrected at source. Additional localization, mocked community flows, social image/favicons decode and visual capture tests added. Final exact-head CI and manual AT remain open.
+
+- Added explicit favicon dimensions, social-preview MIME/isolated capture and accessible-tree checks. Full manual acceptance remains unexecuted; documented test protocol.
