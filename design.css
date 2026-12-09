@@ -69,13 +69,13 @@ body:has(#tray:not([hidden])) main{padding-block-end:var(--cds-spacing-12)}
 .compare-matrix cds-table-header-cell,.compare-matrix cds-table-cell{padding:var(--cds-spacing-04) var(--cds-spacing-05);border-block-end:1px solid var(--cds-border-subtle-01);vertical-align:top}
 .compare-matrix cds-table-cell:not([role=rowheader]){background:var(--cds-background);color:var(--cds-text-primary)}
 .compare-matrix cds-table-header-cell{background:var(--cds-layer-01);color:var(--cds-text-primary)}
-.compare-matrix cds-table-cell.criterion-winner{border-inline-start:var(--cds-spacing-02) solid var(--cds-support-success);font-weight:600}
-.winner-label{display:block;width:max-content;max-width:100%;margin-block-start:var(--cds-spacing-02);font-weight:400}
+.compare-matrix cds-table-cell.criterion-winner{border-inline-start:var(--cds-spacing-02) solid var(--cds-support-success)}
+.winner-label{display:block;width:max-content;max-width:100%;margin-block-start:var(--cds-spacing-02)}
 .difference-label{color:var(--cds-link-primary)}
-#filterDialogOptions{display:grid;gap:var(--cds-spacing-05);margin-block:var(--cds-spacing-05)}
+#filterDialogOptions{display:flex;flex-direction:column;gap:var(--cds-spacing-05);margin-block:var(--cds-spacing-05)}
 #filterDialogOptions>cds-select,#filterDialogOptions>cds-number-input{width:100%;min-width:0}
-#filterDialog cds-modal-footer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#filterDialog cds-modal-footer{display:flex}#filterDialog cds-modal-footer cds-button{flex:1;min-width:0}
 #filterDialog cds-modal-footer cds-button::part(button){width:100%;max-width:none;min-height:48px}
 #packageDialog .package-option{background:var(--cds-background);gap:var(--cds-spacing-03);padding:var(--cds-spacing-04)}
 #packageDialog .package-actions{gap:var(--cds-spacing-02)}
-@media(max-width:671px){#compare{padding-inline:0}#focusCriterion{flex-basis:100%}.compare-matrix cds-table-header-cell,.compare-matrix cds-table-cell{padding:var(--cds-spacing-03);min-width:9rem}.winner-label{width:auto}}
+@media(width < 672px){#compare{padding-inline:0}#focusCriterion{flex-basis:100%}.compare-matrix cds-table-header-cell,.compare-matrix cds-table-cell{padding:var(--cds-spacing-03);min-width:9rem}.winner-label{width:auto}}
