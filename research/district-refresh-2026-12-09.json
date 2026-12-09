@@ -1,0 +1,636 @@
+{
+  "observedOn": "2026-12-09",
+  "scope": "District-level public source refresh, not nationwide complete retail verification. All 77 districts have Nepal Telecom FTTH presence; Subisu reports mixed network presence across 77. Source retrieval may be cached; no exact address or current checkout claims.",
+  "regulatorySources": [
+    "https://nta.gov.np/license",
+    "https://www.nta.gov.np/content/approved-tarrif-list-of-isp",
+    "https://nta.gov.np/page/nta-rtdf-progress"
+  ],
+  "observations": [
+    {
+      "provider": "Sajilo Net",
+      "district": "Chitwan",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Kathmandu",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Bhaktapur",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Sunsari",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Morang",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Dhankuta",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Kaski",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Arghakhanchi",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Nawalparasi West",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Rupandehi",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Gulmi",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Palpa",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Udayapur",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Saptari",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Siraha",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Sankhuwasabha",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "district": "Terhathum",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://sajilonet.com.np/contact-us",
+      "note": "Named outlet in provider directory; residential serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Chitrawan Unique Net",
+      "district": "Chitwan",
+      "localities": [],
+      "kind": "area",
+      "source": "https://chitrawanunique.net.np/about",
+      "note": "Provider names Chitwan as operating service area since 2014; exact address unconfirmed.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Chitrawan Unique Net",
+      "district": "Nawalparasi East",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://chitrawanunique.net.np/contact",
+      "note": "Gaidakot branch; residential serviceability unconfirmed.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Alisha Link",
+      "district": "Chitwan",
+      "localities": [],
+      "kind": "area",
+      "source": "https://alishalink.com.np/",
+      "note": "Provider explicitly names operating areas; legacy undivided Nawalparasi claim is not assigned to either split district.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Alisha Link",
+      "district": "Makwanpur",
+      "localities": [],
+      "kind": "area",
+      "source": "https://alishalink.com.np/",
+      "note": "Provider explicitly names operating areas; legacy undivided Nawalparasi claim is not assigned to either split district.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Next Geekers",
+      "district": "Kathmandu",
+      "localities": [],
+      "kind": "area",
+      "source": "https://www.nextgeekers.com.np/plans",
+      "note": "Provider describes fiber service in named Kathmandu areas; full district-wide service not implied.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Firstlink",
+      "district": "Jhapa",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://firstlink.net.np/internet",
+      "note": "Residential fiber plans and Damak office documented; address availability not confirmed.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "iZone",
+      "district": "Morang",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://izone.net.np/contact-us/",
+      "note": "Urlabari office; not a named residential coverage area.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Konnect Nepal",
+      "district": "Morang",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://konnectnepal.com/contact/",
+      "note": "Biratnagar office; aggregate 23 district claim does not name districts.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "Shikhar Net",
+      "district": "Kailali",
+      "localities": [],
+      "kind": "branch",
+      "source": "https://shikharnet.com.np/contact.html",
+      "note": "Dhangadhi office; no full district coverage or verified current price asserted.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    }
+  ],
+  "rechecks": [
+    {
+      "provider": "Nepal Telecom",
+      "coverageSource": "https://www.ntc.net.np/services/fiber-to-the-home-ftth?r=KVlU61",
+      "planSource": "https://www.ntc.net.np/tariff/ftth-tariff?r=O8yx170",
+      "result": "FTTH table names 77 districts; tariff indexed, individual amounts not exhaustively compared.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Subisu",
+      "coverageSource": "https://subisu.net.np/about-us",
+      "planSource": "https://www.subisu.net.np/residential",
+      "result": "77 districts network presence; residential prices not independently extracted.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "WorldLink",
+      "coverageSource": "https://worldlink.com.np/branch-locator/",
+      "planSource": "https://worldlink.com.np/internet-plans/residential-broadband/",
+      "result": "Historical 75-district aggregate; complete identities unresolved. Older direct plan snapshot conflicts with newer listings.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Vianet",
+      "coverageSource": "https://www.vianet.com.np/networkcoverage/",
+      "planSource": "https://www.vianet.com.np/plans-and-prices/",
+      "result": "Coverage page images and indexed 90+ cities; no new district identities. Pricing direct retrieval unavailable.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Classic Tech",
+      "coverageSource": "https://classic.com.np/coverage/",
+      "planSource": "https://classic.com.np/residential",
+      "result": "Retrieved coverage claims 74 districts/103 outlets; no complete named list. Price recheck incomplete.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "DishHome",
+      "coverageSource": "https://www.dishhome.com.np/company",
+      "planSource": "https://dishhome.com.np/internet/plans",
+      "result": "General branch presence, not FTTH in every district; pricing not completely extracted.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Websurfer",
+      "coverageSource": "https://www.websurfer.com.np/internet-service-provider/websurfer-isp-in-nepal-Nepal",
+      "planSource": "https://websurfer.com.np/home_package",
+      "result": "Named offices indexed; existing branch evidence retained; plan refresh incomplete.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Fiberworld",
+      "coverageSource": "https://fiberworld.net.np/coverage",
+      "planSource": "https://fiberworld.net.np/plans",
+      "result": "Fourteen named districts match existing evidence; four home annual advertised prices match existing published references.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "CGNet",
+      "coverageSource": "https://cgnet.com.np/faq",
+      "planSource": "https://cgnet.com.np/wifi-six",
+      "result": "Coverage map not fully exposed; older cached prices conflict with newer observations, withheld from catalog.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "WiFi Nepal",
+      "coverageSource": "https://wifinepal.com.np/branches/",
+      "planSource": "https://wifinepal.com.np/plan/",
+      "result": "Branch locator and plan pages indexed; no complete row-level price or area recheck.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "TechMinds",
+      "coverageSource": null,
+      "planSource": "https://www.techminds.com.np/services/residential-plan/plan-details/100mbps-internet-only-for-12-month",
+      "result": "Official residential plan indexed; NTA institutional projects separate from home coverage.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Sajilo Net",
+      "coverageSource": "https://sajilonet.com.np/contact-us",
+      "planSource": "https://sajilonet.com.np/package-details/11",
+      "result": "17 named outlet districts re-extracted; branch-only. Price page indexed, complete price recheck pending.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Chitrawan Unique Net",
+      "coverageSource": "https://chitrawanunique.net.np/about",
+      "planSource": "https://chitrawanunique.net.np/plans",
+      "result": "Chitwan service and named branches reviewed; plan features exposed, amounts not exposed.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Alisha Link",
+      "coverageSource": "https://alishalink.com.np/",
+      "planSource": "https://alishalink.com.np/services.html",
+      "result": "Chitwan and Makwanpur confirmed as provider claims; ambiguous Nawalparasi remains unassigned. Full pricing not retrieved.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Next Geekers",
+      "coverageSource": "https://www.nextgeekers.com.np/coverage",
+      "planSource": "https://www.nextgeekers.com.np/plans",
+      "result": "Kathmandu service areas indexed; complete direct retrieval unavailable.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "NepaLink",
+      "coverageSource": "https://nepalink.com.np/about.html",
+      "planSource": "https://www.nepalink.com.np/plans.html",
+      "result": "Jhapa office and eastern Nepal claim; older page FUP conflicts with indexed no-FUP claim; pricing direct retrieval unavailable.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Firstlink",
+      "coverageSource": "https://firstlink.net.np/support",
+      "planSource": "https://firstlink.net.np/internet",
+      "result": "Damak, Jhapa contact and residential plans indexed; direct plan unavailable.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "iZone",
+      "coverageSource": "https://izone.net.np/contact-us/",
+      "planSource": "https://izone.net.np/",
+      "result": "Morang office, aggregate fiber claim only; pricing incomplete.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Konnect Nepal",
+      "coverageSource": "https://konnectnepal.com/contact/",
+      "planSource": "https://konnectnepal.com/home-plans/",
+      "result": "23 districts aggregate, Morang office; named service list incomplete.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "SmartLink",
+      "coverageSource": "https://smartlinkisp.com.np/faqs",
+      "planSource": "https://smartlinkisp.com.np/",
+      "result": "Kathmandu office, no new service area or price confirmation.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Everest Wireless",
+      "coverageSource": "https://ewnet.com.np/coverage",
+      "planSource": "https://ewnet.com.np/faq",
+      "result": "Coverage map and FAQ indexed; no new enumerated district verification.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Pokhara Internet",
+      "coverageSource": null,
+      "planSource": "https://pokharainternet.com.np/resident/",
+      "result": "Residential page indexed; existing Pokhara lead retained; no new full pricing.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Broadlink",
+      "coverageSource": "https://broadlink.com.np/office-locations/",
+      "planSource": "https://broadlink.com.np/broad-fiber/",
+      "result": "Office and FTTH service indexed; full residential coverage and price not confirmed.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Arrownet",
+      "coverageSource": "https://arrownet.com.np/about",
+      "planSource": null,
+      "result": "Kathmandu contact indexed; tariff and full named coverage not independently refreshed.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Namaste Net",
+      "coverageSource": "https://namaste.net.np/coverage",
+      "planSource": "https://namaste.net.np/internet-plans",
+      "result": "Named coverage and plans indexed; coverage direct retrieval unavailable; existing district claims retained.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Virtual Network",
+      "coverageSource": "https://vnetwork.com.np/about.html",
+      "planSource": "https://vnetwork.com.np/services.html",
+      "result": "Bara provider and residential service pages indexed; no new complete amount extraction.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Swift Network & Communications",
+      "coverageSource": "https://swiftnetwork.com.np/coverage/",
+      "planSource": "https://swiftnetwork.com.np/packages/",
+      "result": "Surkhet contact and plans indexed; coverage direct retrieval unavailable.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    },
+    {
+      "provider": "Shikhar Net",
+      "coverageSource": "https://shikharnet.com.np/contact.html",
+      "planSource": "https://shikharnet.com.np/plans.html",
+      "result": "Kailali office and fiber plans indexed; conflicting plan snapshots remain withheld.",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false
+    }
+  ],
+  "priceRechecks": [
+    {
+      "provider": "Fiberworld",
+      "speedMbps": 50,
+      "months": 12,
+      "amountNpr": 7500,
+      "variant": "Sweet Starter",
+      "source": "https://fiberworld.net.np/plans",
+      "taxTreatment": "unknown",
+      "status": "matches existing published reference; no duplicate created",
+      "currentRetailVerified": false
+    },
+    {
+      "provider": "Fiberworld",
+      "speedMbps": 100,
+      "months": 12,
+      "amountNpr": 9000,
+      "variant": "Family Joy",
+      "source": "https://fiberworld.net.np/plans",
+      "taxTreatment": "unknown",
+      "status": "matches existing published reference; no duplicate created",
+      "currentRetailVerified": false
+    },
+    {
+      "provider": "Fiberworld",
+      "speedMbps": 150,
+      "months": 12,
+      "amountNpr": 12000,
+      "variant": "Family Joy Pro",
+      "source": "https://fiberworld.net.np/plans",
+      "taxTreatment": "unknown",
+      "status": "matches existing published reference; no duplicate created",
+      "currentRetailVerified": false
+    },
+    {
+      "provider": "Fiberworld",
+      "speedMbps": 300,
+      "months": 12,
+      "amountNpr": 14000,
+      "variant": "300 Express",
+      "source": "https://fiberworld.net.np/plans",
+      "taxTreatment": "unknown",
+      "status": "matches existing published reference; no duplicate created",
+      "currentRetailVerified": false
+    },
+    {
+      "provider": "CGNet",
+      "speedMbps": 200,
+      "months": 12,
+      "amountNpr": 13500,
+      "variant": "Wi-Fi 6 Internet",
+      "source": "https://cgnet.com.np/wifi-six",
+      "taxTreatment": "VAT included; TSC not confirmed",
+      "status": "older retrieved snapshot; newer plan evidence differs; withheld",
+      "currentRetailVerified": false
+    },
+    {
+      "provider": "CGNet",
+      "speedMbps": 300,
+      "months": 12,
+      "amountNpr": 14500,
+      "variant": "Wi-Fi 6 Internet",
+      "source": "https://cgnet.com.np/wifi-six",
+      "taxTreatment": "VAT included; TSC not confirmed",
+      "status": "older retrieved snapshot; newer plan evidence differs; withheld",
+      "currentRetailVerified": false
+    },
+    {
+      "provider": "CGNet",
+      "speedMbps": 400,
+      "months": 12,
+      "amountNpr": 15500,
+      "variant": "Wi-Fi 6 Internet",
+      "source": "https://cgnet.com.np/wifi-six",
+      "taxTreatment": "VAT included; TSC not confirmed",
+      "status": "older retrieved snapshot; newer plan evidence differs; withheld",
+      "currentRetailVerified": false
+    },
+    {
+      "provider": "CGNet",
+      "speedMbps": 600,
+      "months": 12,
+      "amountNpr": 17500,
+      "variant": "Wi-Fi 6 Internet",
+      "source": "https://cgnet.com.np/wifi-six",
+      "taxTreatment": "VAT included; TSC not confirmed",
+      "status": "older retrieved snapshot; newer plan evidence differs; withheld",
+      "currentRetailVerified": false
+    },
+    {
+      "provider": "WorldLink",
+      "speedMbps": 200,
+      "months": 3,
+      "amountNpr": 3450,
+      "variant": "Residential broadband",
+      "source": "https://worldlink.com.np/internet-plans/residential-broadband/",
+      "taxTreatment": "TSC included; VAT extra",
+      "status": "older retrieved snapshot; exact current bundle and validity unresolved; withheld",
+      "currentRetailVerified": false
+    }
+  ],
+  "additionalProviders": [
+    {
+      "name": "Shikhar Net",
+      "legalName": "Shikhar Net Pvt. Ltd.",
+      "source": "https://shikharnet.com.np/plans.html",
+      "coverage": null,
+      "policy": "No FUP advertised; exact plan terms and current prices unconfirmed"
+    }
+  ],
+  "institutionalProjectNote": "NTA RTDF completed district project list includes WorldLink, Vianet, TechMinds, Mercantile, Subisu and Nepal Telecom. Institutional network projects are not evidence of residential retail availability; do not import as household coverage."
+}

@@ -1,7 +1,14 @@
 'use strict';
 const area=document.getElementById('area'),rows=document.getElementById('coverageRows'),status=document.getElementById('coverageStatus'),D=window.NetKhojDiscovery;
-const labels={'area-lead':'Recorded area lead','general-lead':'General coverage lead','unknown':'Coverage not documented','no-recorded-match':'No recorded area match'};
-const providers=window.NETKHOJ_PUBLISHED?.providers||window.DATA.providers;
-const picker=D.createLocationPicker(area,render,{providers});
-function render(){const leads=new Map(D.regionalMatches((window.NETKHOJ_PUBLISHED?.providers||window.DATA.providers),picker.value).map(x=>[x.provider,x]));const result=D.coverageLeads((window.NETKHOJ_PUBLISHED?.providers||window.DATA.providers),picker.value).map(p=>{const lead=leads.get(p.name);return lead?{...p,status:lead.kind==='branch'?'general-lead':'area-lead',coverage:lead.areas.join(', ')+' — '+lead.note}:p}).sort((a,b)=>({ 'area-lead':0,'general-lead':1,'unknown':2,'no-recorded-match':3}[a.status]-{ 'area-lead':0,'general-lead':1,'unknown':2,'no-recorded-match':3}[b.status]));rows.replaceChildren();const counts=result.filter(p=>p.status==='area-lead').length;status.textContent=D.locationPickerChoices(picker.value).length?'Choose the district or area type before checking coverage.':picker.value.trim()?counts+' recorded area leads · '+result.length+' directory entries; address availability unconfirmed.':'Enter an area to prioritize recorded coverage leads.';for(const p of result){const card=document.createElement('cds-tile');card.className='coverage-tile';const label=document.createElement('p');label.className='eyebrow';label.textContent=labels[p.status];const title=document.createElement('h2'),link=document.createElement('a');link.href='/providers/'+D.slug(p.name)+'/';link.textContent=p.name;title.append(link);const note=document.createElement('p');note.textContent=p.coverage??'No coverage evidence in archive.';card.append(label,title,note);rows.append(card)}}
+const providers=[...new Map([...window.DATA.providers,...(window.NETKHOJ_PUBLISHED?.providers||[])].map(p=>[p.name,p])).values()];
+const picker=D.createDistrictPicker(area,render,{providers});
+function render(){
+ const district=picker.value;
+ const leads=district?D.regionalMatches(providers,district):[];
+ const result=district?leads.sort((a,b)=>Number(b.kind==='area')-Number(a.kind==='area')||a.provider.localeCompare(b.provider)):providers.map(p=>({provider:p.name,kind:'directory',source:p.source,note:'Choose a district to filter service evidence.'}));
+ const areaCount=leads.filter(x=>x.kind==='area').length;
+ status.textContent=district?areaCount+' documented district service leads · '+(leads.length-areaCount)+' branch-only leads; confirm exact address.':'Choose one of the documented districts to filter providers.';
+ rows.replaceChildren();
+ for(const p of result){const card=document.createElement('cds-tile');card.className='coverage-tile';const label=document.createElement('p');label.className='eyebrow';label.textContent=p.kind==='area'?'District service lead':p.kind==='branch'?'Branch only — service unconfirmed':'ISP directory';const title=document.createElement('h2'),link=document.createElement('a');link.href='/providers/'+D.slug(p.provider)+'/';link.textContent=p.provider;title.append(link);const note=document.createElement('p');note.textContent=p.note||'Confirm service at your address.';card.append(label,title,note);if(/^https?:\/\//.test(p.source||'')){const evidence=document.createElement('a');evidence.href=p.source;evidence.target='_blank';evidence.rel='noopener noreferrer';evidence.textContent='Source';card.append(evidence)}rows.append(card)}
+}
 picker.set('');render();

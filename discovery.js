@@ -104,6 +104,28 @@
   const suffix=value=>status(value)==='unknown'?' · Coverage unconfirmed':status(value)==='branch'?' · Branch lead only':'';
   return {options,choices,status,label:value=>locationPickerLabel(value)+(groupChoices.has(value)?'':suffix(value)),choiceLabel:value=>locationChoiceLabel(value)+suffix(value)};
  }
+ // District-only public picker. Keep full geographic source data for evidence mapping and legacy links.
+ function districtOptions(providers=[]){
+  return [...geoOptions].filter(([value,m])=>m.kind==='district'&&regionalMatches(providers,value).some(e=>e.kind==='area')).map(([value,m])=>({value,label:m.name})).sort((a,b)=>a.label.localeCompare(b.label));
+ }
+ function canonicalDistrict(value){
+  const q=norm(value);if(!q||q==='all nepal')return '';
+  const direct=[...geoOptions].find(([k,m])=>m.kind==='district'&&(norm(k)===q||norm(m.name)===q));
+  if(direct)return direct[0];
+  const meta=locationMeta.get(canonicalRegion(value));if(meta?.kind==='local')return meta.row.district+' district';
+  const legacy=[...geoOptions].filter(([k,m])=>m.kind==='district'&&(places[m.name]||[]).some(x=>norm(x)===q));
+  return legacy.length===1?legacy[0][0]:'';
+ }
+ function createDistrictPicker(combo,onChange,{allNepal=true,providers=[]}={}){
+  const districts=districtOptions(providers),valid=new Set(districts.map(d=>d.value));let chosen='';
+  const choices=allNepal?[{value:'All Nepal',label:'All Nepal'},...districts]:districts;
+  combo.removeAttribute('allow-custom-value');
+  combo.shouldFilterItem=({item,inputValue})=>{const value=item?.getAttribute('value');return value==='All Nepal'?norm('All Nepal').includes(norm(inputValue)):districts.some(d=>d.value===value&&norm(d.label).includes(norm(inputValue)))};
+  combo.replaceChildren(...choices.map(d=>{const item=document.createElement('cds-combo-box-item');item.setAttribute('value',d.value);item.textContent=d.label;return item}));
+  function set(value){const district=canonicalDistrict(value);chosen=valid.has(district)?district:'';combo.value=chosen||(allNepal?'All Nepal':'')}
+  combo.addEventListener('cds-combo-box-selected',e=>{const raw=String(e.detail?.item?.value??e.detail?.value??combo.value??'');set(raw);onChange()});
+  return {get value(){return chosen},set};
+ }
  function createLocationPicker(combo,onChange,{allNepal=false,providers=[]}={}){
   let secondary=null,chosen='';
   const visibility=locationVisibility(providers);
@@ -150,7 +172,17 @@
  };
  // Local evidence is scoped by district and official local-level code.
  // A district claim never implies serviceability in every municipality.
- const officialCoverageAudit=typeof module==='object'&&module.exports?require('./research/reconciled-tariffs-2026-12-08.json').officialCoverageAudit:(globalThis.NetKhojOfficialCoverage||{counts:[],observations:[]});
+ const baseOfficialCoverageAudit=typeof module==='object'&&module.exports?require('./research/reconciled-tariffs-2026-12-08.json').officialCoverageAudit:(globalThis.NetKhojOfficialCoverage||{counts:[],observations:[]});
+ const districtRefresh=typeof module==='object'&&module.exports?require('./research/district-refresh-2026-12-09.json'):(globalThis.NetKhojDistrictRefresh||{observations:[],additionalProviders:[]});
+ const freshObservations=districtRefresh.observations||[];
+ const observationKey=e=>JSON.stringify([e.provider,e.district,e.kind]);
+ const freshKeys=new Set(freshObservations.map(observationKey));
+ const combinedObservations=[...freshObservations,...(baseOfficialCoverageAudit.observations||[]).filter(e=>!freshKeys.has(observationKey(e))||e.localities?.length||e.localCodes?.length)];
+ const affected=new Set(freshObservations.map(e=>e.provider));
+ const combinedCounts=(baseOfficialCoverageAudit.counts||[]).map(c=>affected.has(c.provider)?{...c,namedDistrictCount:new Set(combinedObservations.filter(e=>e.provider===c.provider).map(e=>e.district)).size}:c);
+ for(const name of affected)if(!combinedCounts.some(c=>c.provider===name)){const rows=combinedObservations.filter(e=>e.provider===name);combinedCounts.push({provider:name,namedDistrictCount:new Set(rows.map(e=>e.district)).size,reportedDistrictCount:null,scope:'Named area or branch records; serviceability not confirmed',source:rows[0].source,observedOn:districtRefresh.observedOn,addressVerified:false})}
+ const officialCoverageAudit={...baseOfficialCoverageAudit,observations:combinedObservations,counts:combinedCounts};
+
  const scopedCoverage=[
   {provider:'Subisu',district:'Lalitpur',localCodes:['30802'],kind:'area',source:'https://subisu.net.np/blog-detail/top-5-benefits-of-using-optical-fiber-internet-in-nepal',note:'Provider historical FTTH statement names Lalitpur; confirm current service at the address.',observedOn:'2026-12-08'},
   {provider:'Subisu',allDistricts:true,kind:'area',source:'https://subisu.net.np/about-us',note:'Provider claims presence in all 77 districts; not municipality or address availability.',observedOn:'2026-12-08'},
@@ -194,7 +226,7 @@
   return result;
  }
 
- return {coverageLeads,slug,addressEvidence,providerMark,regionalMatches,locationOptions,locationLabel,locationFilter,canonicalRegion,locationPickerOptions,locationPickerLabel,locationPickerChoices,locationPickerFilter,createLocationPicker,locationVisibility,scopedCoverage,officialCoverageAudit,geographyCounts:geography.counts||{},geoOptions};
+ return {districtRefresh,districtOptions,canonicalDistrict,createDistrictPicker,coverageLeads,slug,addressEvidence,providerMark,regionalMatches,locationOptions,locationLabel,locationFilter,canonicalRegion,locationPickerOptions,locationPickerLabel,locationPickerChoices,locationPickerFilter,createLocationPicker,locationVisibility,scopedCoverage,officialCoverageAudit,geographyCounts:geography.counts||{},geoOptions};
 });
 
 /* Shared archive shortlist on generated provider catalog pages. No verified-mode writes. */
