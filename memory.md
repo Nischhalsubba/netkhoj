@@ -556,3 +556,11 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-09 — PR #59 CI repair
 - Exact-head 17a1128 CI run #258 (48229312508): 173/173 core tests passed, PostgreSQL/RLS and build passed, 19/21 browser tests passed. Brand regression timed out at Subisu because the archive dataset has zero Subisu offers; the research catalog contains its priced card (confirmed by axe's rendered Subisu button finding). Corrected only the brand test's initial catalog mode to research, preserving every original assertion; no fixture prices invented. Axe reported 12 tertiary View plans buttons with insufficient contrast against brand tints. Added a neutral Carbon background underneath the tertiary button host in the cards, keeping brand surfaces, button labels, Carbon internal hover/focus/active/disabled states and all accessibility assertions unchanged. Fresh full exact-head CI required; no claim of resolution before results. No data, hosting or migration changes.
+
+
+## 2026-12-09 — National ISP metric sorting (candidate)
+- Base 6693eee9e60cd96ad41b04129f8138548dedbd77. Extended existing Carbon Sort by selector with national subscription count and market-share sorting, both directions; unknowns last, no invented customer counts. Default unchanged. Provider and all-package views preserve choices; national sort disables grouping and choosing a group resets it. Directory and unpriced rows show dated metrics when applicable.
+- Files: core.js, app.js, index.html, tests/isp-metric-sorting.test.cjs, docs/isp-metric-sorting-2026-12-09.md, README.md, memory.md.
+- Evidence: official NTA September 2026 fixed broadband Table 2.5, 20 individually reported providers; latest Kartik table not retrieved, screenshot unavailable. See dated source doc.
+- Actual verification: original comparator reproduced failing popularity order; six targeted JS checks passed against modified core in isolated execution, app.js syntax parsed. Added Node test suite (including URL round trip); full CI and rendered/browser QA not yet run in this session. Local checkout blocked by DNS. Do not claim completion or merge until exact-head CI passes. No deployment or migration.
+- Pending: latest primary report, ongoing ingestion, growth, regional metrics, comparable fee/performance/review data and provider analytics history.
