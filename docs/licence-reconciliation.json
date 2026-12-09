@@ -591,7 +591,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-89",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Shikhar Net"
     },
     {
       "name": "Shangrila Informatics pvt. Ltd.",
@@ -2372,5 +2373,63 @@
       ]
     ],
     "missingExpiry": 103
+  },
+  "regionalProfileReconciliation": {
+    "reviewedOn": "2026-12-09",
+    "source": "https://nta.gov.np/license",
+    "scope": "Official indexed directory count 103 Internet with Email plus one Rural ISP; stored roster entries remain research-reconciled, not individually live-verified. New profile aliases match existing exact legal names/licence numbers; source pages establish brands, not current licence expiry.",
+    "profiles": [
+      {
+        "brand": "GRS Link",
+        "legalName": "G.R.S. Link Internet Service Pvt. Ltd.",
+        "source": "https://grslink.com.np/"
+      },
+      {
+        "brand": "Broad Band Nepal",
+        "legalName": "Broad Band Nepal Pvt. Ltd.",
+        "source": "https://broadbandnepal.com.np/"
+      },
+      {
+        "brand": "Everest Link",
+        "legalName": "Everest Link Pvt. Ltd.",
+        "source": "https://everestlink.com.np/services/wireless-internet.html"
+      },
+      {
+        "brand": "EastLink",
+        "legalName": "EastLink Technology Pvt. Ltd.",
+        "source": "https://eastlink.net.np/residential-plan/"
+      },
+      {
+        "brand": "Janaki Net Link",
+        "legalName": "Janaki Net Link Pvt. Ltd.",
+        "source": "https://janaki.net.np/"
+      },
+      {
+        "brand": "Nimble Network",
+        "legalName": "Nimble Network Pvt. Ltd.",
+        "source": "https://nimble.net.np/"
+      },
+      {
+        "brand": "Kisan Net",
+        "legalName": "Kisan Net Pvt. Ltd.",
+        "source": "https://kisan.net.np/internet"
+      },
+      {
+        "brand": "Sahaj Network",
+        "legalName": "Sahaj Network Pvt. Ltd.",
+        "source": "https://sahaj.com.np/"
+      },
+      {
+        "brand": "Dolphin Net",
+        "legalName": "Dolphin Network Pvt. Ltd.",
+        "source": "https://www.dolphinnet.com.np/"
+      },
+      {
+        "brand": "Bizz Net",
+        "legalName": "Zishan Network Pvt. Ltd.",
+        "source": "https://www.zishannetwork.com.np/"
+      }
+    ],
+    "currentValidityVerified": false
   }
 }
