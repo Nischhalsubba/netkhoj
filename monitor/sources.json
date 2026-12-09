@@ -142,5 +142,137 @@
     "url": "https://izone.net.np/",
     "approved": false,
     "reviewedOn": null
+  },
+  {
+    "provider": "Namaste Net",
+    "url": "https://namaste.net.np/internet-plans",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Virtual Network",
+    "url": "https://vnetwork.com.np/",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Swift Network & Communications",
+    "url": "https://swiftnetwork.com.np/packages/",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Shikhar Net",
+    "url": "https://shikharnet.com.np/plans.html",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "GRS Link",
+    "url": "https://grslink.com.np/",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Broad Band Nepal",
+    "url": "https://broadbandnepal.com.np/",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Everest Link",
+    "url": "https://everestlink.com.np/services/wireless-internet.html",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "EastLink",
+    "url": "https://eastlink.net.np/residential-plan/",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Janaki Net Link",
+    "url": "https://janaki.net.np/",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Nimble Network",
+    "url": "https://nimble.net.np/",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Kisan Net",
+    "url": "https://kisan.net.np/internet",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Sahaj Network",
+    "url": "https://sahaj.com.np/",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Dolphin Net",
+    "url": "https://www.dolphinnet.com.np/",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Bizz Net",
+    "url": "https://www.zishannetwork.com.np/",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Bihunkot Internet",
+    "url": "https://bihunkotinternet.com.np/internet",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Oasis Broadband",
+    "url": "https://www.oasis-internet.net/index.php?show=residential-internet",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "BIG NET",
+    "url": "https://bigmarshyangdi.net.np/",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Mercantile",
+    "url": "https://www.mercantile.com.np/internet_introduction.php",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "World Fiber Net",
+    "url": "https://worldfibernet.net.np/",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "NTA licence directory",
+    "url": "https://nta.gov.np/license",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "NTA MIS index",
+    "url": "https://nta.gov.np/mispdf",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "NTA approved tariff index",
+    "url": "https://www.nta.gov.np/content/approved-tarrif-list-of-isp",
+    "approved": false,
+    "reviewedOn": null
   }
 ]

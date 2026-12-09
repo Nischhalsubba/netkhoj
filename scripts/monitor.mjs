@@ -45,8 +45,8 @@ export function acceptObservation(prior,obs,review){
 async function main(){
  const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
  const read=async file=>JSON.parse(await readFile(path.join(root,file),'utf8'));
- const [data,entries,prior]=await Promise.all([read('data.json'),read('monitor/sources.json'),read('monitor/baseline.json')]);
- const urls=new Set([...data.providers,...data.offers].map(x=>x.source).filter(x=>typeof x==='string'));
+ const [data,entries,prior,refresh,reconciled]=await Promise.all([read('data.json'),read('monitor/sources.json'),read('monitor/baseline.json'),read('research/district-refresh-2026-12-09.json'),read('research/reconciled-tariffs-2026-12-08.json')]);
+ const urls=new Set([...data.providers,...data.offers,...(refresh.additionalProviders||[]),...(reconciled.researchProviders||[])].map(x=>x.source).filter(x=>typeof x==='string'));for(const url of ['https://nta.gov.np/license','https://nta.gov.np/mispdf','https://www.nta.gov.np/content/approved-tarrif-list-of-isp'])urls.add(url);
  const r=await monitorSources(entries,prior,{allowedUrls:urls,delayMs:1000});
  const report={generatedAt:new Date().toISOString(),notice:'Content observations only. No price extraction, verification or publication. Changed/unavailable pages require human review.',...r};
  const out=path.join(root,'monitor-output');await mkdir(out,{recursive:true});await writeFile(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');
