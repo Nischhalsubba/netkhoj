@@ -1,0 +1,188 @@
+{
+  "observedOn": "2026-12-09",
+  "scope": "NTA Table 2.5 national fixed broadband subscriptions. Counts are reported connections, not unique people. BS report periods are retained, not calendar month-end assumptions. Direct parsed primary PDFs; screenshot retrieval failed. The changes describe reported counts, not independent measurements or growth causation. Latest Kartik table not retrieved. Use reported total as denominator; rounding and table reconciliation differences retained explicitly.",
+  "periods": [
+    {
+      "periodBS": "Ashadh 2083",
+      "publishedOn": "2026-07-17",
+      "source": "https://old.nta.gov.np/uploads/contents/MIS%20_Ashadh%202083.pdf#page=11",
+      "reportedNationalTotal": 3573955,
+      "other": 18688,
+      "providers": [
+        {
+          "provider": "Arrownet",
+          "subscriptions": 14302
+        },
+        {
+          "provider": "Broadlink",
+          "subscriptions": 54237
+        },
+        {
+          "provider": "CGNet",
+          "subscriptions": 93534
+        },
+        {
+          "provider": "Chitrawan Unique Net",
+          "subscriptions": 6414
+        },
+        {
+          "provider": "Classic Tech",
+          "subscriptions": 292922
+        },
+        {
+          "provider": "DishHome",
+          "subscriptions": 374218
+        },
+        {
+          "provider": "Everest Wireless",
+          "subscriptions": 14944
+        },
+        {
+          "provider": "Fiberworld",
+          "subscriptions": 39772
+        },
+        {
+          "provider": "Firstlink",
+          "subscriptions": 9472
+        },
+        {
+          "provider": "Konnect Nepal",
+          "subscriptions": 22035
+        },
+        {
+          "provider": "Nepal Telecom",
+          "subscriptions": 422304
+        },
+        {
+          "provider": "Pokhara Internet",
+          "subscriptions": 10214
+        },
+        {
+          "provider": "Sajilo Net",
+          "subscriptions": 43903
+        },
+        {
+          "provider": "SmartLink",
+          "subscriptions": 11302
+        },
+        {
+          "provider": "Subisu",
+          "subscriptions": 268622
+        },
+        {
+          "provider": "TechMinds",
+          "subscriptions": 118678
+        },
+        {
+          "provider": "Vianet",
+          "subscriptions": 373851
+        },
+        {
+          "provider": "Websurfer",
+          "subscriptions": 173736
+        },
+        {
+          "provider": "WiFi Nepal",
+          "subscriptions": 118778
+        },
+        {
+          "provider": "WorldLink",
+          "subscriptions": 1092029
+        }
+      ],
+      "namedSum": 3555267,
+      "reportedReconciliationDifference": 0
+    },
+    {
+      "periodBS": "Ashoj 2083",
+      "publishedOn": "2026-11-03",
+      "source": "https://nta.gov.np/uploads/contents/MIS_Ashoj_2083.pdf#page=11",
+      "reportedNationalTotal": 3597063,
+      "other": 21214,
+      "providers": [
+        {
+          "provider": "Arrownet",
+          "subscriptions": 14562
+        },
+        {
+          "provider": "Broadlink",
+          "subscriptions": 35541
+        },
+        {
+          "provider": "CGNet",
+          "subscriptions": 95818
+        },
+        {
+          "provider": "Chitrawan Unique Net",
+          "subscriptions": 7310
+        },
+        {
+          "provider": "Classic Tech",
+          "subscriptions": 306176
+        },
+        {
+          "provider": "DishHome",
+          "subscriptions": 375960
+        },
+        {
+          "provider": "Everest Wireless",
+          "subscriptions": 15316
+        },
+        {
+          "provider": "Fiberworld",
+          "subscriptions": 39803
+        },
+        {
+          "provider": "Firstlink",
+          "subscriptions": 8432
+        },
+        {
+          "provider": "Konnect Nepal",
+          "subscriptions": 26642
+        },
+        {
+          "provider": "Nepal Telecom",
+          "subscriptions": 401190
+        },
+        {
+          "provider": "Pokhara Internet",
+          "subscriptions": 10375
+        },
+        {
+          "provider": "Sajilo Net",
+          "subscriptions": 47277
+        },
+        {
+          "provider": "SmartLink",
+          "subscriptions": 9342
+        },
+        {
+          "provider": "Subisu",
+          "subscriptions": 273770
+        },
+        {
+          "provider": "TechMinds",
+          "subscriptions": 109032
+        },
+        {
+          "provider": "Vianet",
+          "subscriptions": 380706
+        },
+        {
+          "provider": "Websurfer",
+          "subscriptions": 173901
+        },
+        {
+          "provider": "WiFi Nepal",
+          "subscriptions": 120996
+        },
+        {
+          "provider": "WorldLink",
+          "subscriptions": 1123700
+        }
+      ],
+      "namedSum": 3575849,
+      "reportedReconciliationDifference": 0
+    }
+  ]
+}

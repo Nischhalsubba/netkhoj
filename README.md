@@ -72,3 +72,5 @@ Additional roadmap preferences: customizable comparison fields/visible package c
 Regional follow-up: Ultranet and Sky Broadband profiles, six named district leads, 15 withheld observations. Public evidence review at /evidence-review.html and generated /research/review-inventory.json; no current price promotions or growth metrics inferred.
 
 Community reporting preview: /community.html with prepared migration 007 and feature-flagged API, moderation and minimum-three-account aggregate logic. Not activated. Annual shown-payment projections and bilingual navigation controls added; full Nepali localization and actual deployment QA pending. See [community handover](docs/community-reporting-2026-12-09.md).
+
+Historical NTA fixed broadband comparison added: Ashadh and Ashoj 2083 Table 2.5 text-extracted records, 20 matching providers, raw JSON and change ranking. No current Kartik or full month-by-month history. Twice-weekly source monitor job gated by explicit repository variable and exact-source approvals; neither activated here.
