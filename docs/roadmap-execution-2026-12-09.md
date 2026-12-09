@@ -138,3 +138,5 @@ UX-05/07/09: translated 415 additional UI strings with dynamic patterns, explici
 
 ## Shared redesign follow-up
 - Targeted CSS consolidation and shared workspace/profile/directory/guide refinements with table ancestry fix; see docs/design-consolidation-2026-12-09.md. UX-01/02/04/05/06/08/09 partial until fresh exact-head verification; full localization and performance remain open. Indexing and evidence unchanged.
+
+- Additional exact declaration consolidation, district search, account/review layout and asset whitespace optimization implemented. Runtime and byte verification pending.
