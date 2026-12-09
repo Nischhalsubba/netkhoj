@@ -735,7 +735,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-103",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Virtual Network"
     },
     {
       "name": "Sky Broadband Pvt. Ltd.",
@@ -1275,7 +1276,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-175",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Swift Network & Communications"
     },
     {
       "name": "D.G. Link Network Pvt. Ltd.",
@@ -1495,7 +1497,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-196",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Namaste Net"
     }
   ],
   "registerReportedRuralISP": 1,
