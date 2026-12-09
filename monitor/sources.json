@@ -274,5 +274,17 @@
     "url": "https://www.nta.gov.np/content/approved-tarrif-list-of-isp",
     "approved": false,
     "reviewedOn": null
+  },
+  {
+    "provider": "Ultranet",
+    "url": "https://ultranet.com.np/plans",
+    "approved": false,
+    "reviewedOn": null
+  },
+  {
+    "provider": "Sky Broadband",
+    "url": "https://skybroadband.com.np/residential-plan/",
+    "approved": false,
+    "reviewedOn": null
   }
 ]
