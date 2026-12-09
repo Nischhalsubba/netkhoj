@@ -533,3 +533,6 @@ Append a dated entry for every code/config/schema/data change in the SAME commit
 
 ### 2026-12-09 — Regression follow-up
 - PR #55 initial exact-head run 48207715546: core 169/169, PostgreSQL and build passed; browser 13/18 passed. Tablet geometry and revised directory/archived contracts passed; five failures remained: mobile first-provider visibility (390 px), three mobile smoke tests, and an ambiguous selector for the Carbon data source host. Compact mobile evidence toolbar and disambiguate Carbon select test locator. Original visibility assertions and source disclosure retained. Fresh CI required; no deployment or production migration.
+
+### 2026-12-09 — Regional research intake
+- Added `research/regional-provider-intake-2026-12-09.json`: 40 provider-plan observations (33 posted amounts, seven without a price), five providers, separate residential/SME/enterprise/unknown segments, enquiry sources and office leads. Shikhar pages conflict or were accessible only through indexed text; EastLink older crawl reports historical taxes; Konnect low speeds and SME terms separated; SmartLink missing speed or term; Everest FAQ lacks plan-specific amounts. All remain withheld pending review, not imported into public/verified comparison data; no office lead interpreted as address availability. In-memory count and uniqueness validation passed. No production changes.
