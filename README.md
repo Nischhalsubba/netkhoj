@@ -76,3 +76,5 @@ Community reporting preview: /community.html with prepared migration 007 and fea
 Historical NTA fixed broadband comparison added: Ashadh and Ashoj 2083 Table 2.5 text-extracted records, 20 matching providers, raw JSON and change ranking. No current Kartik or full month-by-month history. Twice-weekly source monitor job gated by explicit repository variable and exact-source approvals; neither activated here.
 
 Brand refinement follow-up: shared NetKhoj identity, reference-backed ISP accents, official Content Switcher, compact responsive filtering, expanded bilingual labels and clear no-result recovery. Carbon MCP source audit documented; rendered verification remains pending.
+
+Screenshot follow-up: selected plans use explicit added/remove button state without an extra card outline. Price details use a separate Carbon dialog. Desktop filters remain sticky with their own scrolling when needed. Nepal Telecom logo is withheld pending written consent.

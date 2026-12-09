@@ -89,3 +89,6 @@ IBM Carbon MCP source-level guidance and audit used. Shared NetKhoj brand styles
 
 ## Carbon brand refinement
 Post-brand Carbon MCP source audit reported 90 findings across ten files (including new brand.css); remaining mostly composition/layout and older typography heuristics. Follow-up fixes provider accent specificity, logo contrast backing, legacy type aliases, empty-state recovery, mobile filter summary, and bilingual labels. Added four source-review leads without promoting them to household availability, verified price or mapped profile. 45/104 links unchanged. No manual CI or rendered QA.
+
+## Screenshot-driven card and filter refinement
+Removed persistent selected-card outline, reorganized prices and natural-height metrics, moved source details into a Carbon passive modal, made desktop filter rail sticky with viewport/tray clearance. Nepal Telecom logo remains consent-gated. UX-03/04/05/09 remain partial until rendered QA; no price, coverage or selection model changes.
