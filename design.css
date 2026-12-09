@@ -144,3 +144,5 @@ body:has(#tray:not([hidden])) main{padding-block-end:var(--cds-spacing-12)}
 
 .comparison-export{display:flex;flex-wrap:wrap;align-items:center;gap:var(--cds-spacing-04);margin-block:var(--cds-spacing-05)}
 @media print{body{padding:0;color:#000;background:#fff}header,footer,.comparison-tools,.comparison-footer,.comparison-export,.sticky,.browse-guide,#compare cds-button{display:none!important}main{padding:0;max-width:none}#compare{border:0;padding:0}#comparison{overflow:visible}#comparison .criterion-label{display:none}#comparison cds-table{min-width:0}#comparison cds-table-cell,#comparison cds-table-header-cell{overflow-wrap:anywhere;max-width:100%}#comparison cds-table-row{break-inside:avoid}}
+
+.comparison-settings{margin-block:var(--cds-spacing-04)}.comparison-settings-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--cds-spacing-05)}#comparisonColumnOptions{display:grid;gap:var(--cds-spacing-03);margin-block:var(--cds-spacing-03)}@media(max-width:672px){.comparison-settings-grid{grid-template-columns:1fr}}@media print{.comparison-settings{display:none!important}}
