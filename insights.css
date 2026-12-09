@@ -1,8 +1,8 @@
 /* Carbon composition for evidence and planning pages. */
 .insight-grid,.district-grid,.planner-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:var(--cds-spacing-05);margin-block:var(--cds-spacing-05)}
-.insight-stat{padding:var(--cds-spacing-05);background:var(--cds-layer-01)}
+.insight-stat{padding:var(--cds-spacing-05);background:var(--cds-layer-01);border-block-start:1px solid var(--cds-border-subtle-01)}
 .insight-stat strong{font-size:var(--nk-type-heading-05);font-weight:var(--nk-weight-regular);color:var(--cds-text-primary)}
-.district-grid a{display:block;padding:var(--cds-spacing-04);border:1px solid var(--cds-border-subtle-01);background:var(--cds-layer-01)}
+.district-grid a{display:flex;align-items:center;min-block-size:var(--cds-spacing-09);padding:var(--cds-spacing-04);border-block-end:1px solid var(--cds-border-subtle-01);background:var(--cds-layer-01);color:var(--cds-link-secondary)}.district-grid a:hover{background:var(--cds-layer-hover-01)}
 main>section.panel{margin-block:var(--cds-spacing-06)}
 .planner-actions{display:flex;flex-wrap:wrap;gap:var(--cds-spacing-04);margin-block:var(--cds-spacing-05)}
 .planner-result{padding:var(--cds-spacing-04);margin-block:var(--cds-spacing-03);border:1px solid var(--cds-border-subtle-01)}

@@ -16,12 +16,12 @@ function render(title,kicker){
  const line=(x1,y1,x2,y2,width,c)=>{const r=width/2,dx=x2-x1,dy=y2-y1,den=dx*dx+dy*dy||1;for(let y=Math.floor(Math.min(y1,y2)-r-1);y<=Math.ceil(Math.max(y1,y2)+r+1);y++)for(let x=Math.floor(Math.min(x1,x2)-r-1);x<=Math.ceil(Math.max(x1,x2)+r+1);x++){const t=Math.max(0,Math.min(1,((x-x1)*dx+(y-y1)*dy)/den)),d=Math.hypot(x-(x1+t*dx),y-(y1+t*dy));const a=Math.max(0,Math.min(1,r+.5-d));if(a)pixel(x,y,c,a)}};
  function clean(s){return String(s).normalize('NFKD').replace(/[^\x20-\x7e]/g,'').toUpperCase()}
  function text(s,x,y,scale,color,stroke=.62){const c=rgb(color);for(const ch of clean(s)){const g=glyphs[ch]||glyphs['?'];if(ch!==' ')for(const path of g.split(';')){const points=path.split(' ').map(p=>p.split(',').map(Number));for(let i=1;i<points.length;i++)line(x+points[i-1][0]*scale,y+points[i-1][1]*scale,x+points[i][0]*scale,y+points[i][1]*scale,scale*stroke,c)}x+=scale*8}}
- function wrap(s,max){const rows=[];let current='';for(const word of clean(s).split(/\s+/)){if(current&&(current+' '+word).length>max){rows.push(current);current=''}while(word.length>max){rows.push(word.slice(0,max));break}current+=(current?' ':'')+word.slice(0,max)}if(current)rows.push(current);return rows}
- rect(0,0,W,H,'161616');rect(0,0,14,H,'08bdba');rect(924,0,276,H,'262626');rect(955,43,205,205,'005d5d');
+ function wrap(s,max){const rows=[];let current='';for(const word of clean(s).split(/\s+/)){if(current&&(current+' '+word).length>max){rows.push(current);current=''}let remainder=word;while(remainder.length>max){if(current){rows.push(current);current=''}rows.push(remainder.slice(0,max));remainder=remainder.slice(max)}if(remainder)current+=(current?' ':'')+remainder}if(current)rows.push(current);return rows}
+ rect(0,0,W,H,'161616');rect(0,0,8,H,'08bdba');rect(924,0,276,H,'262626');rect(955,43,205,205,'005d5d');
  // Original NetKhoj N mark, deliberately no provider logos or misleading charts.
  const white=rgb('ffffff');line(994,198,994,93,13,white);line(994,93,1120,198,13,white);line(1120,198,1120,93,13,white);
  text('NETKHOJ',64,49,5,'f4f4f4',.8);text(kicker,64,113,3,'3ddbd9',.8);
- let scale=8,rows=wrap(title,Math.floor(840/(8*scale)));while(rows.length>4&&scale>4){scale--;rows=wrap(title,Math.floor(840/(8*scale)))}rows.slice(0,4).forEach((s,i)=>text(s,64,186+i*(scale*9+10),scale,'ffffff',.82));
+ let scale=8,rows=wrap(title,Math.floor(840/(8*scale)));while((rows.length>4||rows.length*(scale*9+10)>330)&&scale>3){scale--;rows=wrap(title,Math.floor(840/(8*scale)))}rows.forEach((s,i)=>text(s,64,178+i*(scale*9+10),scale,'ffffff',.84));
  rect(64,533,804,2,'525252');text('COMPARE. CHECK SOURCES.',64,559,3.5,'c6c6c6',.8);text('NEPAL',968,559,3.5,'3ddbd9',.8);
  const ihdr=Buffer.alloc(13);ihdr.writeUInt32BE(W,0);ihdr.writeUInt32BE(H,4);ihdr[8]=8;ihdr[9]=2;
  return Buffer.concat([Buffer.from('89504e470d0a1a0a','hex'),chunk('IHDR',ihdr),chunk('IDAT',zlib.deflateSync(raw,{level:6})),chunk('IEND',Buffer.alloc(0))]);
