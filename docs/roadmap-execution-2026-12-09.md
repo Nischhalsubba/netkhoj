@@ -37,8 +37,8 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | UX-04 | Partial | Desktop two-pane workspace and mobile/tablet composition; rendered QA not performed. |
 | UX-05 | Partial | IBM Carbon MCP source audit and component-purpose matrix; updated Content Switcher, buttons, tags, typography and spacing. Rendered audit pending. |
 | UX-06 | Implemented, untested | Carbon g100 preference extended to account, reviews, admin and reporting pages; isolated offline snapshot unchanged. |
-| UX-07 | Partial | Shared bilingual district picker and optional bilingual navigation/control labels; dynamic text and full translation still pending. |
-| UX-08 | Partial | New planner empty and invalid-budget states; other screens not audited. |
+| UX-07 | Partial | Bilingual district picker, navigation, main view switcher, headings, metric labels and key controls; full dynamic translation pending. |
+| UX-08 | Partial | Main catalog empty state has recovery actions; mobile filter summary and planner states implemented; full error/loading rendered QA pending. |
 | UX-09 | Partial | DOM metric labels, aria-busy and focus treatment; rendered assistive-technology audit pending. |
 | UX-10 | Implemented, untested | Generated district-only pages and index. |
 | AUTO-01 | Partial | Twice-weekly scheduled workflow configured behind explicit repo variable; source permissions and activation pending. |
@@ -86,3 +86,6 @@ Recovered primary PDF text for Ashadh and Ashoj 2083 Table 2.5, 20 named rows ea
 
 ## Brand and Carbon audit follow-up
 IBM Carbon MCP source-level guidance and audit used. Shared NetKhoj brand stylesheet and mark, register-driven ISP accents, official view Content Switcher, responsive rail and explicit evidence labels. No manual build or CI, rendered verification remains outstanding. See docs/carbon-brand-audit-2026-12-09.md.
+
+## Carbon brand refinement
+Post-brand Carbon MCP source audit reported 90 findings across ten files (including new brand.css); remaining mostly composition/layout and older typography heuristics. Follow-up fixes provider accent specificity, logo contrast backing, legacy type aliases, empty-state recovery, mobile filter summary, and bilingual labels. Added four source-review leads without promoting them to household availability, verified price or mapped profile. 45/104 links unchanged. No manual CI or rendered QA.
