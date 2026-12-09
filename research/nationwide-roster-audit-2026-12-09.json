@@ -4981,6 +4981,30 @@
       "legalName": "AirLink Communication Service Provider Pvt. Ltd.",
       "source": "https://wq.apnic.net/apnic-bin/whois.pl?object_type=aut-num&searchtext=AS140324",
       "classification": "APNIC network identity; not proof of retail availability"
+    },
+    {
+      "legalName": "Meta Link Pvt. Ltd.",
+      "source": "https://wq.apnic.net/apnic-bin/whois.pl?object_type=inetnum&searchtext=103.156.26.0",
+      "classification": "APNIC network identity METALINK-ISP / Meta Link Private Limited; identity evidence only. No current residential tariff, district footprint or licence validity.",
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "legalName": "Beni Communication Pvt.Ltd.",
+      "source": "https://play.google.com/store/apps/details?hl=en&id=com.hashcnet.beni",
+      "classification": "Indexed Beni Communication self-service application; not a current retail tariff or service-area map. Provider and app relationship requires direct confirmation.",
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "legalName": "Cosmic Net Pvt. Ltd.",
+      "source": "https://www.nta.gov.np/tollfreeno",
+      "classification": "Indexed NTA toll-free directory names legal entity; direct retrieved page lacks matching text; current contact and service footprint unverified.",
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "legalName": "Kalika Net Pvt. Ltd.",
+      "source": "https://nta.gov.np/content/lii-aau-b",
+      "classification": "Indexed regulator notice mentions legal entity; no current residential or licence-disposition confirmation.",
+      "reviewedOn": "2026-12-09"
     }
   ],
   "evidenceSummary": {
@@ -4999,5 +5023,10 @@
     "registryAccess": "English indexed register and older directly retrievable Nepali register disagree (stored current snapshot 103 Internet-with-Email; older direct 102). Retain separate snapshots, no inferred expiry.",
     "misSource": "https://nta.gov.np/mispdf",
     "misAccess": "Indexed Kartik 2083 release listed 2026-12-04; latest primary table not retrieved. Existing September metric snapshot unchanged."
+  },
+  "latestBrandResearchFollowup": {
+    "reviewedOn": "2026-12-09",
+    "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+    "note": "Parsed older approval entries for Waling Internet, Unified Communication, D.G. Link, Cosmic Net and Beni. PDF screenshot failed. Existing regulatory tariff layer retained; no duplicate tariffs or unverified current retail offers added."
   }
 }

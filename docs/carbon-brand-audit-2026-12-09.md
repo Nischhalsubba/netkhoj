@@ -27,3 +27,6 @@ Official guidance:
 - https://carbondesignsystem.com/building-blocks/foundations/typography/overview/#productive-and-expressive-type-sets
 - https://carbondesignsystem.com/building-blocks/foundations/spacing/overview/#spacing-scale
 - https://carbondesignsystem.com/building-blocks/foundations/2x-grid/overview/#gutters
+
+## Follow-up source audit and decisions
+Post-PR #69 IBM Carbon MCP static scan of index, design, discovery, brand, insights, research, admin, saved, connection and account files: 90 findings (index 1, design 42, brand 17, research 0, discovery 12, admin 10, insights 1, saved 2, connection 3, account 2). Not all are defects; many are custom grid/container composition heuristics. Follow-up migrated legacy type values, removed stale grid-part overrides, preserved provider-color variable specificity, used a neutral light backing for logos, and added a recoverable empty state and mobile filter summary. Bilingual key labels added. Intentional brand colors and component-level grid compositions remain; no rendered contrast or runtime certification. Audit results represent the pre-follow-up state; no false zero-issue claim.

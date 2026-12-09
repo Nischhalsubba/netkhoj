@@ -74,3 +74,5 @@ Regional follow-up: Ultranet and Sky Broadband profiles, six named district lead
 Community reporting preview: /community.html with prepared migration 007 and feature-flagged API, moderation and minimum-three-account aggregate logic. Not activated. Annual shown-payment projections and bilingual navigation controls added; full Nepali localization and actual deployment QA pending. See [community handover](docs/community-reporting-2026-12-09.md).
 
 Historical NTA fixed broadband comparison added: Ashadh and Ashoj 2083 Table 2.5 text-extracted records, 20 matching providers, raw JSON and change ranking. No current Kartik or full month-by-month history. Twice-weekly source monitor job gated by explicit repository variable and exact-source approvals; neither activated here.
+
+Brand refinement follow-up: shared NetKhoj identity, reference-backed ISP accents, official Content Switcher, compact responsive filtering, expanded bilingual labels and clear no-result recovery. Carbon MCP source audit documented; rendered verification remains pending.
