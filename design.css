@@ -136,3 +136,8 @@ body:has(#tray:not([hidden])) main{padding-block-end:var(--cds-spacing-12)}
 .provider-group[data-provider-group="Arrownet"] .flat-speed,.provider-group[data-provider-group="Arrownet"] .flat-term,.provider-group[data-provider-group="Arrownet"] .flat-payment,
 .provider-group[data-provider-group="Alisha Link"] .flat-speed,.provider-group[data-provider-group="Alisha Link"] .flat-term,.provider-group[data-provider-group="Alisha Link"] .flat-payment,
 .provider-group[data-provider-group="NepaLink"] .flat-speed,.provider-group[data-provider-group="NepaLink"] .flat-term,.provider-group[data-provider-group="NepaLink"] .flat-payment{background:var(--cds-background)}
+
+/* Tertiary Carbon buttons are designed for a neutral backing surface. Keep
+   that surface below their transparent resting state, not the brand tint;
+   the component itself still owns hover, active, disabled and focus styles. */
+#cards .flat-action cds-button[kind="tertiary"]{background-color:var(--cds-background)}
