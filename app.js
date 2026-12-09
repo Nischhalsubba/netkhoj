@@ -107,11 +107,11 @@ function setupFigmaControls(){
  function buildOptions(){
   options.replaceChildren();
   for(const [id,title] of [['provider','Internet provider'],['speed','Minimum download speed']]){
-   const control=document.createElement('cds-select');control.id='modal-'+id;control.setAttribute('label-text',title);control.setAttribute('size','md');
+   const control=document.createElement('cds-select');control.setAttribute('id','modal-'+id);control.setAttribute('label-text',title);control.setAttribute('size','md');
    for(const item of $(id).querySelectorAll('cds-select-item'))control.append(item.cloneNode(true));
    control.value=$(id).value;control.addEventListener('cds-select-selected',()=>{$(id).value=control.value;$(id).dispatchEvent(new Event('input',{bubbles:true}));});options.append(control);
   }
-  const budget=document.createElement('cds-number-input');budget.id='modal-budget';budget.setAttribute('label',$('budgetBasis').value==='total'?'Maximum term payment (NPR)':'Maximum monthly equivalent (NPR)');budget.setAttribute('size','md');budget.setAttribute('min','0');budget.setAttribute('allow-empty','');budget.setAttribute('hide-steppers','');budget.value=$('budget').value;budget.addEventListener('cds-number-input',e=>{const value=String(e.detail?.value??'');if(value!==''&&(!Number.isFinite(Number(value))||Number(value)<0))return;$('budget').value=value;$('budget').dispatchEvent(new Event('input',{bubbles:true}));});options.append(budget);
+  const budget=document.createElement('cds-number-input');budget.setAttribute('id','modal-budget');budget.setAttribute('label',$('budgetBasis').value==='total'?'Maximum term payment (NPR)':'Maximum monthly equivalent (NPR)');budget.setAttribute('size','md');budget.setAttribute('min','0');budget.setAttribute('allow-empty','');budget.setAttribute('hide-steppers','');budget.value=$('budget').value;budget.addEventListener('cds-number-input',e=>{const value=String(e.detail?.value??'');if(value!==''&&(!Number.isFinite(Number(value))||Number(value)<0))return;$('budget').value=value;$('budget').dispatchEvent(new Event('input',{bubbles:true}));});options.append(budget);
  }
  trigger.addEventListener('click',()=>{buildOptions();dialog.open=true});
  for(const id of ['filterBack','filterDone'])$(id).addEventListener('click',()=>{dialog.open=false;trigger.focus()});
