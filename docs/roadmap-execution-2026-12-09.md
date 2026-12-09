@@ -140,3 +140,7 @@ UX-05/07/09: translated 415 additional UI strings with dynamic patterns, explici
 - Targeted CSS consolidation and shared workspace/profile/directory/guide refinements with table ancestry fix; see docs/design-consolidation-2026-12-09.md. UX-01/02/04/05/06/08/09 partial until fresh exact-head verification; full localization and performance remain open. Indexing and evidence unchanged.
 
 - Additional exact declaration consolidation, district search, account/review layout and asset whitespace optimization implemented. Runtime and byte verification pending.
+
+- First redesign exact-head all 12 rendered shards passed (1,764 route observations); later district-search test failure and asset expansion corrected at source. Additional localization, mocked community flows, social image/favicons decode and visual capture tests added. Final exact-head CI and manual AT remain open.
+
+- Added explicit favicon dimensions, social-preview MIME/isolated capture and accessible-tree checks. Full manual acceptance remains unexecuted; documented test protocol.
