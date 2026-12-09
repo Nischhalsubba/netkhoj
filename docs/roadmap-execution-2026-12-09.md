@@ -120,3 +120,5 @@ Automatic CI 48260373290 passed 182/182 core tests and exact 197-file build gate
 
 ## Nepali and rendered acceptance gate
 UX-05/07/09: translated 415 additional UI strings with dynamic patterns, explicit language metadata and restore tests, labelled Carbon switcher panel. Full source prose and native review remain open. UX-02/04/06/08/10: strict automatic matrix covers each generated route at 320/768/1440 in both themes and languages; reports exact observations and fails on accessibility, rendering, HTTP, image or theme errors. No verification claimed until results inspected. Other ledger statuses unchanged. No manual dispatch or Figma/live changes.
+
+- Second browser regression triage: prior exact head run 48261770173 improved to 11/21 browser tests passing; earlier axe checks passed. Remaining mobile fold and stale UI/test-data contracts corrected on PR #76; verification pending on new head.
