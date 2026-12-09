@@ -281,7 +281,20 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-02",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Mercantile",
+      "regulatoryWarning": {
+        "legalName": "Mercantile Communication Pvt. Ltd.",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
     },
     {
       "name": "Websurfer Nepal Communication System Pvt. Ltd.",
@@ -293,7 +306,19 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-20",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "regulatoryWarning": {
+        "legalName": "Websurfer Nepal Communication System Pvt. Ltd.",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
     },
     {
       "name": "Subisu Limited",
@@ -305,7 +330,20 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-23",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "regulatoryWarning": {
+        "legalName": "Subisu Limited",
+        "kind": "reported outstanding dues warning",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/",
+          "https://qualitycomputer.com.np/blog/latest-tech-blogs-in-nepal-1/internet-price-in-nepal-359"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
     },
     {
       "name": "Japan Nepal Information Communication Technology",
@@ -341,7 +379,19 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-38",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "regulatoryWarning": {
+        "legalName": "Broadlink Network & Communication Limited",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
     },
     {
       "name": "Real Net Pvt. Ltd.",
@@ -447,7 +497,20 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-65",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "regulatoryWarning": {
+        "legalName": "Classic Tech Pvt. Ltd.",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://www.nepalitelecom.com/2026/11/nta-warns-isps-to-pay-dues-in-15-days-or-lose-license.html",
+          "https://qualitycomputer.com.np/blog/latest-tech-blogs-in-nepal-1/internet-price-in-nepal-359"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
     },
     {
       "name": "Acme Technical Institute Pvt. Ltd.",
@@ -471,7 +534,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-67",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "EastLink"
     },
     {
       "name": "Techminds Network Limited",
@@ -483,7 +547,19 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-70",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "regulatoryWarning": {
+        "legalName": "Techminds Network Limited",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
     },
     {
       "name": "Air Network Pvt.Ltd.",
@@ -628,7 +704,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-92",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Oasis Broadband"
     },
     {
       "name": "Alisha Communication Link Pvt. Ltd.",
@@ -700,7 +777,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-100",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "GRS Link"
     },
     {
       "name": "Simrik Internet Pvt. Ltd.",
@@ -761,7 +839,19 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-105",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "regulatoryWarning": {
+        "legalName": "Kshireshwar Network Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
     },
     {
       "name": "Firstlink Communications Pvt. Ltd.",
@@ -773,7 +863,19 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-107",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "regulatoryWarning": {
+        "legalName": "Firstlink Communications Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
     },
     {
       "name": "Unified Communication Pvt. Ltd.",
@@ -785,7 +887,19 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-108",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "regulatoryWarning": {
+        "legalName": "Unified Communication Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
     },
     {
       "name": "Smart Link Network Pvt. Ltd.",
@@ -809,7 +923,19 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-111",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "regulatoryWarning": {
+        "legalName": "Prime Network Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
     },
     {
       "name": "City Net Pvt. Ltd.",
@@ -953,7 +1079,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-134",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "BIG NET"
     },
     {
       "name": "Fiber Net Communication Pvt. Ltd.",
@@ -989,7 +1116,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-136",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Kisan Net"
     },
     {
       "name": "AirLink Communication Service Provider Pvt. Ltd.",
@@ -1049,7 +1177,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-147",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Bihunkot Internet"
     },
     {
       "name": "Janaki Net Link Pvt. Ltd.",
@@ -1061,7 +1190,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-151",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Janaki Net Link"
     },
     {
       "name": "Super Eight Networks Pvt. Ltd.",
@@ -1085,7 +1215,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-154",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Bizz Net"
     },
     {
       "name": "World Fiber Net Pvt. Ltd.",
@@ -1145,7 +1276,19 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-160",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "regulatoryWarning": {
+        "legalName": "Lumbini Max Digital cable Net Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
     },
     {
       "name": "Super Sitapaila Cable Net Pvt. Ltd.",
@@ -1169,7 +1312,20 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-163",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Broad Band Nepal",
+      "regulatoryWarning": {
+        "legalName": "Broad Band Nepal Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
     },
     {
       "name": "Neo Link Pvt. Ltd.",
@@ -1326,7 +1482,19 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-181",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "regulatoryWarning": {
+        "legalName": "Beni Communication Pvt.Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
     },
     {
       "name": "Udaya Cable Network Pvt.Ltd.",
@@ -1362,7 +1530,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-184",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Nimble Network"
     },
     {
       "name": "Sahaj Network Pvt. Ltd.",
@@ -1374,7 +1543,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-185",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Sahaj Network"
     },
     {
       "name": "WorldLink Communications Ltd.",
@@ -1468,7 +1638,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-192",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Dolphin Net"
     },
     {
       "name": "Mama Bhanja Communication Pvt. Ltd.",
@@ -1512,7 +1683,8 @@
       "activeResidentialVerified": false,
       "licenceValidityVerified": false,
       "source": "https://nta.gov.np/license",
-      "note": "Separate from Everest Wireless Network Pvt. Ltd.; do not infer shared identity or address coverage."
+      "note": "Separate from Everest Wireless Network Pvt. Ltd.; do not infer shared identity or address coverage.",
+      "researchBrand": "Everest Link"
     }
   ],
   "historicalExpiryNotices": [
@@ -2428,8 +2600,266 @@
         "brand": "Bizz Net",
         "legalName": "Zishan Network Pvt. Ltd.",
         "source": "https://www.zishannetwork.com.np/"
+      },
+      {
+        "brand": "Bihunkot Internet",
+        "legalName": "Bihunkot Internet Pvt. Ltd.",
+        "source": "https://bihunkotinternet.com.np/internet"
+      },
+      {
+        "brand": "Oasis Broadband",
+        "legalName": "Oasis Broadband Internet Pvt. Ltd.",
+        "source": "https://www.oasis-internet.net/index.php?show=residential-internet"
+      },
+      {
+        "brand": "BIG NET",
+        "legalName": "Big Marshyangdi Net Pvt. Ltd.",
+        "source": "https://bigmarshyangdi.net.np/"
+      },
+      {
+        "brand": "Mercantile",
+        "legalName": "Mercantile Communication Pvt. Ltd.",
+        "source": "https://www.mercantile.com.np/internet_introduction.php"
       }
     ],
-    "currentValidityVerified": false
+    "currentValidityVerified": false,
+    "correctedOn": "2026-12-09",
+    "correctedMappings": [
+      {
+        "legalName": "Mercantile Communication Pvt. Ltd.",
+        "brand": "Mercantile",
+        "source": "https://www.mercantile.com.np/internet_introduction.php"
+      },
+      {
+        "legalName": "EastLink Technology Pvt. Ltd.",
+        "brand": "EastLink",
+        "source": "https://eastlink.net.np/residential-plan/"
+      },
+      {
+        "legalName": "Oasis Broadband Internet Pvt. Ltd.",
+        "brand": "Oasis Broadband",
+        "source": "https://www.oasis-internet.net/index.php?show=residential-internet"
+      },
+      {
+        "legalName": "G.R.S. Link Internet Service Pvt. Ltd.",
+        "brand": "GRS Link",
+        "source": "https://grslink.com.np/"
+      },
+      {
+        "legalName": "Big Marshyangdi Net Pvt. Ltd.",
+        "brand": "BIG NET",
+        "source": "https://bigmarshyangdi.net.np/"
+      },
+      {
+        "legalName": "Kisan Net Pvt. Ltd.",
+        "brand": "Kisan Net",
+        "source": "https://kisan.net.np/internet"
+      },
+      {
+        "legalName": "Bihunkot Internet Pvt. Ltd.",
+        "brand": "Bihunkot Internet",
+        "source": "https://bihunkotinternet.com.np/internet"
+      },
+      {
+        "legalName": "Janaki Net Link Pvt. Ltd.",
+        "brand": "Janaki Net Link",
+        "source": "https://janaki.net.np/"
+      },
+      {
+        "legalName": "Zishan Network Pvt. Ltd.",
+        "brand": "Bizz Net",
+        "source": "https://www.zishannetwork.com.np/"
+      },
+      {
+        "legalName": "Broad Band Nepal Pvt. Ltd.",
+        "brand": "Broad Band Nepal",
+        "source": "https://broadbandnepal.com.np/"
+      },
+      {
+        "legalName": "Nimble Network Pvt. Ltd.",
+        "brand": "Nimble Network",
+        "source": "https://nimble.net.np/"
+      },
+      {
+        "legalName": "Sahaj Network Pvt. Ltd.",
+        "brand": "Sahaj Network",
+        "source": "https://sahaj.com.np/"
+      },
+      {
+        "legalName": "Dolphin Network Pvt. Ltd.",
+        "brand": "Dolphin Net",
+        "source": "https://www.dolphinnet.com.np/"
+      },
+      {
+        "legalName": "Everest Link Pvt. Ltd.",
+        "brand": "Everest Link",
+        "source": "https://everestlink.com.np/services/wireless-internet.html"
+      }
+    ]
+  },
+  "reportedRenewalWarnings": {
+    "noticeDate": "2026-11-19",
+    "source": "https://risingnepaldaily.com/news/88793",
+    "scope": "Secondary reports describe 20 renewal and nine dues notices. Individual company list incomplete; primary text unavailable and outcome unknown.",
+    "records": [
+      {
+        "legalName": "Classic Tech Pvt. Ltd.",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://www.nepalitelecom.com/2026/11/nta-warns-isps-to-pay-dues-in-15-days-or-lose-license.html",
+          "https://qualitycomputer.com.np/blog/latest-tech-blogs-in-nepal-1/internet-price-in-nepal-359"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      {
+        "legalName": "Subisu Limited",
+        "kind": "reported outstanding dues warning",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/",
+          "https://qualitycomputer.com.np/blog/latest-tech-blogs-in-nepal-1/internet-price-in-nepal-359"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      {
+        "legalName": "Broadlink Network & Communication Limited",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      {
+        "legalName": "Mercantile Communication Pvt. Ltd.",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      {
+        "legalName": "Techminds Network Limited",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      {
+        "legalName": "Websurfer Nepal Communication System Pvt. Ltd.",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      {
+        "legalName": "Beni Communication Pvt.Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      {
+        "legalName": "Broad Band Nepal Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      {
+        "legalName": "Firstlink Communications Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      {
+        "legalName": "Kshireshwar Network Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      {
+        "legalName": "Lumbini Max Digital cable Net Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      {
+        "legalName": "Prime Network Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      {
+        "legalName": "Unified Communication Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      }
+    ]
   }
 }

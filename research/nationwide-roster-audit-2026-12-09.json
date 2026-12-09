@@ -1,6 +1,6 @@
 {
   "observedOn": "2026-12-09",
-  "scope": "All entries in existing reconciled NTA directory snapshot, not a certification of active ISPs. All 77 districts. Each roster row links to available profile only on explicit existing alias or newly reviewed legal identity. Unknown means missing evidence, never zero service. Public roster count corroborated using official NTA indexed page; exact-name list remains the earlier stored roster. No inferred expiry.",
+  "scope": "All entries in existing reconciled NTA directory snapshot, not a certification of active ISPs. All 77 districts. Each roster row links to available profile only on explicit existing alias or newly reviewed legal identity. Unknown means missing evidence, never zero service. Public roster count corroborated using official NTA indexed page; exact-name list remains the earlier stored roster. No inferred expiry. Follow-up reconciles explicit legal names with catalog profiles, records unresolved regulatory warnings, and makes field-level evidence/completeness status available per listing.",
   "registrySource": "https://nta.gov.np/license",
   "reportedInternetWithEmail": 103,
   "reportedRuralISP": 1,
@@ -88,14 +88,60 @@
       "legalName": "Mercantile Communication Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-02",
-      "brand": null,
-      "providerSource": null,
+      "brand": "Mercantile",
+      "providerSource": "https://www.mercantile.com.np/internet_introduction.php",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Bhaktapur",
+          "Kathmandu",
+          "Lalitpur"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "Home/business broadband advertised; current residential price and FUP NA"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": {
+        "legalName": "Mercantile Communication Pvt. Ltd.",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Websurfer Nepal Communication System Pvt. Ltd.",
@@ -108,7 +154,90 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 12,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Baglung",
+          "Banke",
+          "Bhaktapur",
+          "Bhojpur",
+          "Chitwan",
+          "Dang",
+          "Dhading",
+          "Dhankuta",
+          "Dhanusha",
+          "Gorkha",
+          "Jhapa",
+          "Kailali",
+          "Kanchanpur",
+          "Kaski",
+          "Kathmandu",
+          "Khotang",
+          "Lalitpur",
+          "Lamjung",
+          "Mahottari",
+          "Makwanpur",
+          "Morang",
+          "Myagdi",
+          "Nawalparasi East",
+          "Nawalparasi West",
+          "Nuwakot",
+          "Pachthar",
+          "Palpa",
+          "Parbat",
+          "Parsa",
+          "Ramechhap",
+          "Rautahat",
+          "Rupandehi",
+          "Sarlahi",
+          "Sindhuli",
+          "Siraha",
+          "Sunsari",
+          "Surkhet",
+          "Syangja",
+          "Tanahu",
+          "Udayapur"
+        ],
+        "feeEvidenceObservationCount": 12,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 12,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": {
+        "legalName": "Websurfer Nepal Communication System Pvt. Ltd.",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Subisu Limited",
@@ -121,7 +250,128 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 8,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Achham",
+          "Arghakhanchi",
+          "Baglung",
+          "Baitadi",
+          "Bajhang",
+          "Bajura",
+          "Banke",
+          "Bara",
+          "Bardiya",
+          "Bhaktapur",
+          "Bhojpur",
+          "Chitwan",
+          "Dadeldhura",
+          "Dailekh",
+          "Dang",
+          "Darchula",
+          "Dhading",
+          "Dhankuta",
+          "Dhanusha",
+          "Dolakha",
+          "Dolpa",
+          "Doti",
+          "Gorkha",
+          "Gulmi",
+          "Humla",
+          "Ilam",
+          "Jajarkot",
+          "Jhapa",
+          "Jumla",
+          "Kailali",
+          "Kalikot",
+          "Kanchanpur",
+          "Kapilbastu",
+          "Kaski",
+          "Kathmandu",
+          "Kavrepalanchok",
+          "Khotang",
+          "Lalitpur",
+          "Lamjung",
+          "Mahottari",
+          "Makwanpur",
+          "Manang",
+          "Morang",
+          "Mugu",
+          "Mustang",
+          "Myagdi",
+          "Nawalparasi East",
+          "Nawalparasi West",
+          "Nuwakot",
+          "Okhaldhunga",
+          "Pachthar",
+          "Palpa",
+          "Parbat",
+          "Parsa",
+          "Pyuthan",
+          "Ramechhap",
+          "Rasuwa",
+          "Rautahat",
+          "Rolpa",
+          "Rukum East",
+          "Rukum West",
+          "Rupandehi",
+          "Salyan",
+          "Sankhuwasabha",
+          "Saptari",
+          "Sarlahi",
+          "Sindhuli",
+          "Sindhupalchok",
+          "Siraha",
+          "Solukhumbu",
+          "Sunsari",
+          "Surkhet",
+          "Syangja",
+          "Tanahu",
+          "Taplejung",
+          "Terhathum",
+          "Udayapur"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "FUP applies"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": {
+        "legalName": "Subisu Limited",
+        "kind": "reported outstanding dues warning",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/",
+          "https://qualitycomputer.com.np/blog/latest-tech-blogs-in-nepal-1/internet-price-in-nepal-359"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Japan Nepal Information Communication Technology",
@@ -134,7 +384,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Ncell Axiata Limited",
@@ -147,7 +417,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Broadlink Network & Communication Limited",
@@ -160,7 +450,49 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 8,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "FUP applies; cap unknown"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": {
+        "legalName": "Broadlink Network & Communication Limited",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Real Net Pvt. Ltd.",
@@ -173,7 +505,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Sustainable Networks Pvt. Ltd.",
@@ -186,7 +538,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Interweb Network Pvt. Ltd.",
@@ -199,7 +571,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "I.B.S.S. Nepal Pvt.Ltd.",
@@ -212,7 +604,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "C. G. Communications Ltd.",
@@ -225,7 +637,53 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 13,
+        "postedObservations": 34,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Bara",
+          "Bhaktapur",
+          "Chitwan",
+          "Kaski",
+          "Kathmandu",
+          "Lalitpur",
+          "Makwanpur",
+          "Morang",
+          "Nawalparasi East",
+          "Nawalparasi West",
+          "Parsa",
+          "Rupandehi",
+          "Siraha",
+          "Sunsari"
+        ],
+        "feeEvidenceObservationCount": 34,
+        "renewalEvidenceObservationCount": 17,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "Wi-Fi 6 offers advertised no FUP"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Arrownet Pvt. ltd.",
@@ -238,7 +696,40 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 6,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Kathmandu"
+        ],
+        "feeEvidenceObservationCount": 6,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 6,
+        "fupEvidenceObservationCount": 6,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Pokhara Internet Pvt. Ltd.",
@@ -251,7 +742,38 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 4,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 4,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 4,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Barahi Internet Technologies Pvt. Ltd.",
@@ -264,7 +786,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Classic Tech Pvt. Ltd.",
@@ -277,7 +819,55 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 5,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Banke",
+          "Kaski",
+          "Kathmandu",
+          "Morang"
+        ],
+        "feeEvidenceObservationCount": 5,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 5,
+        "fupEvidenceObservationCount": 5,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": {
+        "legalName": "Classic Tech Pvt. Ltd.",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://www.nepalitelecom.com/2026/11/nta-warns-isps-to-pay-dues-in-15-days-or-lose-license.html",
+          "https://qualitycomputer.com.np/blog/latest-tech-blogs-in-nepal-1/internet-price-in-nepal-359"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Acme Technical Institute Pvt. Ltd.",
@@ -290,20 +880,73 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "EastLink Technology Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-67",
-      "brand": null,
-      "providerSource": null,
+      "brand": "EastLink",
+      "providerSource": "https://eastlink.net.np/residential-plan/",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Kathmandu"
+        ],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "FUP may reduce peak-time speeds; threshold NA; https://eastlink.net.np/fair-usages-policy/"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Techminds Network Limited",
@@ -316,7 +959,52 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 1,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Chitwan",
+          "Lalitpur"
+        ],
+        "feeEvidenceObservationCount": 1,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 1,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": {
+        "legalName": "Techminds Network Limited",
+        "kind": "reported renewal/dues warning",
+        "sources": [
+          "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Air Network Pvt.Ltd.",
@@ -329,7 +1017,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Access World Tech Pvt. Ltd.",
@@ -342,7 +1050,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "PDS Server Network Pvt. Ltd.",
@@ -355,7 +1083,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "I. Zone Pvt. Ltd",
@@ -368,7 +1116,40 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 4,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Morang"
+        ],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Chitrawan Unique Net Pvt. Ltd.",
@@ -381,7 +1162,42 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 2,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Chitwan"
+        ],
+        "branchObservationDistricts": [
+          "Nawalparasi East"
+        ],
+        "feeEvidenceObservationCount": 2,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 2,
+        "fupEvidenceObservationCount": 2,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Sajilo Net Pvt. Ltd.",
@@ -394,7 +1210,56 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 9,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Arghakhanchi",
+          "Bhaktapur",
+          "Chitwan",
+          "Dhankuta",
+          "Gulmi",
+          "Kaski",
+          "Kathmandu",
+          "Morang",
+          "Nawalparasi West",
+          "Palpa",
+          "Rupandehi",
+          "Sankhuwasabha",
+          "Saptari",
+          "Siraha",
+          "Sunsari",
+          "Terhathum",
+          "Udayapur"
+        ],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Wifi Nepal Pvt. Ltd.",
@@ -407,7 +1272,69 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 24,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Banke",
+          "Bara",
+          "Bardiya",
+          "Bhaktapur",
+          "Chitwan",
+          "Dang",
+          "Dhanusha",
+          "Jhapa",
+          "Kailali",
+          "Kanchanpur",
+          "Kapilbastu",
+          "Kaski",
+          "Kathmandu",
+          "Kavrepalanchok",
+          "Lalitpur",
+          "Mahottari",
+          "Makwanpur",
+          "Morang",
+          "Nawalparasi East",
+          "Nawalparasi West",
+          "Parsa",
+          "Rautahat",
+          "Rupandehi",
+          "Sarlahi",
+          "Siraha",
+          "Sunsari",
+          "Surkhet",
+          "Syangja",
+          "Tanahu",
+          "Udayapur"
+        ],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Konnect Nepal Networks Pvt. Ltd.",
@@ -420,7 +1347,40 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Morang"
+        ],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Shikhar Net Pvt. Ltd.",
@@ -433,7 +1393,40 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Kailali"
+        ],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "No FUP advertised; exact plan terms and current prices unconfirmed"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Shangrila Informatics pvt. Ltd.",
@@ -446,7 +1439,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Web Networks Pvt. Ltd.",
@@ -459,20 +1472,73 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Oasis Broadband Internet Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-92",
-      "brand": null,
-      "providerSource": null,
+      "brand": "Oasis Broadband",
+      "providerSource": "https://www.oasis-internet.net/index.php?show=residential-internet",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 17,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Kathmandu"
+        ],
+        "feeEvidenceObservationCount": 17,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 17,
+        "fupEvidenceObservationCount": 17,
+        "providerPolicy": "Historical plan page advertises no FUP; present terms unconfirmed"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Alisha Communication Link Pvt. Ltd.",
@@ -485,7 +1551,41 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 3,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Chitwan",
+          "Makwanpur"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "FUP applies; cap unknown"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Numbur Network Pvt. Ltd.",
@@ -498,7 +1598,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "SmartLink Telecommunications Pvt. Ltd.",
@@ -511,7 +1631,40 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Kathmandu"
+        ],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Next geekers Pvt. Ltd.",
@@ -524,7 +1677,40 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 4,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Kathmandu"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "FUP applies; cap unknown"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Ultranet Communication Pvt. Ltd.",
@@ -537,20 +1723,73 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "G.R.S. Link Internet Service Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-100",
-      "brand": null,
-      "providerSource": null,
+      "brand": "GRS Link",
+      "providerSource": "https://grslink.com.np/",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 20,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Tanahu"
+        ],
+        "feeEvidenceObservationCount": 20,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 20,
+        "providerPolicy": "Unlimited browsing with FUP; cap and fallback NA"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Simrik Internet Pvt. Ltd.",
@@ -563,7 +1802,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Everest Wireless Network Pvt. Ltd.",
@@ -576,7 +1835,61 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Achham",
+          "Baitadi",
+          "Bajhang",
+          "Bajura",
+          "Bardiya",
+          "Dadeldhura",
+          "Dailekh",
+          "Dang",
+          "Darchula",
+          "Dolpa",
+          "Doti",
+          "Humla",
+          "Jajarkot",
+          "Jumla",
+          "Kailali",
+          "Kalikot",
+          "Mugu",
+          "Rolpa",
+          "Rukum East",
+          "Rukum West",
+          "Salyan",
+          "Surkhet"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Virtual Network Pvt. Ltd.",
@@ -589,7 +1902,40 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 28,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Bara"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 28,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 28,
+        "providerPolicy": "Residential FUP applies per service page; cap unknown"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Sky Broadband Pvt. Ltd.",
@@ -602,7 +1948,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Kshireshwar Network Pvt. Ltd.",
@@ -615,7 +1981,38 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": {
+        "legalName": "Kshireshwar Network Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Firstlink Communications Pvt. Ltd.",
@@ -628,7 +2025,51 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 20,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Jhapa"
+        ],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": {
+        "legalName": "Firstlink Communications Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Unified Communication Pvt. Ltd.",
@@ -641,7 +2082,38 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": {
+        "legalName": "Unified Communication Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Smart Link Network Pvt. Ltd.",
@@ -654,7 +2126,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Prime Network Pvt. Ltd.",
@@ -667,7 +2159,38 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": {
+        "legalName": "Prime Network Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "City Net Pvt. Ltd.",
@@ -680,7 +2203,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Pathibhara Network Pvt. Ltd.",
@@ -693,7 +2236,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Broadband Solutions Pvt. Ltd.",
@@ -706,7 +2269,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Wifi Tech Nepal Pvt. Ltd.",
@@ -719,7 +2302,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Cosmic Net Pvt. Ltd.",
@@ -732,7 +2335,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Sinko I.T. Engineering Pvt. Ltd.",
@@ -745,7 +2368,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Syangja Media Pvt. Ltd.",
@@ -758,7 +2401,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Meta Link Pvt. Ltd.",
@@ -771,7 +2434,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Fibertel Fibernet Pvt. Ltd.",
@@ -784,7 +2467,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Metrolink Business Group Pvt. Ltd.",
@@ -797,7 +2500,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Infonet Communication Pvt. Ltd.",
@@ -810,20 +2533,74 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Big Marshyangdi Net Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-134",
-      "brand": null,
-      "providerSource": null,
+      "brand": "BIG NET",
+      "providerSource": "https://bigmarshyangdi.net.np/",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 4,
+        "areaObservationDistricts": [
+          "Chitwan",
+          "Lamjung"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "Current numerical FUP NA; residential speed tiers advertised without prices"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Fiber Net Communication Pvt. Ltd.",
@@ -836,7 +2613,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Direct Media Pvt. Ltd.",
@@ -849,20 +2646,73 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Kisan Net Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-136",
-      "brand": null,
-      "providerSource": null,
+      "brand": "Kisan Net",
+      "providerSource": "https://kisan.net.np/internet",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Kathmandu"
+        ],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "Unlimited data and free installation advertised; share allocation/tax/eligibility unresolved"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "AirLink Communication Service Provider Pvt. Ltd.",
@@ -875,7 +2725,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Clean Network Pvt. Ltd.",
@@ -888,7 +2758,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Limpid I.C.T. Solution Pvt. Ltd.",
@@ -901,7 +2791,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Nepal Air Link Pvt. Ltd.",
@@ -914,33 +2824,119 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Bihunkot Internet Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-147",
-      "brand": null,
-      "providerSource": null,
+      "brand": "Bihunkot Internet",
+      "providerSource": "https://bihunkotinternet.com.np/internet",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 4,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Baglung"
+        ],
+        "feeEvidenceObservationCount": 4,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 4,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "FUP heading shown; thresholds and throttling NA"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Janaki Net Link Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-151",
-      "brand": null,
-      "providerSource": null,
+      "brand": "Janaki Net Link",
+      "providerSource": "https://janaki.net.np/",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Dhanusha"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "Support advertised 24/7; FUP and prices NA"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Super Eight Networks Pvt. Ltd.",
@@ -953,20 +2949,77 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Zishan Network Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-154",
-      "brand": null,
-      "providerSource": null,
+      "brand": "Bizz Net",
+      "providerSource": "https://www.zishannetwork.com.np/",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Dhanusha",
+          "Kaski",
+          "Kathmandu",
+          "Rupandehi",
+          "Sunsari"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "No FUP advertised; WiFi 6E equipment terms depend on subscription; price NA"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "World Fiber Net Pvt. Ltd.",
@@ -979,7 +3032,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Swift Net Pvt. Ltd.",
@@ -992,7 +3065,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Pals Network Pvt. Ltd.",
@@ -1005,7 +3098,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Waling Internet Pvt. Ltd.",
@@ -1018,7 +3131,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Lumbini Max Digital cable Net Pvt. Ltd.",
@@ -1031,7 +3164,38 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": {
+        "legalName": "Lumbini Max Digital cable Net Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Super Sitapaila Cable Net Pvt. Ltd.",
@@ -1044,20 +3208,84 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Broad Band Nepal Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-163",
-      "brand": null,
-      "providerSource": null,
+      "brand": "Broad Band Nepal",
+      "providerSource": "https://broadbandnepal.com.np/",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 3,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Rupandehi"
+        ],
+        "feeEvidenceObservationCount": 3,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "FUP not stated"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": {
+        "legalName": "Broad Band Nepal Pvt. Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Neo Link Pvt. Ltd.",
@@ -1070,7 +3298,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Aone Network Pvt. Ltd.",
@@ -1083,7 +3331,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Sarathi Communications Network Pvt. Ltd.",
@@ -1096,7 +3364,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Dish Media Network Ltd.",
@@ -1109,7 +3397,46 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 6,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Chitwan",
+          "Dhanusha",
+          "Jhapa",
+          "Kailali",
+          "Kaski",
+          "Kathmandu",
+          "Rupandehi"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Fiberworld Communication Pvt. Ltd.",
@@ -1122,7 +3449,53 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 4,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Bara",
+          "Jhapa",
+          "Kailali",
+          "Kapilbastu",
+          "Kaski",
+          "Kathmandu",
+          "Lamjung",
+          "Morang",
+          "Nawalparasi East",
+          "Nawalparasi West",
+          "Rupandehi",
+          "Sarlahi",
+          "Sunsari",
+          "Udayapur"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 4,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 4,
+        "providerPolicy": null
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Nepalink Communication Pvt. Ltd.",
@@ -1135,7 +3508,38 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 4,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "100 Mbps advertised no FUP; other plans unknown"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "E. Link Net Pvt. Ltd.",
@@ -1148,7 +3552,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Khaptad Net Pvt. Ltd.",
@@ -1161,7 +3585,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Swift Network and Communication Pvt. Ltd.",
@@ -1174,7 +3618,40 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 8,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Surkhet"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 6,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 8,
+        "providerPolicy": "Unlimited/no quota advertised; plan-specific terms may apply"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "D.G. Link Network Pvt. Ltd.",
@@ -1187,7 +3664,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Unite Networks Pvt. Ltd.",
@@ -1200,7 +3697,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Kalika Net Pvt. Ltd.",
@@ -1213,7 +3730,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Beni Communication Pvt.Ltd.",
@@ -1226,7 +3763,38 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": {
+        "legalName": "Beni Communication Pvt.Ltd.",
+        "kind": "reported dues/renewal warning; exact category to confirm",
+        "sources": [
+          "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+        ],
+        "reportedNoticeDate": "2026-11-19",
+        "reviewedOn": "2026-12-09",
+        "currentDisposition": "unknown",
+        "primaryNoticeVerified": false,
+        "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+      },
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Udaya Cable Network Pvt.Ltd.",
@@ -1239,7 +3807,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Made Info Tech Pvt.Ltd.",
@@ -1252,33 +3840,119 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Nimble Network Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-184",
-      "brand": null,
-      "providerSource": null,
+      "brand": "Nimble Network",
+      "providerSource": "https://nimble.net.np/",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Chitwan"
+        ],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "Fiber home/business; FUP NA"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Sahaj Network Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-185",
-      "brand": null,
-      "providerSource": null,
+      "brand": "Sahaj Network",
+      "providerSource": "https://sahaj.com.np/",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Siraha"
+        ],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "Router free advertised for new connection; FUP NA"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "WorldLink Communications Ltd.",
@@ -1291,7 +3965,58 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 4,
+        "postedObservations": 9,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Banke",
+          "Bhaktapur",
+          "Chitwan",
+          "Dang",
+          "Dhanusha",
+          "Jhapa",
+          "Jumla",
+          "Kailali",
+          "Kaski",
+          "Kathmandu",
+          "Kavrepalanchok",
+          "Lalitpur",
+          "Makwanpur",
+          "Morang",
+          "Parsa",
+          "Rupandehi",
+          "Sunsari",
+          "Surkhet",
+          "Tanahu"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "FUP applies; limit unknown"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Himalayan Online Services Pvt. Ltd.",
@@ -1304,7 +4029,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Miyotel Networks Pvt. Ltd.",
@@ -1317,7 +4062,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Nepal Doorsanchar Company Limited",
@@ -1330,7 +4095,116 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 22,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Achham",
+          "Arghakhanchi",
+          "Baglung",
+          "Baitadi",
+          "Bajhang",
+          "Bajura",
+          "Banke",
+          "Bara",
+          "Bardiya",
+          "Bhaktapur",
+          "Bhojpur",
+          "Chitwan",
+          "Dadeldhura",
+          "Dailekh",
+          "Dang",
+          "Darchula",
+          "Dhading",
+          "Dhankuta",
+          "Dhanusha",
+          "Dolakha",
+          "Dolpa",
+          "Doti",
+          "Gorkha",
+          "Gulmi",
+          "Humla",
+          "Ilam",
+          "Jajarkot",
+          "Jhapa",
+          "Jumla",
+          "Kailali",
+          "Kalikot",
+          "Kanchanpur",
+          "Kapilbastu",
+          "Kaski",
+          "Kathmandu",
+          "Kavrepalanchok",
+          "Khotang",
+          "Lalitpur",
+          "Lamjung",
+          "Mahottari",
+          "Makwanpur",
+          "Manang",
+          "Morang",
+          "Mugu",
+          "Mustang",
+          "Myagdi",
+          "Nawalparasi East",
+          "Nawalparasi West",
+          "Nuwakot",
+          "Okhaldhunga",
+          "Pachthar",
+          "Palpa",
+          "Parbat",
+          "Parsa",
+          "Pyuthan",
+          "Ramechhap",
+          "Rasuwa",
+          "Rautahat",
+          "Rolpa",
+          "Rukum East",
+          "Rukum West",
+          "Rupandehi",
+          "Salyan",
+          "Sankhuwasabha",
+          "Saptari",
+          "Sarlahi",
+          "Sindhuli",
+          "Sindhupalchok",
+          "Siraha",
+          "Solukhumbu",
+          "Sunsari",
+          "Surkhet",
+          "Syangja",
+          "Tanahu",
+          "Taplejung",
+          "Terhathum",
+          "Udayapur"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "Daily FUP; plan-specific limits"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "N. Net Pvt. Ltd.",
@@ -1343,7 +4217,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Smart Net Communication Pvt. Ltd.",
@@ -1356,7 +4250,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Vianet Communication Ltd.",
@@ -1369,20 +4283,110 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 5,
+        "postedObservations": 15,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Baitadi",
+          "Banke",
+          "Bara",
+          "Bhaktapur",
+          "Chitwan",
+          "Dadeldhura",
+          "Darchula",
+          "Dhanusha",
+          "Jhapa",
+          "Kailali",
+          "Kanchanpur",
+          "Kaski",
+          "Kathmandu",
+          "Kavrepalanchok",
+          "Lalitpur",
+          "Mahottari",
+          "Makwanpur",
+          "Morang",
+          "Nawalparasi East",
+          "Parsa",
+          "Rupandehi",
+          "Sarlahi",
+          "Siraha",
+          "Sunsari",
+          "Surkhet"
+        ],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "Monthly FUP; thresholds unknown"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Dolphin Network Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-192",
-      "brand": null,
-      "providerSource": null,
+      "brand": "Dolphin Net",
+      "providerSource": "https://www.dolphinnet.com.np/",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [],
+        "branchObservationDistricts": [
+          "Parsa"
+        ],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "Symmetric fiber advertised; FUP NA"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Mama Bhanja Communication Pvt. Ltd.",
@@ -1395,7 +4399,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Unique Multiservice Pvt. Ltd.",
@@ -1408,7 +4432,27 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "registry-only; independent provider research incomplete",
+      "evidenceSummary": null,
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Namaste Net Pvt. Ltd.",
@@ -1421,20 +4465,90 @@
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "profile evidence available; partial source review"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 18,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Bhaktapur",
+          "Dolakha",
+          "Kavrepalanchok",
+          "Ramechhap",
+          "Sindhupalchok"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 18,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 18,
+        "providerPolicy": "Unlimited data advertised; FUP cap unknown"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     },
     {
       "legalName": "Everest Link Pvt. Ltd.",
       "licenceType": "Rural ISP",
       "licenceNumber": "Rural Internet-09",
-      "brand": null,
-      "providerSource": null,
+      "brand": "Everest Link",
+      "providerSource": "https://everestlink.com.np/services/wireless-internet.html",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "listing only; service, packages and areas not independently verified"
+      "researchStatus": "profile and available evidence; not complete retail/coverage verification",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Solukhumbu"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "Wireless and prepaid WiFi; fixed home price and FUP NA"
+      },
+      "currentLicenceValidity": null,
+      "licenceValidityEvidence": null,
+      "regulatoryWarning": null,
+      "fullResidentialCoverageVerified": false,
+      "allPackagesVerified": false,
+      "allDurationsVerified": false,
+      "allInstallationFeesVerified": false,
+      "allRenewalFeesVerified": false,
+      "allFUPPoliciesVerified": false,
+      "missingFields": [
+        "currentLicenceExpiry",
+        "currentLicenceValidity",
+        "fullResidentialCoverageVerified",
+        "allPackagesVerified",
+        "allDurationsVerified",
+        "allInstallationFeesVerified",
+        "allRenewalFeesVerified",
+        "allFUPPoliciesVerified"
+      ]
     }
   ],
   "coverageStatusDefinitions": {
@@ -1451,6 +4565,215 @@
       "https://nta.gov.np/content/i-iil-a-e-b-a-1",
       "https://www.nta.gov.np/content/a-b-a-2"
     ],
-    "note": "Indexed cancellation notices found; direct text unavailable, no provider-specific expiry conclusions made."
+    "note": "Indexed cancellation notices found; direct text unavailable, no provider-specific expiry conclusions made.",
+    "latestDirectoryCountVerified": "Indexed NTA directory reports 103 Internet with Email and one Rural ISP. Direct parsed page is older/incomplete; do not treat it as per-licence current verification.",
+    "reportedRenewalWarnings": {
+      "noticeDate": "2026-11-19",
+      "source": "https://risingnepaldaily.com/news/88793",
+      "scope": "Secondary reports describe 20 renewal and nine dues notices. Individual company list incomplete; primary text unavailable and outcome unknown.",
+      "records": [
+        {
+          "legalName": "Classic Tech Pvt. Ltd.",
+          "kind": "reported renewal/dues warning",
+          "sources": [
+            "https://www.nepalitelecom.com/2026/11/nta-warns-isps-to-pay-dues-in-15-days-or-lose-license.html",
+            "https://qualitycomputer.com.np/blog/latest-tech-blogs-in-nepal-1/internet-price-in-nepal-359"
+          ],
+          "reportedNoticeDate": "2026-11-19",
+          "reviewedOn": "2026-12-09",
+          "currentDisposition": "unknown",
+          "primaryNoticeVerified": false,
+          "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+        },
+        {
+          "legalName": "Subisu Limited",
+          "kind": "reported outstanding dues warning",
+          "sources": [
+            "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/",
+            "https://qualitycomputer.com.np/blog/latest-tech-blogs-in-nepal-1/internet-price-in-nepal-359"
+          ],
+          "reportedNoticeDate": "2026-11-19",
+          "reviewedOn": "2026-12-09",
+          "currentDisposition": "unknown",
+          "primaryNoticeVerified": false,
+          "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+        },
+        {
+          "legalName": "Broadlink Network & Communication Limited",
+          "kind": "reported renewal/dues warning",
+          "sources": [
+            "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+          ],
+          "reportedNoticeDate": "2026-11-19",
+          "reviewedOn": "2026-12-09",
+          "currentDisposition": "unknown",
+          "primaryNoticeVerified": false,
+          "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+        },
+        {
+          "legalName": "Mercantile Communication Pvt. Ltd.",
+          "kind": "reported renewal/dues warning",
+          "sources": [
+            "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+          ],
+          "reportedNoticeDate": "2026-11-19",
+          "reviewedOn": "2026-12-09",
+          "currentDisposition": "unknown",
+          "primaryNoticeVerified": false,
+          "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+        },
+        {
+          "legalName": "Techminds Network Limited",
+          "kind": "reported renewal/dues warning",
+          "sources": [
+            "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+          ],
+          "reportedNoticeDate": "2026-11-19",
+          "reviewedOn": "2026-12-09",
+          "currentDisposition": "unknown",
+          "primaryNoticeVerified": false,
+          "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+        },
+        {
+          "legalName": "Websurfer Nepal Communication System Pvt. Ltd.",
+          "kind": "reported renewal/dues warning",
+          "sources": [
+            "https://sharegyannepal.com/news/a95caa5b-11d9-43ce-a4c3-f7868f7b5f46/"
+          ],
+          "reportedNoticeDate": "2026-11-19",
+          "reviewedOn": "2026-12-09",
+          "currentDisposition": "unknown",
+          "primaryNoticeVerified": false,
+          "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+        },
+        {
+          "legalName": "Beni Communication Pvt.Ltd.",
+          "kind": "reported dues/renewal warning; exact category to confirm",
+          "sources": [
+            "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+          ],
+          "reportedNoticeDate": "2026-11-19",
+          "reviewedOn": "2026-12-09",
+          "currentDisposition": "unknown",
+          "primaryNoticeVerified": false,
+          "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+        },
+        {
+          "legalName": "Broad Band Nepal Pvt. Ltd.",
+          "kind": "reported dues/renewal warning; exact category to confirm",
+          "sources": [
+            "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+          ],
+          "reportedNoticeDate": "2026-11-19",
+          "reviewedOn": "2026-12-09",
+          "currentDisposition": "unknown",
+          "primaryNoticeVerified": false,
+          "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+        },
+        {
+          "legalName": "Firstlink Communications Pvt. Ltd.",
+          "kind": "reported dues/renewal warning; exact category to confirm",
+          "sources": [
+            "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+          ],
+          "reportedNoticeDate": "2026-11-19",
+          "reviewedOn": "2026-12-09",
+          "currentDisposition": "unknown",
+          "primaryNoticeVerified": false,
+          "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+        },
+        {
+          "legalName": "Kshireshwar Network Pvt. Ltd.",
+          "kind": "reported dues/renewal warning; exact category to confirm",
+          "sources": [
+            "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+          ],
+          "reportedNoticeDate": "2026-11-19",
+          "reviewedOn": "2026-12-09",
+          "currentDisposition": "unknown",
+          "primaryNoticeVerified": false,
+          "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+        },
+        {
+          "legalName": "Lumbini Max Digital cable Net Pvt. Ltd.",
+          "kind": "reported dues/renewal warning; exact category to confirm",
+          "sources": [
+            "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+          ],
+          "reportedNoticeDate": "2026-11-19",
+          "reviewedOn": "2026-12-09",
+          "currentDisposition": "unknown",
+          "primaryNoticeVerified": false,
+          "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+        },
+        {
+          "legalName": "Prime Network Pvt. Ltd.",
+          "kind": "reported dues/renewal warning; exact category to confirm",
+          "sources": [
+            "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+          ],
+          "reportedNoticeDate": "2026-11-19",
+          "reviewedOn": "2026-12-09",
+          "currentDisposition": "unknown",
+          "primaryNoticeVerified": false,
+          "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+        },
+        {
+          "legalName": "Unified Communication Pvt. Ltd.",
+          "kind": "reported dues/renewal warning; exact category to confirm",
+          "sources": [
+            "https://abcnews.com.np/nepal-telecommunications-authority-gives-29-isps-15-day-ultimatum-to-renew-licences-clear-dues/"
+          ],
+          "reportedNoticeDate": "2026-11-19",
+          "reviewedOn": "2026-12-09",
+          "currentDisposition": "unknown",
+          "primaryNoticeVerified": false,
+          "sourceAccess": "Indexed secondary reporting; full current primary notice and disposition not retrieved. Do not infer revocation."
+        }
+      ]
+    },
+    "tariffDocument": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+    "tariffDocumentAccess": "Text search recovered; PDF page screenshot failed; no unreviewed PDF rows promoted."
+  },
+  "additionalSourceReviews": [
+    {
+      "legalName": "Prime Network Pvt. Ltd.",
+      "source": "https://www.peeringdb.com/org/24442",
+      "classification": "network identity and Bharatpur address only; not household service evidence"
+    },
+    {
+      "legalName": "Fibertel Fibernet Pvt. Ltd.",
+      "source": "https://play.google.com/store/apps/details?id=com.icw.fibertel",
+      "classification": "provider self-service application indexed; Kailali address only; retail and district footprint NA"
+    },
+    {
+      "legalName": "Barahi Internet Technologies Pvt. Ltd.",
+      "source": "https://isp.barahinet.com.np/",
+      "classification": "customer portal found; package data unavailable; no login attempted"
+    },
+    {
+      "legalName": "Shangrila Informatics pvt. Ltd.",
+      "source": "https://www.shangrila.net.np/",
+      "classification": "IT/network provider site; no clear current residential package or named district list"
+    },
+    {
+      "legalName": "N. Net Pvt. Ltd.",
+      "source": "https://www.nepalitelecom.com/nnet-internet-packages-price",
+      "classification": "2025 reported NNET launch; brand and current retail availability require primary confirmation. NTA tariff index exists; prices not imported from old report"
+    },
+    {
+      "legalName": "Mama Bhanja Communication Pvt. Ltd.",
+      "source": "https://play.google.com/store/apps/details?id=sms.mamavanjanetwork.com",
+      "classification": "customer app indexed; current public tariffs and named service districts NA"
+    }
+  ],
+  "evidenceSummary": {
+    "rosterEntries": 104,
+    "linkedProfiles": 42,
+    "unlinkedEntries": 62,
+    "districts": 77,
+    "expectedDistrictRows": 8008,
+    "currentLicenceValidityVerified": 0,
+    "currentResidentialCheckoutVerified": 0
   }
 }
