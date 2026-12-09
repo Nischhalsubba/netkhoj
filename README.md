@@ -6,7 +6,7 @@ Independent internet service provider comparison platform for Nepal. v0.19 provi
 Install locked dependencies with `npm ci --ignore-scripts`, run `npm run build`, then serve `dist/` (for example, `python -m http.server 8000 --directory dist`). The built application includes locally bundled official Carbon Web Components and IBM Plex Sans.
 
 ## Design system
-The application uses official IBM Carbon Web Components, White theme, IBM Plex Sans and Carbon spacing. See [Carbon migration inventory](docs/carbon-migration-2026-12-08.md). The prior Material guide is historical only.
+The application uses official IBM Carbon Web Components, White and Gray 100 themes, IBM Plex Sans, Carbon spacing and NetKhoj-owned teal identity accents. Provider colors remain separate from semantic interaction colors. See [brand and component audit](docs/carbon-brand-audit-2026-12-09.md). See [Carbon migration inventory](docs/carbon-migration-2026-12-08.md). The prior Material guide is historical only.
 
 ## Features
 Default one lowest monthly matching offer per priced ISP; view other matching plans, switch the displayed plan without changing comparison selections, or use All packages. Location search is district-only: include districts with at least one documented area-service lead, not necessarily a priced offer. Nepal Telecom FTTH presence supports all 77 districts. Underlying geographic data remains for evidence mapping and legacy links; no province or local-level picker is exposed. Documented area and branch leads remain distinct from exact-address availability. Branch leads are opt-in, never address confirmation. Unpriced providers retain NA. See [regional evidence](docs/regional-evidence-2026-12-08.md).

@@ -1,7 +1,7 @@
 {
   "reviewedOn": "2026-12-09",
   "policy": "NetKhoj independent provider identification only. Approximate reference-derived accent colors, not a claim of official brand approval or current brand manuals. Neutral fallback for unreviewed/withheld assets and new providers. Do not modify logos or global Carbon interaction colors.",
-  "treatment": "18% provider accent mixed with Carbon background; inset accent rule; neutral metric surfaces; global Carbon actions and text unchanged.",
+  "treatment": "12% reference-derived ISP tint (16% dark), left identity rule, neutral logo backing and neutral Carbon interaction colors. Neutral fallback.",
   "providers": [
     {
       "provider": "WorldLink",

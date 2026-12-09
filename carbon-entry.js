@@ -71,3 +71,4 @@ function initIcons(){mountOfficialIcon(document.getElementById('clear'),Close16)
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initIcons,{once:true});else initIcons();
 
 import '@carbon/web-components/es/components/toggle-tip/index.js';
+import '@carbon/web-components/es/components/content-switcher/index.js';
