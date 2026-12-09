@@ -37,13 +37,13 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | UX-04 | Partial | Desktop two-pane workspace and mobile/tablet composition; rendered QA not performed. |
 | UX-05 | Partial | IBM Carbon MCP source audit and component-purpose matrix; updated Content Switcher, buttons, tags, typography and spacing. Rendered audit pending. |
 | UX-06 | Implemented, untested | Carbon g100 preference extended to account, reviews, admin and reporting pages; isolated offline snapshot unchanged. |
-| UX-07 | Partial | Bilingual district picker, navigation, main view switcher, headings, metric labels and key controls; full dynamic translation pending. |
+| UX-07 | Partial | Extended bilingual dialog, table, filter and action dictionary with state-aware translation and mutation observation; full Nepali content translation and language QA pending. |
 | UX-08 | Partial | Main catalog empty state has recovery actions; mobile filter summary and planner states implemented; full error/loading rendered QA pending. |
 | UX-09 | Partial | DOM metric labels, aria-busy and focus treatment; rendered assistive-technology audit pending. |
 | UX-10 | Implemented, untested | Generated district-only pages and index. |
 | AUTO-01 | Partial | Twice-weekly scheduled workflow configured behind explicit repo variable; source permissions and activation pending. |
 | AUTO-02 | Partial | NTA indexes included in same opt-in scheduled monitor; approval and activation pending. |
-| AUTO-03 | Partial | Existing content-hash monitor, no automatic price extraction across all sources. |
+| AUTO-03 | Partial | Approved changed plain-text responses may invoke existing source-specific candidate extraction. HTML adapters and activation remain pending. |
 | AUTO-04 | Partial | Existing source workflow; no automatic discovery beyond known sources. |
 | AUTO-05 | Partial | Explicit stated-end-date review helper and candidate review inventory; missing dates stay unknown; no unverified promotions published. |
 | AUTO-06 | Implemented, untested | Comparison observation-date and source-freshness fields. |
@@ -60,7 +60,7 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | APP-07 | Existing / preserved | Existing shareable comparison URL plus planner deep link. |
 | APP-08 | Implemented, untested | Selected comparison CSV and browser print/save-as-PDF; print fidelity not tested. |
 | APP-09 | Partial | Generated metadata and district landing pages; noindex deliberately retained. |
-| APP-10 | Partial | Separate opt-in /offline/ public snapshot with manifest and scoped service worker; full app offline/install QA pending. |
+| APP-10 | Partial | Isolated offline snapshot uses version-consistent cached resources and dark preference; full app offline/install QA pending. |
 
 ## Data provenance
 - https://worldfibernet.net.np/ — recent indexed version names Nuwakot, Rasuwa, Dhading, Kathmandu; monthly rates differ from older direct cached view (basic 40/75, 100, 150 Mbps). Both versions retained without invented contract months or tax. Provider's uptime marketing claim not used as measured performance.
@@ -98,3 +98,6 @@ Enabled Carbon autoaligned filter menus and sticky-rail open-menu overflow handl
 
 ## Secondary page redesign follow-up
 Shared responsive page hierarchy and spacing applied to secondary routes. Profile breadcrumb, evidence-summary tiles, section navigation, published/archived plan sections and restrained comparison tray hierarchy. Additional bilingual static heading labels. UX-02/03/04/05/07/09 remain partial pending rendered checks and full translations. No new ISP data, live configuration or migrations.
+
+## Quality and research follow-up
+Main source scan: 63 findings (20 brand, 30 design, 1 HTML, 12 discovery). Added state-aware bilingual controls, contrast/focus/reflow improvements, explicit local all-route Playwright/axe screenshot harness, and version-consistent offline snapshot. 59-row unmapped research queue enriched with existing data and 12 historical tariff rows across three names, none retail verified. Approved changed plain text may feed source-specific extraction candidate reports; no monitoring activation. No CI, local build, browser audit or deployment performed: GitHub/npm DNS blocked in local environment and Carbon deps not cached. All remaining runtime/external-data gates remain.

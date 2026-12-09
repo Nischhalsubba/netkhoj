@@ -5005,6 +5005,24 @@
       "source": "https://nta.gov.np/content/lii-aau-b",
       "classification": "Indexed regulator notice mentions legal entity; no current residential or licence-disposition confirmation.",
       "reviewedOn": "2026-12-09"
+    },
+    {
+      "legalName": "Unified Communication Pvt. Ltd.",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "reviewedOn": "2026-12-09",
+      "classification": "Historic regulatory tariff parsed; not current retail, licence validity or district service evidence."
+    },
+    {
+      "legalName": "Sustainable Networks Pvt. Ltd.",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "reviewedOn": "2026-12-09",
+      "classification": "Historic regulatory tariff parsed; not current retail, licence validity or district service evidence."
+    },
+    {
+      "legalName": "Clean Network Pvt. Ltd.",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "reviewedOn": "2026-12-09",
+      "classification": "Historic regulatory tariff parsed; not current retail, licence validity or district service evidence."
     }
   ],
   "evidenceSummary": {
@@ -5028,5 +5046,1255 @@
     "reviewedOn": "2026-12-09",
     "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
     "note": "Parsed older approval entries for Waling Internet, Unified Communication, D.G. Link, Cosmic Net and Beni. PDF screenshot failed. Existing regulatory tariff layer retained; no duplicate tariffs or unverified current retail offers added."
-  }
+  },
+  "unmappedResearchQueue": {
+    "reviewedOn": "2026-12-09",
+    "scope": "59-row inventory from existing repository evidence plus three additional parsed historical tariff tables; not 59 independently researched providers.",
+    "entries": [
+      {
+        "legalName": "Japan Nepal Information Communication Technology",
+        "licenceNumber": "Fi. Ja. 1-27",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Kathmandu",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Ncell Axiata Limited",
+        "licenceNumber": "Fi. Ja. 1-37",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Real Net Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-41",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Sustainable Networks Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-43",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 2,
+        "sourceReviews": [
+          {
+            "legalName": "Sustainable Networks Pvt. Ltd.",
+            "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+            "reviewedOn": "2026-12-09",
+            "classification": "Historic regulatory tariff parsed; not current retail, licence validity or district service evidence."
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Interweb Network Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-44",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "I.B.S.S. Nepal Pvt.Ltd.",
+        "licenceNumber": "Fi. Ja. 1-47",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Kathmandu",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Barahi Internet Technologies Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-63",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [
+          {
+            "legalName": "Barahi Internet Technologies Pvt. Ltd.",
+            "source": "https://isp.barahinet.com.np/",
+            "classification": "customer portal found; package data unavailable; no login attempted"
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Acme Technical Institute Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-34",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Air Network Pvt.Ltd.",
+        "licenceNumber": "Fi. Ja. 1-73",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Access World Tech Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-75",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "PDS Server Network Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-79",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Shangrila Informatics pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-90",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [
+          {
+            "legalName": "Shangrila Informatics pvt. Ltd.",
+            "source": "https://www.shangrila.net.np/",
+            "classification": "IT/network provider site; no clear current residential package or named district list"
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Web Networks Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-93",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Numbur Network Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-96",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Simrik Internet Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-101",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Kshireshwar Network Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-105",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Unified Communication Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-108",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Jhapa",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 5,
+        "sourceReviews": [
+          {
+            "legalName": "Unified Communication Pvt. Ltd.",
+            "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+            "reviewedOn": "2026-12-09",
+            "classification": "Historic regulatory tariff parsed; not current retail, licence validity or district service evidence."
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Smart Link Network Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-110",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Kathmandu",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Prime Network Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-111",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Chitwan",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [
+          {
+            "legalName": "Prime Network Pvt. Ltd.",
+            "source": "https://www.peeringdb.com/org/24442",
+            "classification": "network identity and Bharatpur address only; not household service evidence"
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "City Net Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-112",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Kathmandu",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Pathibhara Network Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-113",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Broadband Solutions Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-116",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Wifi Tech Nepal Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-117",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Parsa",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Cosmic Net Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-118",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Nawalparasi East",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [
+          {
+            "legalName": "Cosmic Net Pvt. Ltd.",
+            "source": "https://www.nta.gov.np/tollfreeno",
+            "classification": "Indexed NTA toll-free directory names legal entity; direct retrieved page lacks matching text; current contact and service footprint unverified.",
+            "reviewedOn": "2026-12-09"
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Sinko I.T. Engineering Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-123",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Syangja Media Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-126",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Meta Link Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-127",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Kailali",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [
+          {
+            "legalName": "Meta Link Pvt. Ltd.",
+            "source": "https://wq.apnic.net/apnic-bin/whois.pl?object_type=inetnum&searchtext=103.156.26.0",
+            "classification": "APNIC network identity METALINK-ISP / Meta Link Private Limited; identity evidence only. No current residential tariff, district footprint or licence validity.",
+            "reviewedOn": "2026-12-09"
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Fibertel Fibernet Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-130",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Kailali",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [
+          {
+            "legalName": "Fibertel Fibernet Pvt. Ltd.",
+            "source": "https://play.google.com/store/apps/details?id=com.icw.fibertel",
+            "classification": "provider self-service application indexed; Kailali address only; retail and district footprint NA"
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Metrolink Business Group Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-132",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Rupandehi",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Infonet Communication Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-133",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Arghakhanchi",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Fiber Net Communication Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-135",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Kathmandu",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Direct Media Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-137",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "AirLink Communication Service Provider Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-140",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Kaski",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [
+          {
+            "legalName": "AirLink Communication Service Provider Pvt. Ltd.",
+            "source": "https://wq.apnic.net/apnic-bin/whois.pl?object_type=aut-num&searchtext=AS140324",
+            "classification": "APNIC network identity; not proof of retail availability"
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Clean Network Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-141",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Siraha",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 5,
+        "sourceReviews": [
+          {
+            "legalName": "Clean Network Pvt. Ltd.",
+            "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+            "reviewedOn": "2026-12-09",
+            "classification": "Historic regulatory tariff parsed; not current retail, licence validity or district service evidence."
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Limpid I.C.T. Solution Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-145",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Dhanusha",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Nepal Air Link Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-146",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Kathmandu",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 8,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Super Eight Networks Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-153",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Tanahu",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Swift Net Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-156",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Okhaldhunga",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 3,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Pals Network Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-157",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Rupandehi",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Waling Internet Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-159",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Syangja",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [
+          {
+            "legalName": "Waling Internet Pvt. Ltd.",
+            "source": "https://wq.apnic.net/apnic-bin/whois.pl?object_type=aut-num&searchtext=AS141691",
+            "classification": "APNIC network identity; registered address only, not proof of current licence or household coverage"
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Lumbini Max Digital cable Net Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-160",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Rupandehi",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Super Sitapaila Cable Net Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-161",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": {
+          "district": "Kathmandu",
+          "source": "https://nta.gov.np/license",
+          "observedOn": "2026-12-09",
+          "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+          "currentAddressVerified": false
+        },
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Neo Link Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-164",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Aone Network Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-165",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Sarathi Communications Network Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-168",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "E. Link Net Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-172",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Khaptad Net Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-174",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "D.G. Link Network Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-176",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Unite Networks Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-177",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Kalika Net Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-180",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [
+          {
+            "legalName": "Kalika Net Pvt. Ltd.",
+            "source": "https://nta.gov.np/content/lii-aau-b",
+            "classification": "Indexed regulator notice mentions legal entity; no current residential or licence-disposition confirmation.",
+            "reviewedOn": "2026-12-09"
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Beni Communication Pvt.Ltd.",
+        "licenceNumber": "Fi. Ja. 1-181",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [
+          {
+            "legalName": "Beni Communication Pvt.Ltd.",
+            "source": "https://play.google.com/store/apps/details?hl=en&id=com.hashcnet.beni",
+            "classification": "Indexed Beni Communication self-service application; not a current retail tariff or service-area map. Provider and app relationship requires direct confirmation.",
+            "reviewedOn": "2026-12-09"
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Udaya Cable Network Pvt.Ltd.",
+        "licenceNumber": "Fi. Ja. 1-182",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Made Info Tech Pvt.Ltd.",
+        "licenceNumber": "Fi. Ja. 1-183",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Himalayan Online Services Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-194",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Miyotel Networks Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-187",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "N. Net Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-188",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 5,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [
+          {
+            "legalName": "N. Net Pvt. Ltd.",
+            "source": "https://www.nepalitelecom.com/nnet-internet-packages-price",
+            "classification": "2025 reported NNET launch; brand and current retail availability require primary confirmation. NTA tariff index exists; prices not imported from old report"
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Smart Net Communication Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-190",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Mama Bhanja Communication Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-193",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 7,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [
+          {
+            "legalName": "Mama Bhanja Communication Pvt. Ltd.",
+            "source": "https://play.google.com/store/apps/details?id=sms.mamavanjanetwork.com",
+            "classification": "customer app indexed; current public tariffs and named service districts NA"
+          }
+        ],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      },
+      {
+        "legalName": "Unique Multiservice Pvt. Ltd.",
+        "licenceNumber": "Fi. Ja. 1-195",
+        "registrySource": "https://nta.gov.np/license",
+        "registeredOfficeEvidence": null,
+        "existingRegulatoryTariffRows": 0,
+        "additionalRegulatoryReferences": 0,
+        "sourceReviews": [],
+        "retailVerified": false,
+        "coverageVerified": false,
+        "currentLicenceValidity": null,
+        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
+      }
+    ]
+  },
+  "additionalHistoricalRegulatoryReferences": [
+    {
+      "legalName": "Unified Communication Pvt. Ltd.",
+      "approvalBS": "2079/06/07",
+      "variant": "Residential Internet",
+      "sharingRatio": "1:8",
+      "taxTreatment": "exclusive TSC & VAT",
+      "speedMbps": 20,
+      "uploadMbps": 20,
+      "amountNpr": 710,
+      "months": 1,
+      "scope": "residential",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Official PDF parsed text; screenshot unavailable",
+      "currentRetailVerified": false,
+      "coverage": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "fup": null
+    },
+    {
+      "legalName": "Unified Communication Pvt. Ltd.",
+      "approvalBS": "2079/06/07",
+      "variant": "Residential Internet",
+      "sharingRatio": "1:8",
+      "taxTreatment": "exclusive TSC & VAT",
+      "speedMbps": 50,
+      "uploadMbps": 50,
+      "amountNpr": 900,
+      "months": 1,
+      "scope": "residential",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Official PDF parsed text; screenshot unavailable",
+      "currentRetailVerified": false,
+      "coverage": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "fup": null
+    },
+    {
+      "legalName": "Unified Communication Pvt. Ltd.",
+      "approvalBS": "2079/06/07",
+      "variant": "Residential Internet",
+      "sharingRatio": "1:8",
+      "taxTreatment": "exclusive TSC & VAT",
+      "speedMbps": 60,
+      "uploadMbps": 60,
+      "amountNpr": 1100,
+      "months": 1,
+      "scope": "residential",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Official PDF parsed text; screenshot unavailable",
+      "currentRetailVerified": false,
+      "coverage": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "fup": null
+    },
+    {
+      "legalName": "Unified Communication Pvt. Ltd.",
+      "approvalBS": "2079/06/07",
+      "variant": "Residential Internet",
+      "sharingRatio": "1:8",
+      "taxTreatment": "exclusive TSC & VAT",
+      "speedMbps": 80,
+      "uploadMbps": 80,
+      "amountNpr": 1270,
+      "months": 1,
+      "scope": "residential",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Official PDF parsed text; screenshot unavailable",
+      "currentRetailVerified": false,
+      "coverage": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "fup": null
+    },
+    {
+      "legalName": "Unified Communication Pvt. Ltd.",
+      "approvalBS": "2079/06/07",
+      "variant": "Residential Internet",
+      "sharingRatio": "1:8",
+      "taxTreatment": "exclusive TSC & VAT",
+      "speedMbps": 100,
+      "uploadMbps": 100,
+      "amountNpr": 1500,
+      "months": 1,
+      "scope": "residential",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Official PDF parsed text; screenshot unavailable",
+      "currentRetailVerified": false,
+      "coverage": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "fup": null
+    },
+    {
+      "legalName": "Sustainable Networks Pvt. Ltd.",
+      "approvalBS": "2079/06/07",
+      "variant": "Wireless Internet",
+      "sharingRatio": "1:4",
+      "taxTreatment": "exclusive TSC & VAT",
+      "speedMbps": 20,
+      "uploadMbps": null,
+      "amountNpr": 952.39,
+      "months": 1,
+      "scope": "unspecified",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Official PDF parsed text; screenshot unavailable",
+      "currentRetailVerified": false,
+      "coverage": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "fup": null
+    },
+    {
+      "legalName": "Sustainable Networks Pvt. Ltd.",
+      "approvalBS": "2079/06/07",
+      "variant": "Wireless Internet",
+      "sharingRatio": "1:4",
+      "taxTreatment": "exclusive TSC & VAT",
+      "speedMbps": 30,
+      "uploadMbps": null,
+      "amountNpr": 1333.33,
+      "months": 1,
+      "scope": "unspecified",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Official PDF parsed text; screenshot unavailable",
+      "currentRetailVerified": false,
+      "coverage": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "fup": null
+    },
+    {
+      "legalName": "Clean Network Pvt. Ltd.",
+      "approvalBS": "2076/11/05",
+      "variant": "Cable Internet Unlimited",
+      "sharingRatio": "1:8",
+      "taxTreatment": "exclusive government tax",
+      "speedMbps": 5,
+      "uploadMbps": null,
+      "amountNpr": 442.47,
+      "months": 1,
+      "scope": "unspecified",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Official PDF parsed text; screenshot unavailable",
+      "currentRetailVerified": false,
+      "coverage": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "fup": null
+    },
+    {
+      "legalName": "Clean Network Pvt. Ltd.",
+      "approvalBS": "2076/11/05",
+      "variant": "Cable Internet Unlimited",
+      "sharingRatio": "1:8",
+      "taxTreatment": "exclusive government tax",
+      "speedMbps": 10,
+      "uploadMbps": null,
+      "amountNpr": 587.36,
+      "months": 1,
+      "scope": "unspecified",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Official PDF parsed text; screenshot unavailable",
+      "currentRetailVerified": false,
+      "coverage": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "fup": null
+    },
+    {
+      "legalName": "Clean Network Pvt. Ltd.",
+      "approvalBS": "2076/11/05",
+      "variant": "Cable Internet Unlimited",
+      "sharingRatio": "1:8",
+      "taxTreatment": "exclusive government tax",
+      "speedMbps": 25,
+      "uploadMbps": null,
+      "amountNpr": 857.54,
+      "months": 1,
+      "scope": "unspecified",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Official PDF parsed text; screenshot unavailable",
+      "currentRetailVerified": false,
+      "coverage": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "fup": null
+    },
+    {
+      "legalName": "Clean Network Pvt. Ltd.",
+      "approvalBS": "2076/11/05",
+      "variant": "Cable Internet Unlimited",
+      "sharingRatio": "1:8",
+      "taxTreatment": "exclusive government tax",
+      "speedMbps": 35,
+      "uploadMbps": null,
+      "amountNpr": 998.51,
+      "months": 1,
+      "scope": "unspecified",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Official PDF parsed text; screenshot unavailable",
+      "currentRetailVerified": false,
+      "coverage": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "fup": null
+    },
+    {
+      "legalName": "Clean Network Pvt. Ltd.",
+      "approvalBS": "2076/11/05",
+      "variant": "Cable Internet Unlimited",
+      "sharingRatio": "1:8",
+      "taxTreatment": "exclusive government tax",
+      "speedMbps": 40,
+      "uploadMbps": null,
+      "amountNpr": 1159.05,
+      "months": 1,
+      "scope": "unspecified",
+      "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Official PDF parsed text; screenshot unavailable",
+      "currentRetailVerified": false,
+      "coverage": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "fup": null
+    }
+  ]
 }
