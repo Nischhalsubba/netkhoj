@@ -61,8 +61,42 @@
  for(const value of locationMeta.keys())aliases.set(norm(value),value);
  const locationOptions=[...locationMeta.keys()].sort((a,b)=>locationMeta.get(a).label.localeCompare(locationMeta.get(b).label));
  function canonicalRegion(value){return aliases.get(norm(value))||String(value??'').trim()}
- function locationLabel(value){return locationMeta.get(canonicalRegion(value))?.label||String(value??'')}
+ function locationLabel(value){return groupChoices.has(value)?locationPickerLabel(value)+' · choose district or area type':locationMeta.get(canonicalRegion(value))?.label||String(value??'')}
  function locationFilter(value,query){const q=norm(query),m=locationMeta.get(canonicalRegion(value));if(!q)return true;if(!m)return norm(value).includes(q);return norm(m.name).includes(q)||norm(m.label)===q||norm(m.value)===q||(m.kind!=='local'&&norm(m.label).includes(q));}
+
+ // A name is listed once in the primary picker; ambiguous entities remain
+ // individually addressable through a second Carbon select. Never combine coverage.
+ const byName=new Map(),groupChoices=new Map(),choiceToGroup=new Map();
+ for(const value of locationOptions){const key=norm(locationMeta.get(value).name);if(!byName.has(key))byName.set(key,[]);byName.get(key).push(value);}
+ const locationPickerOptions=[...byName.entries()].map(([name,values])=>{
+  if(values.length===1)return values[0];
+  const group='@location:'+name;groupChoices.set(group,values);for(const value of values)choiceToGroup.set(value,group);return group;
+ }).sort((a,b)=>locationPickerLabel(a).localeCompare(locationPickerLabel(b)));
+ function locationPickerLabel(value){const choices=groupChoices.get(value);return choices?locationMeta.get(choices[0]).name:locationLabel(value);}
+ function locationPickerChoices(value){return [...(groupChoices.get(value)||[])];}
+ function locationPickerFilter(value,query){const choices=groupChoices.get(value);return choices?choices.some(v=>locationFilter(v,query)):locationFilter(value,query);}
+ function locationChoiceLabel(value){const meta=locationMeta.get(value);if(!meta)return String(value);if(meta.kind==='local')return meta.row.district+' District · '+localType(meta.row);if(meta.kind==='district')return 'District · '+(geoRows.find(r=>r.district===meta.name)?.province||'')+' Province';if(meta.kind==='province')return 'Province';return meta.label;}
+ function createLocationPicker(combo,onChange,{allNepal=false}={}){
+  let secondary=null,chosen='';
+  const values=allNepal?['All Nepal',...locationPickerOptions]:locationPickerOptions;
+  combo.shouldFilterItem=({item,inputValue})=>locationPickerFilter(item?.getAttribute('value'),inputValue);
+  combo.replaceChildren(...values.map(value=>{const item=document.createElement('cds-combo-box-item');item.setAttribute('value',value);item.textContent=locationPickerLabel(value);return item;}));
+  function showChoices(primary,preferred=''){
+   secondary?.remove();secondary=null;
+   const choices=locationPickerChoices(primary);
+   if(!choices.length){chosen=canonicalRegion(primary);return;}
+   chosen=choices.includes(preferred)?preferred:primary;
+   const select=document.createElement('cds-select');secondary=select;select.id=combo.id+'Disambiguation';select.setAttribute('label-text','Choose district or area type');select.setAttribute('size','md');
+   const placeholder=document.createElement('cds-select-item');placeholder.setAttribute('value','');placeholder.textContent='Choose one';if(chosen===primary)placeholder.setAttribute('selected','');select.append(placeholder);
+   const labels=choices.map(locationChoiceLabel);
+   choices.forEach((value,i)=>{const item=document.createElement('cds-select-item');item.setAttribute('value',value);item.textContent=labels.filter(x=>x===labels[i]).length>1?labels[i]+' · '+(locationMeta.get(value).row?.code||value):labels[i];if(value===chosen)item.setAttribute('selected','');select.append(item);});
+   combo.insertAdjacentElement('afterend',select);select.value=chosen===primary?'':chosen;
+   select.addEventListener('cds-select-selected',()=>{chosen=choices.includes(select.value)?select.value:primary;onChange();});
+  }
+  function set(value){const exact=canonicalRegion(value),primary=choiceToGroup.get(exact)||exact;combo.value=primary;showChoices(primary,exact);}
+  combo.addEventListener('cds-combo-box-selected',e=>{const raw=String(e.detail?.item?.value??e.detail?.value??combo.value??'');const named='@location:'+norm(raw);const primary=groupChoices.has(named)?named:choiceToGroup.get(canonicalRegion(raw))||raw;combo.value=primary;showChoices(primary);onChange();});
+  return {get value(){return chosen;},set};
+ }
 
  const knownAliases={'birtamod':'Birtamode','janakpurdham':'Janakpur'};
  function geographicAccepted(region){
@@ -131,7 +165,7 @@
   return result;
  }
 
- return {coverageLeads,slug,addressEvidence,providerMark,regionalMatches,locationOptions,locationLabel,locationFilter,canonicalRegion,scopedCoverage,officialCoverageAudit,geographyCounts:geography.counts||{},geoOptions};
+ return {coverageLeads,slug,addressEvidence,providerMark,regionalMatches,locationOptions,locationLabel,locationFilter,canonicalRegion,locationPickerOptions,locationPickerLabel,locationPickerChoices,locationPickerFilter,createLocationPicker,scopedCoverage,officialCoverageAudit,geographyCounts:geography.counts||{},geoOptions};
 });
 
 /* Shared archive shortlist on generated provider catalog pages. No verified-mode writes. */
