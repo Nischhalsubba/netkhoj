@@ -108,3 +108,7 @@ Mapped DG Link to existing legal listing, one Tanahu area lead, six historical p
 
 ## CI repair candidate
 Main run 48258383406: 178/180 core, disposable PostgreSQL passed; build/browser skipped. The apparent 91/104 discrepancy was status wording, not missing rows. Standard unknown status retained on all 104 records; 13 warning notes preserved separately. Expanded catalog links: 46, unlinked: 58. Monitor contract reconciled to 46 catalog providers plus three regulator indexes, all disabled, empty baseline; exact archive inventory assertion retained. Targeted isolated function and input checks passed, full CI pending. DATA-02, AUTO-01/02, UX-05/09 remain partial until full verification; all other 58-row statuses unchanged. No runtime verification or external data completion claimed.
+
+
+## Approved code-only design follow-up
+PR #76 first automatic run: 181/181 core tests, disposable PostgreSQL passed; stale 64-file validation blocked subsequent checks. Independent exact release allowlist and deterministic manifest diff added; previous security and data assertions retained. UX-01/04/05/06: 8% light/10% dark provider tint, Carbon lg breakpoint, redundant narrow breakpoint removed. Brand MCP source scan 23 -> 21 findings, errors 2 -> 0; rendered verification still pending. UX-02/03/07/08/09/10 remain open for contextual visual/translation/accessibility review. No design completion or WCAG conformance asserted. Other ledger rows unchanged; no Figma, live migration, deployment or manual CI changes.
