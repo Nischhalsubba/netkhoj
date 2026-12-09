@@ -95,3 +95,6 @@ Removed persistent selected-card outline, reorganized prices and natural-height 
 
 ## Catalog interaction resilience
 Enabled Carbon autoaligned filter menus and sticky-rail open-menu overflow handling, maintained logo initials on failed images, fixed evidence-dialog URL handling and catalog switching, synchronized loading busy state. UX-03/04/05/08/09 remain partial pending rendered QA; Nepal Telecom written-consent restriction unchanged. No data or deployment changes.
+
+## Secondary page redesign follow-up
+Shared responsive page hierarchy and spacing applied to secondary routes. Profile breadcrumb, evidence-summary tiles, section navigation, published/archived plan sections and restrained comparison tray hierarchy. Additional bilingual static heading labels. UX-02/03/04/05/07/09 remain partial pending rendered checks and full translations. No new ISP data, live configuration or migrations.

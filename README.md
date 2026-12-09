@@ -80,3 +80,5 @@ Brand refinement follow-up: shared NetKhoj identity, reference-backed ISP accent
 Screenshot follow-up: selected plans use explicit added/remove button state without an extra card outline. Price details use a separate Carbon dialog. Desktop filters remain sticky with their own scrolling when needed. Nepal Telecom logo is withheld pending written consent.
 
 Catalog interaction follow-up: desktop sticky filters use autoaligned long-list controls, price evidence closes on source change, and missing logo images retain initials. Runtime verification pending.
+
+Secondary page refinement: provider profiles separate evidence, published price references, archived plans and provider information, with Carbon breadcrumb, summary tiles, section anchors and existing shortlist behavior. Shared responsive secondary-page spacing and bilingual section labels. Runtime verification pending.
