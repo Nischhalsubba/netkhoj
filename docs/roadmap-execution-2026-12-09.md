@@ -112,3 +112,7 @@ Main run 48258383406: 178/180 core, disposable PostgreSQL passed; build/browser 
 
 ## Approved code-only design follow-up
 PR #76 first automatic run: 181/181 core tests, disposable PostgreSQL passed; stale 64-file validation blocked subsequent checks. Independent exact release allowlist and deterministic manifest diff added; previous security and data assertions retained. UX-01/04/05/06: 8% light/10% dark provider tint, Carbon lg breakpoint, redundant narrow breakpoint removed. Brand MCP source scan 23 -> 21 findings, errors 2 -> 0; rendered verification still pending. UX-02/03/07/08/09/10 remain open for contextual visual/translation/accessibility review. No design completion or WCAG conformance asserted. Other ledger rows unchanged; no Figma, live migration, deployment or manual CI changes.
+
+
+## Rendered browser triage
+Automatic CI 48260373290 passed 182/182 core tests and exact 197-file build gate; browser 4/21 passed. Confirmed axe failures (tablist semantics and tinted-surface contrast), tablet first card below fold, older fixture contracts. Code fixes and contract-aligned assertions added; UX-01/02/03/04/05/06/08/09 remain partial until exact-head rendered verification. All-route language and theme QA and independent screen-reader review still open. No merge, deployment or manual CI.

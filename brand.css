@@ -149,3 +149,42 @@ body{font-family:"IBM Plex Sans",var(--nk-font-ne)}
 .profile-section-nav a,.directory-link{min-block-size:var(--cds-spacing-08)}
 .appearance-preferences{align-items:flex-start}.appearance-preferences cds-button{flex:0 1 auto}
 @media(width < 672px){.appearance-preferences{display:grid;grid-template-columns:minmax(0,1fr)}.appearance-preferences cds-button{justify-self:start}.price-evidence-fields dt,.price-evidence-fields dd{min-inline-size:0}.provider-tray{flex-wrap:wrap}}
+
+/* Carbon semantic action colors on nonstandard identity-tinted surfaces.
+   Secondary link token is intentionally stronger in White and g100. */
+.provider-group,.cards[data-view=all]>.flat-offer,.provider-identity{--cds-link-primary:var(--cds-link-secondary)}
+.profile-links a,.provider-summary-meta a{color:var(--cds-link-secondary);text-decoration:underline}
+.flat-evidence cds-button{background:var(--cds-background)}
+/* At Carbon md and sm, use the same compact filter dialog as mobile.
+   Search, district and duration remain directly available; provider/speed/budget
+   remain accessible through the existing modal, not removed from the workflow. */
+@media(width < 1056px){
+ main.comparison-first{padding-block-start:var(--cds-spacing-04)}
+ .page-title{padding:var(--cds-spacing-04);margin-block-end:var(--cds-spacing-04)}
+ .page-title h1{font-size:var(--nk-type-heading-04);margin-block:0 var(--cds-spacing-02)}
+ .page-title p{font-size:var(--nk-type-body-01);line-height:1.4}
+ .page-title .browse-eyebrow,.brand-quick-links,.filter-heading p{display:none}
+ .filter-rail{gap:var(--cds-spacing-02) var(--cds-spacing-03);padding:var(--cds-spacing-03)}
+ .filter-heading h2{font-size:var(--nk-type-body-02);font-weight:var(--nk-weight-semibold);margin:0}
+ .primary-filters{grid-column:1/-1;grid-template-columns:minmax(0,1fr)}
+ .primary-filters>.filter-field:not(:last-child){display:none}
+ .filter-rail #filterPlans{display:block;grid-column:1;justify-self:stretch!important}
+ .filter-rail:has(#allDurations[hidden]) #filterPlans{grid-column:1}
+ .filter-rail #reset{grid-column:2;grid-row:auto;justify-self:end}
+ .filter-selection-summary{display:block;grid-column:1/-1}
+ .filter-rail #allDurations:not([hidden]){grid-column:1/-1}
+ .filter-rail .filter-plan-action::part(button){min-height:44px;width:100%}
+ .advanced-filter-accordion{margin:0}
+ .evidence-toolbar,.results-pane #dataNotice,.toolbar{margin-block:var(--cds-spacing-02)}
+ .result-options{gap:var(--cds-spacing-03)}
+}
+@media(width < 672px){
+ .discovery-search,.location-filter{grid-column:1/-1}
+ .filter-heading h2{margin:0}
+ .filter-rail #filterPlans{grid-column:1/-1}
+ .filter-rail:has(#allDurations[hidden]) #filterPlans{grid-column:1/-1}
+ .filter-rail #reset{grid-column:1/-1;justify-self:start}
+ .result-options{grid-template-columns:minmax(0,1fr)}
+ .page-title p{margin:0}
+ .evidence-toolbar h2{font-size:var(--nk-type-body-02)}
+}

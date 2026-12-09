@@ -49,3 +49,7 @@ Pre-change MCP main scan 64 findings (index 1, brand 21, design 30, discovery 12
 
 ## Owner-approved minimal Carbon design follow-up
 Code-only, subtle provider tint 8% light/10% dark, WCAG 2.2 AA target. Changed custom 839px breakpoint to Carbon lg 1056px; removed redundant 359px override because later card grid defines full-width price rows. IBM Carbon MCP brand.css: before 23 findings (2 errors, 8 warnings, 13 info); after 21 (0 errors, 8 warnings, 13 info). Remaining custom internal grid layouts and identity color exceptions need rendered review. Official components and semantic colors preserved. No Figma update. Browser checks require passing automatic build gate; no rendered acceptance claimed.
+
+
+## Rendered triage
+Automatic run 48260373290 captured home at desktop/tablet/mobile, package and comparison overlays. Tablet first provider top 1092.9px. Axe identified missing content-switcher tablist parent and insufficient price-detail/profile-link contrast. Added scoped Carbon link token, neutral backing and ARIA parent/panel semantics; compact md/sm filter rail uses existing official modal; corrected seven additional breakpoint errors. MCP post-change source scan: [{"path":"design.css","total":24,"severity":{"w":11,"i":13}},{"path":"brand.css","total":23,"severity":{"w":8,"i":15}},{"path":"index.html","total":2,"severity":{"e":1,"i":1}},{"path":"discovery.css","total":6,"severity":{"w":1,"i":5}},{"path":"admin.css","total":2,"severity":{"i":2}}]. Browser verification pending; no blanket WCAG assertion.
