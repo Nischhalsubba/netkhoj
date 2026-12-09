@@ -53,7 +53,7 @@
  function bilingual(){
   for(const el of document.querySelectorAll(controls)){
    // Do not translate customer-authored text, provider evidence or form values.
-   if(el.closest('#publicReviews,#pendingReviews,[data-review-comment],[data-provider-raw]'))continue;
+   if(el.closest('#publicReviews,#pendingReviews,#savedList h3,[data-review-comment],[data-provider-raw]'))continue;
    let localized=false;
    for(const a of attrs)if(el.hasAttribute(a))localized=translate(el,a,el.getAttribute(a),v=>el.setAttribute(a,v))||localized;
    if(!el.children.length&&el.matches('cds-header-nav-item,cds-side-nav-link,cds-breadcrumb-link,cds-select-item,cds-multi-select-item,cds-content-switcher-item,cds-button,cds-modal-heading,cds-modal-label,cds-table-header-cell,cds-checkbox,cds-tag,[data-i18n],h1,h2,h3,h4,p,label,legend,dt,a,span,[role=rowheader],[role=status],#priceEvidenceFields dt,#priceEvidenceStatus,#priceEvidenceSource,.profile-summary p,.profile-links a,.profile-facts dt,.profile-evidence a,.metric-label,.flat-monthly small'))localized=translate(el,'text',el.textContent.trim(),v=>{el.textContent=v})||localized;
@@ -63,12 +63,12 @@
    else if(el.hasAttribute('data-nk-i18n-lang')){const originalLang=el.getAttribute('data-nk-i18n-lang');if(originalLang)el.setAttribute('lang',originalLang);else el.removeAttribute('lang');el.removeAttribute('data-nk-i18n-lang')}
   }
  }
- function init(){const footer=document.querySelector('footer')||document.querySelector('main');if(!footer)return;
+ function init(){const target=document.querySelector('cds-header')||document.querySelector('footer')||document.querySelector('main');if(!target)return;
   const wrap=document.createElement('div');wrap.className='appearance-preferences';
-  const theme=document.createElement('cds-button'),lang=document.createElement('cds-button');for(const b of [theme,lang]){b.setAttribute('kind','tertiary');b.setAttribute('size','md')}
+  const theme=document.createElement('cds-button'),lang=document.createElement('cds-button');for(const b of [theme,lang]){b.setAttribute('kind','ghost');b.setAttribute('size','sm')}
   theme.id='publicThemeToggle';lang.id='navigationLanguageToggle';
-  const sync=()=>{theme.textContent=dark?'Switch to light theme':'Switch to dark theme';theme.setAttribute('aria-pressed',String(dark));lang.textContent=ne?'English':'नेपाली';lang.setAttribute('lang',ne?'en':'ne');lang.setAttribute('aria-label',ne?'Switch interface to English':'नेपाली इन्टरफेस प्रयोग गर्नुहोस्');lang.setAttribute('aria-pressed',String(ne));bilingual()};
-  theme.addEventListener('click',()=>{dark=!dark;document.documentElement.dataset.netkhojTheme=dark?'dark':'light';try{localStorage.setItem(key,dark?'dark':'light')}catch{}sync()});lang.addEventListener('click',()=>{ne=!ne;try{localStorage.setItem(languageKey,ne?'ne':'en')}catch{}sync()});wrap.append(theme,lang);footer.append(wrap);document.addEventListener('netkhoj-rendered',bilingual);sync();let queued=false;const observer=new MutationObserver(()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;bilingual()})});observer.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:attrs});
+  const sync=()=>{theme.textContent=dark?(ne?'उज्यालो':'Light'):(ne?'अँध्यारो':'Dark');theme.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme');theme.setAttribute('aria-pressed',String(dark));lang.textContent=ne?'English':'नेपाली';lang.setAttribute('lang',ne?'en':'ne');lang.setAttribute('aria-label',ne?'Switch interface to English':'नेपाली इन्टरफेस प्रयोग गर्नुहोस्');lang.setAttribute('aria-pressed',String(ne));bilingual()};
+  theme.addEventListener('click',()=>{dark=!dark;document.documentElement.dataset.netkhojTheme=dark?'dark':'light';try{localStorage.setItem(key,dark?'dark':'light')}catch{}sync()});lang.addEventListener('click',()=>{ne=!ne;try{localStorage.setItem(languageKey,ne?'ne':'en')}catch{}sync()});wrap.append(theme,lang);target.append(wrap);document.addEventListener('netkhoj-rendered',bilingual);sync();let queued=false;const observer=new MutationObserver(()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;bilingual()})});observer.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:attrs});
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
