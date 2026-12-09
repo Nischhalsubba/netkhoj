@@ -124,3 +124,5 @@ UX-05/07/09: translated 415 additional UI strings with dynamic patterns, explici
 - Second browser regression triage: prior exact head run 48261770173 improved to 11/21 browser tests passing; earlier axe checks passed. Remaining mobile fold and stale UI/test-data contracts corrected on PR #76; verification pending on new head.
 
 - Modal hit-testing regression found by automatic CI; closed modal hosts removed from hit testing, existing Carbon appearance controls moved into header and offline snapshot shares language/theme settings. All-route matrix independent of smoke checks; theme and localized markup assertions strengthened. Runtime verification pending.
+
+- Automatic run 48263751638 verified 19/23 browser tests, including responsive and original axe acceptance. Update sm geometry assertion to reflect actual compact paired layout; retain exact desktop rail content-width check. Full design audit still open.
