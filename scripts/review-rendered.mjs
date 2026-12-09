@@ -1,0 +1,32 @@
+import {chromium} from 'playwright';
+import {createServer} from 'node:http';
+import {readdir,readFile,stat,mkdir,writeFile} from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url),root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..','dist'),out=path.resolve('visual-review-output');
+const widths=[320,768,1440],themes=['light','dark'];
+async function routes(dir=root){const all=[];for(const e of await readdir(dir,{withFileTypes:true})){const p=path.join(dir,e.name);if(e.isDirectory())all.push(...await routes(p));else if(e.name.endsWith('.html')){const rel=path.relative(root,p).split(path.sep).join('/');all.push('/'+(rel==='index.html'?'':rel.replace(/\/index\.html$/,'/')))}}return all.sort()}
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json','.webmanifest':'application/manifest+json','.svg':'image/svg+xml','.woff2':'font/woff2','.png':'image/png','.webp':'image/webp'};
+const server=createServer(async(req,res)=>{try{const pathname=decodeURIComponent(new URL(req.url,'http://127.0.0.1').pathname);let file=path.resolve(root,'.'+pathname);if(file!==root&&!file.startsWith(root+path.sep))throw Error('Outside public build');if((await stat(file)).isDirectory())file=path.join(file,'index.html');const data=await readFile(file);res.writeHead(200,{'Content-Type':types[path.extname(file)]||'application/octet-stream'});res.end(data)}catch{res.writeHead(404);res.end('Local preview only')}}); 
+await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve)});
+const origin='http://127.0.0.1:'+server.address().port,results=[];
+let browser;
+try{
+ await mkdir(out,{recursive:true});browser=await chromium.launch({headless:true});const paths=await routes();
+ const axe=await readFile(require.resolve('axe-core/axe.min.js'),'utf8');
+ for(const theme of themes)for(const width of widths){
+  const context=await browser.newContext({viewport:{width,height:900},colorScheme:theme,serviceWorkers:'block',reducedMotion:'reduce'});
+  await context.addInitScript(({theme})=>{localStorage.setItem('netkhoj.public-theme.v1',theme);localStorage.setItem('netkhoj.nav-language.v1','en')},{theme});
+  await context.route('**/*',route=>{const u=new URL(route.request().url());return u.origin===origin?route.continue():route.abort()});
+  for(const [i,route] of paths.entries()){
+   const page=await context.newPage(),errors=[];
+   page.on('pageerror',e=>errors.push(String(e.message).slice(0,500)));
+   const row={route,width,theme,errors};
+   try{const response=await page.goto(origin+route,{waitUntil:'load',timeout:15000});row.httpStatus=response?.status();await page.evaluate(()=>document.fonts.ready);await page.addScriptTag({content:axe});const audit=await page.evaluate(async()=>{const a=await window.axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}});return a.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target).slice(0,20)}))});row.axe=audit;row.overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1);row.headingCount=await page.locator('h1').count();row.imageFailures=await page.locator('img').evaluateAll(imgs=>imgs.filter(i=>i.complete&&!i.naturalWidth).map(i=>i.getAttribute('src')));row.screenshot=theme+'-'+width+'-'+i+'.png';await page.screenshot({path:path.join(out,row.screenshot),fullPage:false,animations:'disabled'});}catch(e){row.reviewError=String(e.message).slice(0,500)}finally{await page.close();results.push(row)}
+  }
+  await context.close();
+ }
+ await writeFile(path.join(out,'report.json'),JSON.stringify({scope:'Local built static routes only. APIs intentionally unavailable; no live configuration or assistive technology certification.',results},null,2));
+ console.log(JSON.stringify({routes:paths.length,observations:results.length,issues:results.filter(r=>r.reviewError||r.overflow||r.errors.length||r.axe?.length||r.imageFailures?.length).length,output:out}));
+}finally{await browser?.close();server.close()}
