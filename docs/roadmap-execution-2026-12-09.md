@@ -104,3 +104,27 @@ Main source scan: 63 findings (20 brand, 30 design, 1 HTML, 12 discovery). Added
 
 ## DG Link and quality follow-up
 Mapped DG Link to existing legal listing, one Tanahu area lead, six historical posted term references and six withheld rates/low-speed offers. 46/104 linked; 58 unmapped. Current licence and checkout remain unknown. Added bounded non-executing static HTML conversion to candidate extraction, share change in percentage points, bilingual audit permutations, small responsive/dark-theme improvements and offline refresh action. Main pre-change Carbon scan 64 heuristic findings. No manual CI/build/browser or source activation. Full translations, rendered QA and remaining provider evidence incomplete.
+
+
+## CI repair candidate
+Main run 48258383406: 178/180 core, disposable PostgreSQL passed; build/browser skipped. The apparent 91/104 discrepancy was status wording, not missing rows. Standard unknown status retained on all 104 records; 13 warning notes preserved separately. Expanded catalog links: 46, unlinked: 58. Monitor contract reconciled to 46 catalog providers plus three regulator indexes, all disabled, empty baseline; exact archive inventory assertion retained. Targeted isolated function and input checks passed, full CI pending. DATA-02, AUTO-01/02, UX-05/09 remain partial until full verification; all other 58-row statuses unchanged. No runtime verification or external data completion claimed.
+
+
+## Approved code-only design follow-up
+PR #76 first automatic run: 181/181 core tests, disposable PostgreSQL passed; stale 64-file validation blocked subsequent checks. Independent exact release allowlist and deterministic manifest diff added; previous security and data assertions retained. UX-01/04/05/06: 8% light/10% dark provider tint, Carbon lg breakpoint, redundant narrow breakpoint removed. Brand MCP source scan 23 -> 21 findings, errors 2 -> 0; rendered verification still pending. UX-02/03/07/08/09/10 remain open for contextual visual/translation/accessibility review. No design completion or WCAG conformance asserted. Other ledger rows unchanged; no Figma, live migration, deployment or manual CI changes.
+
+
+## Rendered browser triage
+Automatic CI 48260373290 passed 182/182 core tests and exact 197-file build gate; browser 4/21 passed. Confirmed axe failures (tablist semantics and tinted-surface contrast), tablet first card below fold, older fixture contracts. Code fixes and contract-aligned assertions added; UX-01/02/03/04/05/06/08/09 remain partial until exact-head rendered verification. All-route language and theme QA and independent screen-reader review still open. No merge, deployment or manual CI.
+
+
+## Nepali and rendered acceptance gate
+UX-05/07/09: translated 415 additional UI strings with dynamic patterns, explicit language metadata and restore tests, labelled Carbon switcher panel. Full source prose and native review remain open. UX-02/04/06/08/10: strict automatic matrix covers each generated route at 320/768/1440 in both themes and languages; reports exact observations and fails on accessibility, rendering, HTTP, image or theme errors. No verification claimed until results inspected. Other ledger statuses unchanged. No manual dispatch or Figma/live changes.
+
+- Second browser regression triage: prior exact head run 48261770173 improved to 11/21 browser tests passing; earlier axe checks passed. Remaining mobile fold and stale UI/test-data contracts corrected on PR #76; verification pending on new head.
+
+- Modal hit-testing regression found by automatic CI; closed modal hosts removed from hit testing, existing Carbon appearance controls moved into header and offline snapshot shares language/theme settings. All-route matrix independent of smoke checks; theme and localized markup assertions strengthened. Runtime verification pending.
+
+- Automatic run 48263751638 verified 19/23 browser tests, including responsive and original axe acceptance. Update sm geometry assertion to reflect actual compact paired layout; retain exact desktop rail content-width check. Full design audit still open.
+
+- Rendered 137-route shards identified shared zebra-table link contrast, breadcrumb touch target and nested scroll focus issues. Targeted common component fixes and precise Carbon-host test selectors committed; all-route and cross-browser gates remain intact. Pending exact-head CI.
