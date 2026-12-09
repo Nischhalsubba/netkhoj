@@ -55,3 +55,5 @@ See [release security audit](docs/preview-audit.md) and [source recheck](docs/so
 
 ## v0.17 acceptance
 See [preview acceptance checklist](docs/v017-acceptance.md). The branch version is a candidate; owner approval, actual assistive-technology testing, branding clearance and hosted readiness remain separate gates.
+
+Location visibility is based on evidence, not package count: unknown coverage remains selectable, and only reviewed comprehensive absence evidence may hide an exact location. See [coverage visibility audit](docs/coverage-visibility-2026-12-09.md).
