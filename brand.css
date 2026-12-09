@@ -142,3 +142,11 @@ body{font-family:"IBM Plex Sans",var(--nk-font-ne)}
 @media(prefers-reduced-motion:reduce){.provider-group,.flat-offer,.filter-rail,.profile-summary cds-tile{animation:none;transition:none}}
 @media(width < 672px){.provider-group .flat-offer,.cards[data-view=all]>.flat-offer{grid-template-columns:repeat(6,minmax(0,1fr))}.flat-action cds-button{flex-basis:100%}.profile-summary cds-tile>p{overflow-wrap:anywhere}.profile-section-nav{gap:var(--cds-spacing-02) var(--cds-spacing-04)}}
 @media(forced-colors:active){.provider-group,.cards[data-view=all]>.flat-offer,.provider-identity{border:1px solid CanvasText}.price-evidence-notice{border-inline-start:3px solid CanvasText}}
+
+:root{color-scheme:light}:root[data-netkhoj-theme="dark"]{color-scheme:dark}
+@media print{:root[data-netkhoj-theme="dark"]{color-scheme:light}}
+/* Keep evidence actions readable at text zoom; allow long bilingual button labels to wrap. */
+.flat-evidence cds-button,.provider-tray cds-button,.appearance-preferences cds-button{max-inline-size:100%;min-inline-size:0}
+.profile-section-nav a,.directory-link{min-block-size:var(--cds-spacing-08)}
+.appearance-preferences{align-items:flex-start}.appearance-preferences cds-button{flex:0 1 auto}
+@media(width < 672px){.appearance-preferences{display:grid;grid-template-columns:minmax(0,1fr)}.appearance-preferences cds-button{justify-self:start}.price-evidence-fields dt,.price-evidence-fields dd{min-inline-size:0}.provider-tray{flex-wrap:wrap}}

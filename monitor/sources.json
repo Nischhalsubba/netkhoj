@@ -286,5 +286,11 @@
     "url": "https://skybroadband.com.np/residential-plan/",
     "approved": false,
     "reviewedOn": null
+  },
+  {
+    "provider": "DG Link",
+    "url": "https://dglink.com.np/",
+    "approved": false,
+    "reviewedOn": null
   }
 ]

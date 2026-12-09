@@ -1449,7 +1449,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-176",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "DG Link"
     },
     {
       "name": "Unite Networks Pvt. Ltd.",
@@ -2633,6 +2634,11 @@
         "brand": "Sky Broadband",
         "legalName": "Sky Broadband Pvt. Ltd.",
         "source": "https://skybroadband.com.np/residential-plan/"
+      },
+      {
+        "brand": "DG Link",
+        "legalName": "D.G. Link Network Pvt. Ltd.",
+        "source": "https://dglink.com.np/"
       }
     ],
     "currentValidityVerified": false,
