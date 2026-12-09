@@ -46,6 +46,7 @@ function matchRenewal(first,offers){
  return {status:'matched',offer:matches[0]};
 }
 
+function annualProjection(first,offers,years){if(!first||first.months!==12||first.eligibility!=='new'||first.basis!=='new connection total'||!['archived','archived calculated','verified'].includes(first.status)||!valid(first.price)||![1,3,5].includes(years))return null;if(years===1)return first.price;const matched=matchRenewal(first,offers);return matched.status==='matched'?ownership(first.price,matched.offer.price,years):null;}
 function reviewSample(reviews){if(!Array.isArray(reviews)||!reviews.length||reviews.some(r=>!Number.isInteger(r?.rating)||r.rating<1||r.rating>5))return null;return {count:reviews.length,average:reviews.reduce((n,r)=>n+r.rating,0)/reviews.length};}
 function comparisonFocus(offers,criterion,reviews={}){
  const labels={speed:'Highest advertised speed',monthly:'Lowest shown monthly amount',term:'Lowest shown term payment',value:'Lowest shown cost per Mbps',reviews:'Highest loaded review average'};
@@ -58,4 +59,4 @@ function comparisonFocus(offers,criterion,reviews={}){
  const best=(criterion==='speed'||criterion==='reviews'?Math.max:Math.min)(...values);
  return {ids:offers.filter((o,i)=>values[i]===best).map(o=>o.id),label:labels[criterion],message:criterion==='reviews'?'Provider-level average of loaded moderated reviews only; not a full-population rating or a plan-specific review.':criterion==='speed'?'Advertised download speed, not measured performance.':'Displayed amounts only; terms, taxes, fees, eligibility and evidence dates may differ. Not a verified cheapest plan or overall recommendation.'};
 }
-return {providerMetric,marketSnapshot,isProviderMetricSort,compareProviderMetric,comparisonFocus,reviewSample,providerChoices,monthly,ownership,filter,decodeState,encodeState,defaults,packageGroups,difference,connectionCost,matchRenewal};});
+return {providerMetric,marketSnapshot,isProviderMetricSort,compareProviderMetric,comparisonFocus,reviewSample,providerChoices,monthly,ownership,filter,decodeState,encodeState,defaults,packageGroups,difference,connectionCost,matchRenewal,annualProjection};});

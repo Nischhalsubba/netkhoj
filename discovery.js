@@ -118,10 +118,10 @@
  }
  function createDistrictPicker(combo,onChange,{allNepal=true,providers=[]}={}){
   const districts=districtOptions(providers),valid=new Set(districts.map(d=>d.value));let chosen='';
-  const choices=allNepal?[{value:'All Nepal',label:'All Nepal'},...districts]:districts;
+  const districtNe=new Map(geoRows.map(r=>[r.district,r.districtNe]));const choices=allNepal?[{value:'All Nepal',label:'All Nepal / सबै नेपाल'},...districts]:districts;
   combo.removeAttribute('allow-custom-value');
-  combo.shouldFilterItem=({item,inputValue})=>{const value=item?.getAttribute('value');return value==='All Nepal'?norm('All Nepal').includes(norm(inputValue)):districts.some(d=>d.value===value&&norm(d.label).includes(norm(inputValue)))};
-  combo.replaceChildren(...choices.map(d=>{const item=document.createElement('cds-combo-box-item');item.setAttribute('value',d.value);item.textContent=d.label;return item}));
+  combo.shouldFilterItem=({item,inputValue})=>{const value=item?.getAttribute('value');return value==='All Nepal'?norm('All Nepal').includes(norm(inputValue)):districts.some(d=>d.value===value&&(norm(d.label).includes(norm(inputValue))||String(districtNe.get(d.label)||'').includes(String(inputValue||''))))};
+  combo.replaceChildren(...choices.map(d=>{const item=document.createElement('cds-combo-box-item');item.setAttribute('value',d.value);item.textContent=d.label+(districtNe.get(d.label)?' / '+districtNe.get(d.label):'');return item}));
   function set(value){const district=canonicalDistrict(value);chosen=valid.has(district)?district:'';combo.value=chosen||(allNepal?'All Nepal':'')}
   combo.addEventListener('cds-combo-box-selected',e=>{const raw=String(e.detail?.item?.value??e.detail?.value??combo.value??'');set(raw);onChange()});
   return {get value(){return chosen},set};

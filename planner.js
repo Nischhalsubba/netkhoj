@@ -5,7 +5,7 @@ window.addEventListener('DOMContentLoaded',async()=>{
  const providers=[...new Map([...(window.DATA?.providers||[]),...(window.NETKHOJ_PUBLISHED?.providers||[])].map(p=>[p.name,p])).values()],offers=[...(window.DATA?.offers||[]),...(window.NETKHOJ_PUBLISHED?.offers||[])];
  const picker=D.createDistrictPicker($('plannerDistrict'),render,{allNepal:true,providers});
  picker.set('');
- const districtNames=new Map((globalThis.NetKhojGeography?.rows||[]).map(r=>[r.district+' district',r.districtNe]));for(const item of $('plannerDistrict').querySelectorAll('cds-combo-box-item')){const nepali=districtNames.get(item.getAttribute('value'));if(nepali)item.textContent+=' / '+nepali;}const originalFilter=$('plannerDistrict').shouldFilterItem;$('plannerDistrict').shouldFilterItem=args=>originalFilter(args)||String(districtNames.get(args.item?.getAttribute('value'))||'').includes(String(args.inputValue||''));
+ // District picker provides shared bilingual district options.
  function render(){
   const raw=String($('plannerBudget').value??'').trim(),budget=raw===''?null:Number(raw),speed=Number($('plannerSpeed').value),basis=$('plannerBasis').value;
   $('plannerResults').replaceChildren();

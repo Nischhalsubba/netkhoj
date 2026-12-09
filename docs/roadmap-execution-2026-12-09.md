@@ -13,7 +13,7 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | DATA-08 | Partial | Provider's advertised unlimited policy stored; no fabricated FUP thresholds. |
 | DATA-09 | Existing / preserved | Existing business-reference separation preserved; World Fiber corporate offers not imported. |
 | DATA-10 | Partial | Conflicting source versions retained; no automatic expiration inference. |
-| CMP-01 | Existing / partial | Existing matching renewal and fee calculator; actual first-year/renewal data incomplete. |
+| CMP-01 | Partial | Added strict annual 1/3/5-year shown-payment projections; actual future fee and renewal data incomplete. |
 | CMP-02 | Existing / preserved | Existing 1/2/3/5 year manual calculator retained. |
 | CMP-03 | Existing / preserved | Existing price/Mbps comparison and sorting retained. |
 | CMP-04 | Implemented, untested | Advertised upload comparison row; actual speed data unavailable. |
@@ -36,8 +36,8 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | UX-03 | Partial | Separate simplified plan finder; original filter/sorting preserved. |
 | UX-04 | Partial | Responsive grid and print styling; rendered QA not performed. |
 | UX-05 | Partial | New controls/tables use existing official Carbon package; full audit pending. |
-| UX-06 | Implemented, untested | Public-page Carbon g100 preference; private account/admin pages unchanged. |
-| UX-07 | Partial | Bilingual planner labels and district search; complete app localization pending. |
+| UX-06 | Implemented, untested | Carbon g100 preference extended to account, reviews, admin and reporting pages; isolated offline snapshot unchanged. |
+| UX-07 | Partial | Shared bilingual district picker and optional bilingual navigation/control labels; dynamic text and full translation still pending. |
 | UX-08 | Partial | New planner empty and invalid-budget states; other screens not audited. |
 | UX-09 | Partial | Labels, status, semantic controls and keyboard-focusable tables; assistive-tech audit not run. |
 | UX-10 | Implemented, untested | Generated district-only pages and index. |
@@ -54,8 +54,8 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | APP-01 | Implemented, untested | Local favorite provider toggles plus existing saved comparisons. |
 | APP-02 | Existing / deployment-gated | Existing bounded connection test; hosted endpoint not verified. |
 | APP-03 | Existing / deployment-gated | Existing account and moderated review code, live migrations not authorized. |
-| APP-04 | Partial | Local anonymous district coverage report draft export; no shared intake/moderation. |
-| APP-05 | Partial | Local anonymous possible-outage report draft; no public status aggregation. |
+| APP-04 | Existing / deployment-gated | New authenticated structured intake, moderation and distinct-account aggregation code; migration 007 and feature flag not applied. |
+| APP-05 | Existing / deployment-gated | Moderated district outage report aggregates (not confirmed incidents), seven-day window, minimum three distinct accounts. No live storage or data. |
 | APP-06 | Implemented, untested | Household criteria plan finder; no predictive quality ranking. |
 | APP-07 | Existing / preserved | Existing shareable comparison URL plus planner deep link. |
 | APP-08 | Implemented, untested | Selected comparison CSV and browser print/save-as-PDF; print fidelity not tested. |
@@ -77,3 +77,6 @@ District pages and insights generated in existing static build, no framework mig
 
 ## Regional follow-up
 Ultranet and Sky Broadband added, six provider-documented district leads; 15 price observations withheld (three monthly rates and twelve limited-time tariff amounts). Seven MIS report release dates, no fabricated subscriber history. Public evidence-review page with explicit date evaluation, no automatic price publication. Source candidates remain disabled. See docs/regional-followup-2026-12-09.md. No build or CI run.
+
+## Community and comparison follow-up
+Prepared migration 007, gated Worker routes, public reporting page and admin moderation. No live schema or flag changes. Reports contain no free text or exact address; account-linked privately and cascade with account deletion; public counts require three distinct accounts in seven days. Annual projections require explicit annual total and matching renewal; no verified future cost claim. Bilingual district options, navigation preference and extended g100 theme. Existing code inspection only, no manual tests or rendered validation.
