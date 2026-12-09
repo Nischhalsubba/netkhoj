@@ -12,3 +12,9 @@ main>p{margin-block:var(--cds-spacing-03)}.provider-grid{display:grid;grid-templ
 
 /* Keep package browsing above the fold; closed Carbon disclosure must not reserve its details. */
 @media(width < 1056px){.provider-information cds-accordion-item:not([open])>dl{display:none}.provider-information.panel{padding:var(--cds-spacing-03);margin-block-end:var(--cds-spacing-03)}main:has(#providerCatalog){padding-block-start:var(--cds-spacing-03)}.provider-identity{margin-block-end:var(--cds-spacing-03)}.provider-identity h1{font-size:var(--nk-type-heading-04)}.provider-identity+.notice{padding:var(--cds-spacing-03);margin-block:var(--cds-spacing-03);font-size:var(--nk-type-caption)}.provider-package{margin-block:var(--cds-spacing-03)}.provider-package-heading{padding:var(--cds-spacing-03)}.provider-package-heading h3{font-size:var(--nk-type-heading-03)}}
+
+/* Carbon secondary link is designed for contrast on layered/zebra table rows. */
+cds-table-cell a{color:var(--cds-link-secondary);text-decoration:underline}
+/* Carbon Link exposes its interactive anchor through the official link part. */
+cds-breadcrumb-link[href]::part(link){display:inline-flex;align-items:center;min-block-size:var(--cds-spacing-06);min-inline-size:var(--cds-spacing-06)}
+cds-table::part(inner-container):focus-visible{outline:2px solid var(--cds-focus);outline-offset:-2px}

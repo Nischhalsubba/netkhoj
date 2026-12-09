@@ -126,3 +126,5 @@ UX-05/07/09: translated 415 additional UI strings with dynamic patterns, explici
 - Modal hit-testing regression found by automatic CI; closed modal hosts removed from hit testing, existing Carbon appearance controls moved into header and offline snapshot shares language/theme settings. All-route matrix independent of smoke checks; theme and localized markup assertions strengthened. Runtime verification pending.
 
 - Automatic run 48263751638 verified 19/23 browser tests, including responsive and original axe acceptance. Update sm geometry assertion to reflect actual compact paired layout; retain exact desktop rail content-width check. Full design audit still open.
+
+- Rendered 137-route shards identified shared zebra-table link contrast, breadcrumb touch target and nested scroll focus issues. Targeted common component fixes and precise Carbon-host test selectors committed; all-route and cross-browser gates remain intact. Pending exact-head CI.
