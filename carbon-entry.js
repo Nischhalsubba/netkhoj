@@ -2,6 +2,7 @@
 import '@carbon/web-components/es/components/search/index.js';
 import '@carbon/web-components/es/components/combo-box/index.js';
 import '@carbon/web-components/es/components/tile/index.js';
+import '@carbon/web-components/es/components/breadcrumb/index.js';
 import '@carbon/web-components/es/components/tag/index.js';
 import '@carbon/web-components/es/components/select/index.js';
 import '@carbon/web-components/es/components/number-input/index.js';

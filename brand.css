@@ -97,3 +97,35 @@ main.comparison-first{max-width:99rem;padding-block-start:var(--cds-spacing-06)}
 .flat-monthly .monthly-amount,.package-price strong{font-variant-numeric:tabular-nums;overflow-wrap:normal;word-break:normal}
 .flat-identity,.flat-payment,.flat-term{min-width:0}
 .flat-action cds-button{min-width:0}
+
+/* Secondary page system: semantic layers and consistent section rhythm. */
+main.secondary-page{padding-block-start:var(--cds-spacing-07);padding-block-end:var(--cds-spacing-10)}
+.secondary-page>h1{font-size:var(--nk-type-heading-05);margin-block-end:var(--cds-spacing-03);letter-spacing:-.015em}
+.secondary-page>h1+p{max-width:76ch;color:var(--cds-text-secondary)}
+.secondary-page>section.panel,.secondary-page>div.panel{margin-block:var(--cds-spacing-06);padding:var(--cds-spacing-06)}
+.secondary-page .panel>h2,.secondary-page .section-heading>h2{font-size:var(--nk-type-heading-04);margin-block-end:var(--cds-spacing-03)}
+.secondary-page .panel>h3{margin-block:var(--cds-spacing-05) var(--cds-spacing-03)}
+.secondary-page .panel>p,.secondary-page .section-heading>p{line-height:1.5}
+.secondary-page .panel .scroll{margin-block:var(--cds-spacing-04)}
+.profile-breadcrumb{display:block;margin-block-end:var(--cds-spacing-05)}
+.profile-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:var(--cds-spacing-04);margin-block:var(--cds-spacing-05)}
+.profile-summary cds-tile{border:1px solid var(--cds-border-subtle-01);padding:var(--cds-spacing-05);background:var(--cds-layer-01)}
+.profile-summary cds-tile>strong{display:block;font-weight:var(--nk-weight-regular);font-size:var(--nk-type-heading-05);font-variant-numeric:tabular-nums;margin-block:var(--cds-spacing-02)}
+.profile-summary cds-tile>p{font-size:var(--nk-type-body-01);line-height:1.4}
+.profile-section-nav{display:flex;flex-wrap:wrap;gap:var(--cds-spacing-03) var(--cds-spacing-06);padding-block:var(--cds-spacing-04);border-block:1px solid var(--cds-border-subtle-01);margin-block:var(--cds-spacing-05)}
+.profile-section-nav a{font-size:var(--nk-type-body-01)}
+#providerInfo,#providerEvidence,#publishedReferences,#providerCatalog{scroll-margin-block-start:var(--cds-spacing-11)}
+.profile-facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--cds-spacing-06);align-items:start;margin-block:var(--cds-spacing-04)}
+.profile-facts dl{margin:0}.profile-facts dt{font-size:var(--nk-type-caption);color:var(--cds-text-secondary);font-weight:var(--nk-weight-regular)}
+.profile-facts dd{font-size:var(--nk-type-heading-03);font-variant-numeric:tabular-nums;margin-block:var(--cds-spacing-02) var(--cds-spacing-04)}
+.profile-facts p{margin-block:var(--cds-spacing-03);line-height:1.5}
+.provider-information{margin-block:var(--cds-spacing-05)}
+.provider-package-heading{background:var(--cds-layer-01);padding:var(--cds-spacing-05)}
+.provider-duration{background:var(--cds-background);gap:var(--cds-spacing-04);align-items:start}
+.provider-duration strong{font-variant-numeric:tabular-nums;overflow-wrap:normal;word-break:normal}
+.provider-duration cds-accordion{border-top:1px solid var(--cds-border-subtle-01)}
+.provider-duration .provider-toggle{align-self:start}
+.provider-tray{border-top:var(--cds-spacing-02) solid var(--nk-brand)}
+.isp-row{border-bottom:1px solid var(--cds-border-subtle-01);background:var(--cds-layer-01)}
+.directory-link{display:inline-flex;align-items:center;min-height:var(--cds-spacing-08);font-size:var(--nk-type-body-01)}
+@media(width < 672px){main.secondary-page{padding-block-start:var(--cds-spacing-05)}.secondary-page>h1{font-size:var(--nk-type-heading-04)}.secondary-page>section.panel,.secondary-page>div.panel{padding:var(--cds-spacing-04);margin-block:var(--cds-spacing-05)}.secondary-page .panel>h2,.secondary-page .section-heading>h2{font-size:var(--nk-type-heading-03)}.profile-summary{grid-template-columns:minmax(0,1fr);gap:var(--cds-spacing-03)}.profile-summary cds-tile{padding:var(--cds-spacing-04)}.profile-summary cds-tile>strong{font-size:var(--nk-type-heading-04)}.profile-facts{grid-template-columns:minmax(0,1fr);gap:var(--cds-spacing-04)}.profile-section-nav{gap:var(--cds-spacing-03) var(--cds-spacing-05)}.provider-duration{gap:var(--cds-spacing-03)}.provider-tray #providerCompareAction{flex:1}.provider-tray #providerShortlist{min-width:0}.isp-row .directory-link{grid-column:2;justify-self:start}}
