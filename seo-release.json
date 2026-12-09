@@ -1,0 +1,6 @@
+{
+  "origin": null,
+  "indexingEnabled": false,
+  "approvedRoutes": [],
+  "note": "Set verified HTTPS production origin and an explicit reviewed route list only after hosted security, data and accessibility acceptance. Default preview remains noindex."
+}

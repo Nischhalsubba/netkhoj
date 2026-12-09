@@ -86,3 +86,6 @@ Secondary page refinement: provider profiles separate evidence, published price 
 Quality follow-up: after building locally, `node scripts/review-rendered.mjs` produces local screenshots and accessibility/reflow observations for all generated routes at 320/768/1440 in both themes; requires existing Playwright browser installation. Run manually only. This is a static-preview audit, not live API or accessibility certification. Bilingual labels expanded; offline snapshot version consistency and approved plain-text extraction candidate reporting improved. Unmapped research queue is available under `/research/unmapped-research-queue.json` after build.
 
 DG Link added as source-backed Tanahu profile, six older term references and six withheld observations. Remaining unmapped queue: 58. Approved static HTML monitoring can use Python 3 standard-library parser to feed existing candidate adapters; output review-only, no dynamic page rendering or automatic publication. Local browser audit now covers both language preferences. No activation or verified runtime claim.
+
+## Search readiness
+The SEO build prepares route-specific metadata and deterministic social cards, evidence summaries and bilingual guides. Default indexing remains disabled. See [search launch and monitoring](docs/search-launch.md). Do not approve or submit unverified routes.

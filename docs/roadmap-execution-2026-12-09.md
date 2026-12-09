@@ -128,3 +128,6 @@ UX-05/07/09: translated 415 additional UI strings with dynamic patterns, explici
 - Automatic run 48263751638 verified 19/23 browser tests, including responsive and original axe acceptance. Update sm geometry assertion to reflect actual compact paired layout; retain exact desktop rail content-width check. Full design audit still open.
 
 - Rendered 137-route shards identified shared zebra-table link contrast, breadcrumb touch target and nested scroll focus issues. Targeted common component fixes and precise Carbon-host test selectors committed; all-route and cross-browser gates remain intact. Pending exact-head CI.
+
+## Search visibility workstream (26 packages)
+- Implemented candidate SEO route model, preview/production gates, metadata, source-derived summaries, OG PNG generator, robots and sitemap generation, bilingual trust/guide content, homepage copy, regression tests, and launch documentation. APP-09 remains partial until verified origin, hosted crawl and indexing. UX-02/09 prior merged CI failures addressed at source; verification pending. Search console, IndexNow submission, full localization, comparison-specific articles, manual social preview and field CWV remain open. No prior ledger row is claimed complete solely because of merge.

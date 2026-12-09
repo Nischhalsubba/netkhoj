@@ -70,7 +70,8 @@ function expectedPublicFiles(providers,districts,logoUrls=[]){
  const providerSlugs=providers.map(p=>slug(p.name)),districtSlugs=districts.map(slug);
  for(const slugs of [providerSlugs,districtSlugs]){assert.ok(slugs.every(Boolean),'Empty route slug');assert.equal(new Set(slugs).size,slugs.length,'Duplicate route slug');}
  assert.ok(logoUrls.every(u=>/^\/assets\/logos\/[a-z0-9-]+\.(png|webp|jpg)$/.test(u)),'Invalid logo path');
- const files=[...fixed,...providerSlugs.map(s=>'providers/'+s+'/index.html'),...districtSlugs.map(s=>'districts/'+s+'/index.html'),...logoUrls.map(u=>u.slice(1))];
+ const seo=require('./seo.cjs'),config=require('../seo-release.json');const seoRoutes=[...Object.keys(seo.general),...Object.keys(seo.guides).map(k=>'/'+k+'/'),...providerSlugs.map(s=>'/providers/'+s+'/'),...districtSlugs.map(s=>'/districts/'+s+'/')];
+ const files=[...fixed,'robots.txt','llms.txt','research/search-readiness.json',...(config.indexingEnabled?['sitemap.xml']:[]),...Object.keys(seo.guides).map(k=>k+'/index.html'),...seoRoutes.map(seo.ogFile),...providerSlugs.map(s=>'providers/'+s+'/index.html'),...districtSlugs.map(s=>'districts/'+s+'/index.html'),...logoUrls.map(u=>u.slice(1))];
  assert.equal(new Set(files).size,files.length,'Duplicate public path');return files.sort();
 }
 function verifyPublicFiles(actual,expected){
