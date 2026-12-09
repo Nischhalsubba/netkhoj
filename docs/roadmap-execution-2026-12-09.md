@@ -116,3 +116,7 @@ PR #76 first automatic run: 181/181 core tests, disposable PostgreSQL passed; st
 
 ## Rendered browser triage
 Automatic CI 48260373290 passed 182/182 core tests and exact 197-file build gate; browser 4/21 passed. Confirmed axe failures (tablist semantics and tinted-surface contrast), tablet first card below fold, older fixture contracts. Code fixes and contract-aligned assertions added; UX-01/02/03/04/05/06/08/09 remain partial until exact-head rendered verification. All-route language and theme QA and independent screen-reader review still open. No merge, deployment or manual CI.
+
+
+## Nepali and rendered acceptance gate
+UX-05/07/09: translated 415 additional UI strings with dynamic patterns, explicit language metadata and restore tests, labelled Carbon switcher panel. Full source prose and native review remain open. UX-02/04/06/08/10: strict automatic matrix covers each generated route at 320/768/1440 in both themes and languages; reports exact observations and fails on accessibility, rendering, HTTP, image or theme errors. No verification claimed until results inspected. Other ledger statuses unchanged. No manual dispatch or Figma/live changes.

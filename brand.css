@@ -188,3 +188,12 @@ body{font-family:"IBM Plex Sans",var(--nk-font-ne)}
  .page-title p{margin:0}
  .evidence-toolbar h2{font-size:var(--nk-type-body-02)}
 }
+
+/* Compact narrow screens: preserve the advanced accordion and reset action side by side
+   while closed; expanded controls keep full available width. */
+@media(width < 672px){
+ .filter-rail .advanced-filter-accordion:not(:has(cds-accordion-item[open])){grid-column:1;min-inline-size:0}
+ .filter-rail .advanced-filter-accordion:not(:has(cds-accordion-item[open]))+#reset{grid-column:2;justify-self:end;align-self:center}
+ .page-title .browse-eyebrow{display:none}
+ .page-title h1{font-size:var(--nk-type-heading-04)}
+}

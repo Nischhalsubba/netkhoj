@@ -86,6 +86,47 @@ jobs:
             release/netkhoj-cloudflare-preview.tar.gz
             release/netkhoj-cloudflare-preview.sha256
           retention-days: 7
+  rendered-audit:
+    name: Rendered QA (${{ matrix.width }}px, ${{ matrix.theme }}, ${{ matrix.language }})
+    needs: checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        width: [320, 768, 1440]
+        theme: [light, dark]
+        language: [en, ne]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install locked dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Build and verify public routes
+        run: |
+          npm run build
+          node scripts/verify-public-assets.cjs
+      - name: Install Chromium for local rendered audit
+        run: npx playwright install --with-deps chromium
+      - name: Audit every built route (WCAG A/AA, viewport, language and theme)
+        env:
+          NETKHOJ_QA_WIDTH: ${{ matrix.width }}
+          NETKHOJ_QA_THEME: ${{ matrix.theme }}
+          NETKHOJ_QA_LANGUAGE: ${{ matrix.language }}
+        run: node scripts/review-rendered.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: netkhoj-rendered-${{ matrix.width }}-${{ matrix.theme }}-${{ matrix.language }}
+          path: visual-review-output/
+          retention-days: 1
+          if-no-files-found: error
   postgres:
     runs-on: ubuntu-24.04
     services:
