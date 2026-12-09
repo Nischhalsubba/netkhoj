@@ -81,3 +81,19 @@ main.comparison-first{max-width:99rem;padding-block-start:var(--cds-spacing-06)}
 }
 @media(width < 672px){.provider-group .flat-offer,.cards[data-view=all]>.flat-offer{gap:var(--cds-spacing-03)}.flat-monthly .monthly-amount{font-size:var(--nk-type-heading-04)}.price-evidence-fields{grid-template-columns:minmax(0,1fr)}.price-evidence-fields dt{border:0;padding-block-end:0}.price-evidence-fields dd{padding-block-start:var(--cds-spacing-02)}}
 @media print{.filter-rail{position:static;max-height:none;overflow:visible}}
+
+/* Keep approved imagery visible only after successful decoding. Initials are the safe fallback. */
+.provider-mark img{visibility:hidden}
+.provider-mark.logo-ready img{visibility:visible}
+.provider-mark.logo-ready .provider-initials{visibility:hidden}
+/* Carbon's autoaligned menu must not be clipped by the sticky filter scrollport. */
+@media(min-width:1056px){
+ .filter-rail:has(cds-combo-box[open],cds-multi-select[open]){overflow:visible;z-index:9}
+ .filter-rail:has(cds-combo-box[open]) .location-filter,.filter-rail:has(cds-multi-select[open]) .primary-filters{z-index:10}
+ .filter-rail:focus-within{scroll-padding-block:var(--cds-spacing-04)}
+ .filter-rail cds-combo-box,.filter-rail cds-multi-select{min-width:0;width:100%}
+}
+/* Compact price text does not split numeric amounts at arbitrary characters. */
+.flat-monthly .monthly-amount,.package-price strong{font-variant-numeric:tabular-nums;overflow-wrap:normal;word-break:normal}
+.flat-identity,.flat-payment,.flat-term{min-width:0}
+.flat-action cds-button{min-width:0}

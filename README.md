@@ -78,3 +78,5 @@ Historical NTA fixed broadband comparison added: Ashadh and Ashoj 2083 Table 2.5
 Brand refinement follow-up: shared NetKhoj identity, reference-backed ISP accents, official Content Switcher, compact responsive filtering, expanded bilingual labels and clear no-result recovery. Carbon MCP source audit documented; rendered verification remains pending.
 
 Screenshot follow-up: selected plans use explicit added/remove button state without an extra card outline. Price details use a separate Carbon dialog. Desktop filters remain sticky with their own scrolling when needed. Nepal Telecom logo is withheld pending written consent.
+
+Catalog interaction follow-up: desktop sticky filters use autoaligned long-list controls, price evidence closes on source change, and missing logo images retain initials. Runtime verification pending.

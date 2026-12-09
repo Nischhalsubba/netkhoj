@@ -92,3 +92,6 @@ Post-brand Carbon MCP source audit reported 90 findings across ten files (includ
 
 ## Screenshot-driven card and filter refinement
 Removed persistent selected-card outline, reorganized prices and natural-height metrics, moved source details into a Carbon passive modal, made desktop filter rail sticky with viewport/tray clearance. Nepal Telecom logo remains consent-gated. UX-03/04/05/09 remain partial until rendered QA; no price, coverage or selection model changes.
+
+## Catalog interaction resilience
+Enabled Carbon autoaligned filter menus and sticky-rail open-menu overflow handling, maintained logo initials on failed images, fixed evidence-dialog URL handling and catalog switching, synchronized loading busy state. UX-03/04/05/08/09 remain partial pending rendered QA; Nepal Telecom written-consent restriction unchanged. No data or deployment changes.
