@@ -3,8 +3,8 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 
 | ID | Status | Evidence / limitation |
 |---|---|---|
-| DATA-01 | Partial | World Fiber Net researched; 24 additional old regulator office-only leads; 59 listings unlinked; two additional profiles researched. |
-| DATA-02 | Partial | 45/104 linked; Ultranet and Sky Broadband legal-name associations added. |
+| DATA-01 | Partial | World Fiber Net researched; 24 additional old regulator office-only leads; 58 listings unlinked; DG Link provider-owned area and tariff sources indexed. |
+| DATA-02 | Partial | 46/104 linked; DG Link exact legal-name association added. |
 | DATA-03 | Blocked | Latest registry/expiry not individually verified; older direct register differs. |
 | DATA-04 | Partial | Four World Fiber Net and six additional Ultranet/Sky district area leads; district pages implemented, runtime unverified. |
 | DATA-05 | Partial | 12 rate observations from two source versions; withheld because contract terms unclear. |
@@ -43,7 +43,7 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | UX-10 | Implemented, untested | Generated district-only pages and index. |
 | AUTO-01 | Partial | Twice-weekly scheduled workflow configured behind explicit repo variable; source permissions and activation pending. |
 | AUTO-02 | Partial | NTA indexes included in same opt-in scheduled monitor; approval and activation pending. |
-| AUTO-03 | Partial | Approved changed plain-text responses may invoke existing source-specific candidate extraction. HTML adapters and activation remain pending. |
+| AUTO-03 | Partial | Approved static HTML and plain-text responses now feed existing source-specific candidate adapters. HTML parser requires Python, dynamically rendered plans and activation remain pending. |
 | AUTO-04 | Partial | Existing source workflow; no automatic discovery beyond known sources. |
 | AUTO-05 | Partial | Explicit stated-end-date review helper and candidate review inventory; missing dates stay unknown; no unverified promotions published. |
 | AUTO-06 | Implemented, untested | Comparison observation-date and source-freshness fields. |
@@ -101,3 +101,6 @@ Shared responsive page hierarchy and spacing applied to secondary routes. Profil
 
 ## Quality and research follow-up
 Main source scan: 63 findings (20 brand, 30 design, 1 HTML, 12 discovery). Added state-aware bilingual controls, contrast/focus/reflow improvements, explicit local all-route Playwright/axe screenshot harness, and version-consistent offline snapshot. 59-row unmapped research queue enriched with existing data and 12 historical tariff rows across three names, none retail verified. Approved changed plain text may feed source-specific extraction candidate reports; no monitoring activation. No CI, local build, browser audit or deployment performed: GitHub/npm DNS blocked in local environment and Carbon deps not cached. All remaining runtime/external-data gates remain.
+
+## DG Link and quality follow-up
+Mapped DG Link to existing legal listing, one Tanahu area lead, six historical posted term references and six withheld rates/low-speed offers. 46/104 linked; 58 unmapped. Current licence and checkout remain unknown. Added bounded non-executing static HTML conversion to candidate extraction, share change in percentage points, bilingual audit permutations, small responsive/dark-theme improvements and offline refresh action. Main pre-change Carbon scan 64 heuristic findings. No manual CI/build/browser or source activation. Full translations, rendered QA and remaining provider evidence incomplete.

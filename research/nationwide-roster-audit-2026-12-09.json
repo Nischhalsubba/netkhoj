@@ -3863,15 +3863,24 @@
       "legalName": "D.G. Link Network Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-176",
-      "brand": null,
-      "providerSource": null,
+      "brand": "DG Link",
+      "providerSource": "https://dglink.com.np/",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "registry-only; independent provider research incomplete",
-      "evidenceSummary": null,
+      "researchStatus": "Provider-owned indexed tariff and area evidence; live validity unconfirmed",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 6,
+        "withheldObservations": 6,
+        "areaObservationDistricts": [
+          "Tanahu"
+        ],
+        "branchObservationDistricts": [],
+        "providerPolicy": "Provider advertises a router included during active subscription; numerical FUP, throttling and ownership terms NA."
+      },
       "currentLicenceValidity": null,
       "licenceValidityEvidence": null,
       "regulatoryWarning": null,
@@ -5023,12 +5032,24 @@
       "source": "https://www.nta.gov.np/uploads/contents/Updated%20Approved%20Tariff%20List%20of%20Internet%20Service%20Provicers%2020830627.pdf",
       "reviewedOn": "2026-12-09",
       "classification": "Historic regulatory tariff parsed; not current retail, licence validity or district service evidence."
+    },
+    {
+      "legalName": "Beni Communication Pvt.Ltd.",
+      "source": "https://wq.apnic.net/apnic-bin/whois.pl?object_type=aut-num&searchtext=AS150331",
+      "classification": "APNIC AS150331 network identity and Myagdi address; no current retail or service coverage conclusion.",
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "legalName": "Waling Internet Pvt. Ltd.",
+      "source": "https://nta.gov.np/tollfreeno",
+      "classification": "Indexed NTA ISP toll-free directory identifies legal name; current hotline, retail, coverage and licence disposition unconfirmed.",
+      "reviewedOn": "2026-12-09"
     }
   ],
   "evidenceSummary": {
     "rosterEntries": 104,
-    "linkedProfiles": 45,
-    "unlinkedEntries": 59,
+    "linkedProfiles": 46,
+    "unlinkedEntries": 58,
     "districts": 77,
     "expectedDistrictRows": 8008,
     "currentLicenceValidityVerified": 0,
@@ -5049,7 +5070,7 @@
   },
   "unmappedResearchQueue": {
     "reviewedOn": "2026-12-09",
-    "scope": "59-row inventory from existing repository evidence plus three additional parsed historical tariff tables; not 59 independently researched providers.",
+    "scope": "Remaining 58 unmapped listings: existing evidence, not independent current verification.",
     "entries": [
       {
         "legalName": "Japan Nepal Information Communication Technology",
@@ -5761,6 +5782,12 @@
             "legalName": "Waling Internet Pvt. Ltd.",
             "source": "https://wq.apnic.net/apnic-bin/whois.pl?object_type=aut-num&searchtext=AS141691",
             "classification": "APNIC network identity; registered address only, not proof of current licence or household coverage"
+          },
+          {
+            "legalName": "Waling Internet Pvt. Ltd.",
+            "source": "https://nta.gov.np/tollfreeno",
+            "classification": "Indexed NTA ISP toll-free directory identifies legal name; current hotline, retail, coverage and licence disposition unconfirmed.",
+            "reviewedOn": "2026-12-09"
           }
         ],
         "retailVerified": false,
@@ -5872,19 +5899,6 @@
         "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
       },
       {
-        "legalName": "D.G. Link Network Pvt. Ltd.",
-        "licenceNumber": "Fi. Ja. 1-176",
-        "registrySource": "https://nta.gov.np/license",
-        "registeredOfficeEvidence": null,
-        "existingRegulatoryTariffRows": 0,
-        "additionalRegulatoryReferences": 0,
-        "sourceReviews": [],
-        "retailVerified": false,
-        "coverageVerified": false,
-        "currentLicenceValidity": null,
-        "nextAction": "Find current provider-owned retail and service-area evidence; confirm current licence with NTA."
-      },
-      {
         "legalName": "Unite Networks Pvt. Ltd.",
         "licenceNumber": "Fi. Ja. 1-177",
         "registrySource": "https://nta.gov.np/license",
@@ -5929,6 +5943,12 @@
             "legalName": "Beni Communication Pvt.Ltd.",
             "source": "https://play.google.com/store/apps/details?hl=en&id=com.hashcnet.beni",
             "classification": "Indexed Beni Communication self-service application; not a current retail tariff or service-area map. Provider and app relationship requires direct confirmation.",
+            "reviewedOn": "2026-12-09"
+          },
+          {
+            "legalName": "Beni Communication Pvt.Ltd.",
+            "source": "https://wq.apnic.net/apnic-bin/whois.pl?object_type=aut-num&searchtext=AS150331",
+            "classification": "APNIC AS150331 network identity and Myagdi address; no current retail or service coverage conclusion.",
             "reviewedOn": "2026-12-09"
           }
         ],
