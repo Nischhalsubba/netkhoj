@@ -31,15 +31,15 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | ANA-06 | Blocked | No representative measured ISP performance dataset. |
 | ANA-07 | Partial | Existing moderated review workflow; no fabricated complaints/ratings. |
 | ANA-08 | Implemented, untested | Generated per-provider dated subscription metrics, district leads and posted references. |
-| UX-01 | Existing / preserved | Prior brand surfaces unchanged. |
-| UX-02 | Partial | Provider page evidence section and published-reference table added; no full redesign. |
-| UX-03 | Partial | Separate simplified plan finder; original filter/sorting preserved. |
-| UX-04 | Partial | Responsive grid and print styling; rendered QA not performed. |
-| UX-05 | Partial | New controls/tables use existing official Carbon package; full audit pending. |
+| UX-01 | Implemented, untested | Register-driven provider accents and neutral interaction colors; NetKhoj brand and visual hierarchy refreshed. |
+| UX-02 | Partial | Branded profile masthead, evidence counts, primary navigation and shared layout; rendered review pending. |
+| UX-03 | Partial | Official Content Switcher, responsive filter rail and compact mobile filter modal; runtime QA pending. |
+| UX-04 | Partial | Desktop two-pane workspace and mobile/tablet composition; rendered QA not performed. |
+| UX-05 | Partial | IBM Carbon MCP source audit and component-purpose matrix; updated Content Switcher, buttons, tags, typography and spacing. Rendered audit pending. |
 | UX-06 | Implemented, untested | Carbon g100 preference extended to account, reviews, admin and reporting pages; isolated offline snapshot unchanged. |
 | UX-07 | Partial | Shared bilingual district picker and optional bilingual navigation/control labels; dynamic text and full translation still pending. |
 | UX-08 | Partial | New planner empty and invalid-budget states; other screens not audited. |
-| UX-09 | Partial | Labels, status, semantic controls and keyboard-focusable tables; assistive-tech audit not run. |
+| UX-09 | Partial | DOM metric labels, aria-busy and focus treatment; rendered assistive-technology audit pending. |
 | UX-10 | Implemented, untested | Generated district-only pages and index. |
 | AUTO-01 | Partial | Twice-weekly scheduled workflow configured behind explicit repo variable; source permissions and activation pending. |
 | AUTO-02 | Partial | NTA indexes included in same opt-in scheduled monitor; approval and activation pending. |
@@ -83,3 +83,6 @@ Prepared migration 007, gated Worker routes, public reporting page and admin mod
 
 ## NTA history and scheduled monitoring follow-up
 Recovered primary PDF text for Ashadh and Ashoj 2083 Table 2.5, 20 named rows each, total and Other. Screenshot retrieval failed, but parsed rows corroborate existing Ashoj snapshot. Added historical change table and raw JSON; latest Kartik and intervening monthly tables still unavailable. Twice-weekly monitor workflow gated by an explicit repository variable before job starts; variable and individual approvals not set. No manual dispatch, CI, build, deployment or migrations.
+
+## Brand and Carbon audit follow-up
+IBM Carbon MCP source-level guidance and audit used. Shared NetKhoj brand stylesheet and mark, register-driven ISP accents, official view Content Switcher, responsive rail and explicit evidence labels. No manual build or CI, rendered verification remains outstanding. See docs/carbon-brand-audit-2026-12-09.md.
