@@ -55,5 +55,27 @@ module.exports={
     "description": "Compare equal-speed and equal-term offers with source evidence and local availability.",
     "body": "Choose two provider profiles, check documented service in your district, select packages of similar advertised speed and duration, and compare fee scope and eligibility. Confirm both at your address. Compare source dates before deciding. A higher national subscriber count is not a quality ranking.",
     "neBody": "दुई प्रदायक छान्नुहोस्, आफ्नो जिल्लाको सेवा प्रमाण जाँच्नुहोस्, समान विज्ञापित गति र अवधिका योजना छान्नुहोस् र शुल्क तथा योग्यता तुलना गर्नुहोस्। दुवैको ठेगाना उपलब्धता पुष्टि गर्नुहोस्। राष्ट्रिय जडान सङ्ख्या गुणस्तरको क्रम होइन।"
+  },
+  "guides/worldlink-vs-vianet": {
+    "title": "WorldLink vs Vianet internet packages",
+    "ne": "WorldLink र Vianet इन्टरनेट योजना तुलना",
+    "description": "Compare documented WorldLink and Vianet price references, advertised speeds and contract durations in Nepal.",
+    "body": "Compare the providers at the same district and customer eligibility. Published and archived prices are not checkout quotes. The table describes recorded packages, not a recommendation or performance ranking.",
+    "neBody": "समान जिल्ला र ग्राहक योग्यता प्रयोग गरी यी दुई प्रदायक तुलना गर्नुहोस्। प्रकाशित र अभिलेखित रकम हालको खरिद मूल्य होइन। तालिकाले अभिलेखित योजना देखाउँछ, सिफारिस वा वास्तविक गति क्रम होइन।",
+    "pair": [
+      "WorldLink",
+      "Vianet"
+    ]
+  },
+  "guides/dishhome-vs-classic-tech": {
+    "title": "DishHome vs Classic Tech internet packages",
+    "ne": "DishHome र Classic Tech इन्टरनेट योजना तुलना",
+    "description": "Compare documented DishHome and Classic Tech internet price references and district evidence in Nepal.",
+    "body": "Compare matching advertised speeds, term, tax and fee scope. Check television, equipment, installation and renewal charges. Branch presence is not confirmation of local service. No cheapest-provider or quality ranking is inferred.",
+    "neBody": "समान विज्ञापित गति, अवधि, शुल्क र करको आधार तुलना गर्नुहोस्। TV, उपकरण, जडान वा नवीकरण शुल्क बुझ्नुहोस्। शाखा भएको आधारमा स्थानीय सेवा पुष्टि हुँदैन। सस्तो प्रदायक वा गुणस्तरको क्रम अनुमान गरिँदैन।",
+    "pair": [
+      "DishHome",
+      "Classic Tech"
+    ]
   }
 };

@@ -9,7 +9,7 @@ function restrictedQuery(url,role){
  if(!url)return null;
  try{const p=new URL(url);if(p.username!==role||!['postgres:','postgresql:'].includes(p.protocol)||!p.hostname.endsWith('.neon.tech')||!['require','verify-full','verify-ca'].includes(p.searchParams.get('sslmode')))return null;const sql=neon(url);return (statement,params)=>sql.query(statement,params)}catch{return null}
 }
-export default {async fetch(request,env){
+async function routeRequest(request,env){
  const path=new URL(request.url).pathname;
  const communityEnabled=env.NETKHOJ_COMMUNITY_ENABLED==='true';
  if(path==='/api/community/summary')return handleCommunity(request,{enabled:communityEnabled,query:restrictedQuery(env.NETKHOJ_READ_DATABASE_URL,'netkhoj_app')});
@@ -28,4 +28,5 @@ export default {async fetch(request,env){
  }
  if(path.startsWith('/api/'))return notFound();
  return env.ASSETS.fetch(request);
-}};
+}
+export default {async fetch(request,env){const response=await routeRequest(request,env);const pathname=new URL(request.url).pathname;if(!pathname.startsWith('/api/')&&!['/admin','/admin/','/admin.html','/admin.js','/admin.css'].includes(pathname))return response;const headers=new Headers(response.headers);headers.set('X-Robots-Tag','noindex, nofollow');return new Response(response.body,{status:response.status,statusText:response.statusText,headers})}};
