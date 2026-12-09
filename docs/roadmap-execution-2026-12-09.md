@@ -104,3 +104,7 @@ Main source scan: 63 findings (20 brand, 30 design, 1 HTML, 12 discovery). Added
 
 ## DG Link and quality follow-up
 Mapped DG Link to existing legal listing, one Tanahu area lead, six historical posted term references and six withheld rates/low-speed offers. 46/104 linked; 58 unmapped. Current licence and checkout remain unknown. Added bounded non-executing static HTML conversion to candidate extraction, share change in percentage points, bilingual audit permutations, small responsive/dark-theme improvements and offline refresh action. Main pre-change Carbon scan 64 heuristic findings. No manual CI/build/browser or source activation. Full translations, rendered QA and remaining provider evidence incomplete.
+
+
+## CI repair candidate
+Main run 48258383406: 178/180 core, disposable PostgreSQL passed; build/browser skipped. The apparent 91/104 discrepancy was status wording, not missing rows. Standard unknown status retained on all 104 records; 13 warning notes preserved separately. Expanded catalog links: 46, unlinked: 58. Monitor contract reconciled to 46 catalog providers plus three regulator indexes, all disabled, empty baseline; exact archive inventory assertion retained. Targeted isolated function and input checks passed, full CI pending. DATA-02, AUTO-01/02, UX-05/09 remain partial until full verification; all other 58-row statuses unchanged. No runtime verification or external data completion claimed.
