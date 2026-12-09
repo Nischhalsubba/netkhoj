@@ -38,4 +38,17 @@ function matchRenewal(first,offers){
  if(matches.length!==1)return matches.length?{status:'ambiguous'}:none;
  return {status:'matched',offer:matches[0]};
 }
-return {providerChoices,monthly,ownership,filter,decodeState,encodeState,defaults,packageGroups,difference,connectionCost,matchRenewal};});
+
+function reviewSample(reviews){if(!Array.isArray(reviews)||!reviews.length||reviews.some(r=>!Number.isInteger(r?.rating)||r.rating<1||r.rating>5))return null;return {count:reviews.length,average:reviews.reduce((n,r)=>n+r.rating,0)/reviews.length};}
+function comparisonFocus(offers,criterion,reviews={}){
+ const labels={speed:'Highest advertised speed',monthly:'Lowest shown monthly amount',term:'Lowest shown term payment',value:'Lowest shown cost per Mbps',reviews:'Highest loaded review average'};
+ const none=message=>({ids:[],label:labels[criterion]||'',message});
+ if(!labels[criterion]||offers.length<2)return none('Select at least two plans to compare.');
+ const reviewFor=o=>Object.hasOwn(reviews,o.isp)?reviews[o.isp]:null;
+ const values=offers.map(o=>criterion==='speed'?o.speed:criterion==='monthly'?monthly(o):criterion==='term'?o.price:criterion==='value'?(monthly(o)!==null&&valid(o.speed)&&o.speed>0?monthly(o)/o.speed:null):reviewFor(o)?.average);
+ if(criterion==='reviews'&&(new Set(offers.map(o=>o.isp)).size<2||offers.some(o=>!reviewFor(o)||reviewFor(o).count<5)))return none('At least five loaded approved reviews per selected provider and two distinct providers are required to highlight a review leader.');
+ if(values.some(v=>!valid(v))||values.every(v=>v===values[0]))return none(values.every(v=>valid(v))?'Selected plans tie on this criterion.':'Insufficient documented values for this criterion.');
+ const best=(criterion==='speed'||criterion==='reviews'?Math.max:Math.min)(...values);
+ return {ids:offers.filter((o,i)=>values[i]===best).map(o=>o.id),label:labels[criterion],message:criterion==='reviews'?'Provider-level average of loaded moderated reviews only; not a full-population rating or a plan-specific review.':criterion==='speed'?'Advertised download speed, not measured performance.':'Displayed amounts only; terms, taxes, fees, eligibility and evidence dates may differ. Not a verified cheapest plan or overall recommendation.'};
+}
+return {comparisonFocus,reviewSample,providerChoices,monthly,ownership,filter,decodeState,encodeState,defaults,packageGroups,difference,connectionCost,matchRenewal};});
