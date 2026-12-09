@@ -1228,7 +1228,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-155",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "World Fiber Net"
     },
     {
       "name": "Swift Net Pvt. Ltd.",

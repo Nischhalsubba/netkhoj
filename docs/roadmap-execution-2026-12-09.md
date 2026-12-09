@@ -1,0 +1,73 @@
+# NetKhoj six-phase execution ledger — 2026-12-09
+Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual incremental code/data, no duplicate replacement of existing flows, no paid services, no live migration, no manual CI/tests or deployment. "Implemented, untested" means code written, not confirmed runtime behavior. Existing means code inspected, not live verification.
+
+| ID | Status | Evidence / limitation |
+|---|---|---|
+| DATA-01 | Partial | World Fiber Net researched; 24 additional old regulator office-only leads; 61 listings unlinked. |
+| DATA-02 | Partial | 43/104 linked; new exact legal-name mapping. |
+| DATA-03 | Blocked | Latest registry/expiry not individually verified; older direct register differs. |
+| DATA-04 | Partial | Four new World Fiber Net service districts; all 77 evidence-based district pages generated. |
+| DATA-05 | Partial | 12 rate observations from two source versions; withheld because contract terms unclear. |
+| DATA-06 | Partial | Unknown tax preserved; no tax-inclusive claim. |
+| DATA-07 | Partial | Comparison shows existing structured fees, unknown new fees retained. |
+| DATA-08 | Partial | Provider's advertised unlimited policy stored; no fabricated FUP thresholds. |
+| DATA-09 | Existing / preserved | Existing business-reference separation preserved; World Fiber corporate offers not imported. |
+| DATA-10 | Partial | Conflicting source versions retained; no automatic expiration inference. |
+| CMP-01 | Existing / partial | Existing matching renewal and fee calculator; actual first-year/renewal data incomplete. |
+| CMP-02 | Existing / preserved | Existing 1/2/3/5 year manual calculator retained. |
+| CMP-03 | Existing / preserved | Existing price/Mbps comparison and sorting retained. |
+| CMP-04 | Implemented, untested | Advertised upload comparison row; actual speed data unavailable. |
+| CMP-05 | Existing / partial | Existing FUP evidence rows and plan policy notes; incomplete limits. |
+| CMP-06 | Partial | Existing equipment plus fee and cable details; complete Wi-Fi generation data absent. |
+| CMP-07 | Partial | Existing package variant; IPTV channel counts not comprehensively available. |
+| CMP-08 | Existing / preserved | Existing focus criteria and highlights retained. |
+| CMP-09 | Pending | Custom criteria/columns not implemented in this batch. |
+| CMP-10 | Implemented, untested | Household plan finder filters by district, advertised speed, budget and basis; no quality claim. |
+| ANA-01 | Partial | Existing dated national subscriber snapshot shown in insights; no newly comparable history. |
+| ANA-02 | Blocked | Latest table not retrievable; no monthly trend. |
+| ANA-03 | Blocked | No comparable periods; no growth ranking. |
+| ANA-04 | Implemented, untested | Documented area-district counts ranked, branch counts separate. |
+| ANA-05 | Partial | Raw rate version conflicts stored; no continuous price history. |
+| ANA-06 | Blocked | No representative measured ISP performance dataset. |
+| ANA-07 | Partial | Existing moderated review workflow; no fabricated complaints/ratings. |
+| ANA-08 | Implemented, untested | Generated per-provider dated subscription metrics, district leads and posted references. |
+| UX-01 | Existing / preserved | Prior brand surfaces unchanged. |
+| UX-02 | Partial | Provider page evidence section and published-reference table added; no full redesign. |
+| UX-03 | Partial | Separate simplified plan finder; original filter/sorting preserved. |
+| UX-04 | Partial | Responsive grid and print styling; rendered QA not performed. |
+| UX-05 | Partial | New controls/tables use existing official Carbon package; full audit pending. |
+| UX-06 | Pending | Dark mode not implemented. |
+| UX-07 | Pending | Complete Nepali localization not implemented. |
+| UX-08 | Partial | New planner empty and invalid-budget states; other screens not audited. |
+| UX-09 | Partial | Labels, status, semantic controls and keyboard-focusable tables; assistive-tech audit not run. |
+| UX-10 | Implemented, untested | Generated district-only pages and index. |
+| AUTO-01 | Partial | Expanded disabled source registry; manual monitor preserved, schedule and approval blocked. |
+| AUTO-02 | Partial | NTA indexes added as approval-gated monitor candidates. |
+| AUTO-03 | Partial | Existing content-hash monitor, no automatic price extraction across all sources. |
+| AUTO-04 | Partial | Existing source workflow; no automatic discovery beyond known sources. |
+| AUTO-05 | Pending | No complete effective-date evidence; no automatic expiration claim. |
+| AUTO-06 | Implemented, untested | Comparison observation-date and source-freshness fields. |
+| AUTO-07 | Partial | Dated conflicting rate evidence preserved; source change baseline review existing. |
+| AUTO-08 | Existing / deployment-gated | Existing admin queue; live setup/migration not authorized. |
+| AUTO-09 | Existing / deployment-gated | Existing in-app alert feature; live account/notification setup not authorized. |
+| AUTO-10 | Implemented, untested | Build-generated completeness JSON and insight page. |
+| APP-01 | Implemented, untested | Local favorite provider toggles plus existing saved comparisons. |
+| APP-02 | Existing / deployment-gated | Existing bounded connection test; hosted endpoint not verified. |
+| APP-03 | Existing / deployment-gated | Existing account and moderated review code, live migrations not authorized. |
+| APP-04 | Pending | Community coverage intake/moderation not implemented; avoid publishing unverified reports. |
+| APP-05 | Pending | Outage intake and aggregate verification not implemented. |
+| APP-06 | Implemented, untested | Household criteria plan finder; no predictive quality ranking. |
+| APP-07 | Existing / preserved | Existing shareable comparison URL plus planner deep link. |
+| APP-08 | Implemented, untested | Selected comparison CSV and browser print/save-as-PDF; print fidelity not tested. |
+| APP-09 | Partial | Generated metadata and district landing pages; noindex deliberately retained. |
+| APP-10 | Pending | Offline/PWA cache not added; private authenticated route caching risk and QA pending. |
+
+## Data provenance
+- https://worldfibernet.net.np/ — recent indexed version names Nuwakot, Rasuwa, Dhading, Kathmandu; monthly rates differ from older direct cached view (basic 40/75, 100, 150 Mbps). Both versions retained without invented contract months or tax. Provider's uptime marketing claim not used as measured performance.
+- https://nta.gov.np/license — older directly retrieved register uses 102 Internet-with-Email; newer index and reconciled snapshot differ. 24 registered-office district records recorded as address-only (not counted as branch or service). No new expiry/active licence conclusion.
+- https://nta.gov.np/mispdf — indexed Kartik 2083 dated 2026-12-04; primary table not retrieved, prior September metric preserved.
+- https://www.nta.gov.np/content/approved-tarrif-list-of-isp — index checked; no new PDF table rows imported.
+- https://carbondesignsystem.com/building-blocks/core/components/data-table/code/ — reused existing official Carbon Web Components and tokens.
+
+## Decisions and blockers
+District pages and insights generated in existing static build, no framework migration or hosting change. Favorites are device-local; exports only selected catalog evidence, formula prefixes escaped. No unapproved crawling, scheduled monitor, current subscriber claims, automated promotion of historical prices, or offline caching of authenticated routes. Public verification needs direct NTA disposition records, current provider written quotes and service area maps; independent performance/review data remain absent. Runtime tests, browser rendering, accessibility and deployment not verified by owner's instruction. Data counts derived from stored inputs, not a fresh build.

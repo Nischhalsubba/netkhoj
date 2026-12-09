@@ -141,3 +141,6 @@ body:has(#tray:not([hidden])) main{padding-block-end:var(--cds-spacing-12)}
    that surface below their transparent resting state, not the brand tint;
    the component itself still owns hover, active, disabled and focus styles. */
 #cards .flat-action cds-button[kind="tertiary"]{background-color:var(--cds-background)}
+
+.comparison-export{display:flex;flex-wrap:wrap;align-items:center;gap:var(--cds-spacing-04);margin-block:var(--cds-spacing-05)}
+@media print{body{padding:0;color:#000;background:#fff}header,footer,.comparison-tools,.comparison-footer,.comparison-export,.sticky,.browse-guide,#compare cds-button{display:none!important}main{padding:0;max-width:none}#compare{border:0;padding:0}#comparison{overflow:visible}#comparison .criterion-label{display:none}#comparison cds-table{min-width:0}#comparison cds-table-cell,#comparison cds-table-header-cell{overflow-wrap:anywhere;max-width:100%}#comparison cds-table-row{break-inside:avoid}}

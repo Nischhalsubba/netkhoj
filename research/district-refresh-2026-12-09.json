@@ -476,6 +476,46 @@
       "localities": [],
       "observedOn": "2026-12-09",
       "addressVerified": false
+    },
+    {
+      "provider": "World Fiber Net",
+      "district": "Nuwakot",
+      "kind": "area",
+      "localities": [],
+      "source": "https://worldfibernet.net.np/",
+      "note": "Official provider lists this service district; address serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "World Fiber Net",
+      "district": "Rasuwa",
+      "kind": "area",
+      "localities": [],
+      "source": "https://worldfibernet.net.np/",
+      "note": "Official provider lists this service district; address serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "World Fiber Net",
+      "district": "Dhading",
+      "kind": "area",
+      "localities": [],
+      "source": "https://worldfibernet.net.np/",
+      "note": "Official provider lists this service district; address serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
+    },
+    {
+      "provider": "World Fiber Net",
+      "district": "Kathmandu",
+      "kind": "area",
+      "localities": [],
+      "source": "https://worldfibernet.net.np/",
+      "note": "Official provider lists this service district; address serviceability not established.",
+      "observedOn": "2026-12-09",
+      "addressVerified": false
     }
   ],
   "rechecks": [
@@ -856,6 +896,15 @@
       "liveCheckoutVerified": false,
       "completeCoverageVerified": false,
       "result": "Provider offers home/office broadband and explicit Kathmandu Valley fiber/radio region. Listed prices primarily dedicated/SME, not verified home packages."
+    },
+    {
+      "provider": "World Fiber Net",
+      "coverageSource": "https://worldfibernet.net.np/",
+      "planSource": "https://worldfibernet.net.np/",
+      "reviewedOn": "2026-12-09",
+      "liveCheckoutVerified": false,
+      "completeCoverageVerified": false,
+      "result": "Recent indexed homepage and older directly retrievable copy agree on four service districts but disagree on basic, 100 and 150 Mbps rates. Listed monthly rates lack confirmed contract duration, taxes and checkout eligibility. Keep rates separate."
     }
   ],
   "priceRechecks": [
@@ -1064,6 +1113,13 @@
       "source": "https://www.mercantile.com.np/internet_introduction.php",
       "coverage": null,
       "policy": "Home/business broadband advertised; current residential price and FUP NA"
+    },
+    {
+      "name": "World Fiber Net",
+      "legalName": "World Fiber Net Pvt. Ltd.",
+      "source": "https://worldfibernet.net.np/",
+      "coverage": null,
+      "policy": "Provider advertises unlimited data/no throttling; exact plan and effective terms unconfirmed"
     }
   ],
   "institutionalProjectNote": "NTA RTDF completed district project list includes WorldLink, Vianet, TechMinds, Mercantile, Subisu and Nepal Telecom. Institutional network projects are not evidence of residential retail availability; do not import as household coverage.",
@@ -3756,5 +3812,175 @@
   ],
   "researchLimits": {
     "priceAge": "Newly recovered Bihunkot and Oasis pages are cached historical references. Below 50 Mbps observations and conflicting annual offers withheld. October 2026 industry withdrawal reported at https://kathmandupost.com/money/2026/10/06/isps-face-questions-over-decision-to-drop-low-cost-internet-packages."
-  }
+  },
+  "unconfirmedMonthlyRates": [
+    {
+      "brand": "World Fiber Net",
+      "speedMbps": 75,
+      "monthlyRateNpr": 1100,
+      "months": null,
+      "taxTreatment": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "router": null,
+      "iptv": null,
+      "fup": "Unlimited/no throttling advertised",
+      "source": "https://worldfibernet.net.np/",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Indexed provider page approximately two weeks old",
+      "currentRetailVerified": false,
+      "reason": "Billing term, taxes and eligibility not confirmed; older copy differs for some tiers."
+    },
+    {
+      "brand": "World Fiber Net",
+      "speedMbps": 100,
+      "monthlyRateNpr": 1200,
+      "months": null,
+      "taxTreatment": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "router": "Router and dropwire advertised included",
+      "iptv": "Internet and TV advertised included",
+      "fup": "Unlimited/no throttling advertised",
+      "source": "https://worldfibernet.net.np/",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Indexed provider page approximately two weeks old",
+      "currentRetailVerified": false,
+      "reason": "Billing term, taxes and eligibility not confirmed; older copy differs for some tiers."
+    },
+    {
+      "brand": "World Fiber Net",
+      "speedMbps": 150,
+      "monthlyRateNpr": 1500,
+      "months": null,
+      "taxTreatment": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "router": "Router and dropwire advertised included",
+      "iptv": "Internet and TV advertised included",
+      "fup": "Unlimited/no throttling advertised",
+      "source": "https://worldfibernet.net.np/",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Indexed provider page approximately two weeks old",
+      "currentRetailVerified": false,
+      "reason": "Billing term, taxes and eligibility not confirmed; older copy differs for some tiers."
+    },
+    {
+      "brand": "World Fiber Net",
+      "speedMbps": 200,
+      "monthlyRateNpr": 1650,
+      "months": null,
+      "taxTreatment": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "router": "Router and dropwire advertised included",
+      "iptv": "Internet and TV advertised included",
+      "fup": "Unlimited/no throttling advertised",
+      "source": "https://worldfibernet.net.np/",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Indexed provider page approximately two weeks old",
+      "currentRetailVerified": false,
+      "reason": "Billing term, taxes and eligibility not confirmed; older copy differs for some tiers."
+    },
+    {
+      "brand": "World Fiber Net",
+      "speedMbps": 250,
+      "monthlyRateNpr": 1950,
+      "months": null,
+      "taxTreatment": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "router": "Router and dropwire advertised included",
+      "iptv": "Internet and TV advertised included",
+      "fup": "Unlimited/no throttling advertised",
+      "source": "https://worldfibernet.net.np/",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Indexed provider page approximately two weeks old",
+      "currentRetailVerified": false,
+      "reason": "Billing term, taxes and eligibility not confirmed; older copy differs for some tiers."
+    },
+    {
+      "brand": "World Fiber Net",
+      "speedMbps": 400,
+      "monthlyRateNpr": 3500,
+      "months": null,
+      "taxTreatment": null,
+      "installationNpr": null,
+      "renewalNpr": null,
+      "router": "Router and dropwire advertised included",
+      "iptv": "Internet and TV advertised included",
+      "fup": "Unlimited/no throttling advertised",
+      "source": "https://worldfibernet.net.np/",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Indexed provider page approximately two weeks old",
+      "currentRetailVerified": false,
+      "reason": "Billing term, taxes and eligibility not confirmed; older copy differs for some tiers."
+    },
+    {
+      "brand": "World Fiber Net",
+      "speedMbps": 40,
+      "monthlyRateNpr": 900,
+      "months": null,
+      "source": "https://worldfibernet.net.np/",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Older directly retrievable copy, approximately four months old",
+      "currentRetailVerified": false,
+      "reason": "Historical comparison of source versions only; not an offer."
+    },
+    {
+      "brand": "World Fiber Net",
+      "speedMbps": 100,
+      "monthlyRateNpr": 1050,
+      "months": null,
+      "source": "https://worldfibernet.net.np/",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Older directly retrievable copy, approximately four months old",
+      "currentRetailVerified": false,
+      "reason": "Historical comparison of source versions only; not an offer."
+    },
+    {
+      "brand": "World Fiber Net",
+      "speedMbps": 150,
+      "monthlyRateNpr": 1243,
+      "months": null,
+      "source": "https://worldfibernet.net.np/",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Older directly retrievable copy, approximately four months old",
+      "currentRetailVerified": false,
+      "reason": "Historical comparison of source versions only; not an offer."
+    },
+    {
+      "brand": "World Fiber Net",
+      "speedMbps": 200,
+      "monthlyRateNpr": 1650,
+      "months": null,
+      "source": "https://worldfibernet.net.np/",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Older directly retrievable copy, approximately four months old",
+      "currentRetailVerified": false,
+      "reason": "Historical comparison of source versions only; not an offer."
+    },
+    {
+      "brand": "World Fiber Net",
+      "speedMbps": 250,
+      "monthlyRateNpr": 1950,
+      "months": null,
+      "source": "https://worldfibernet.net.np/",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Older directly retrievable copy, approximately four months old",
+      "currentRetailVerified": false,
+      "reason": "Historical comparison of source versions only; not an offer."
+    },
+    {
+      "brand": "World Fiber Net",
+      "speedMbps": 400,
+      "monthlyRateNpr": 3500,
+      "months": null,
+      "source": "https://worldfibernet.net.np/",
+      "observedOn": "2026-12-09",
+      "sourceAccess": "Older directly retrievable copy, approximately four months old",
+      "currentRetailVerified": false,
+      "reason": "Historical comparison of source versions only; not an offer."
+    }
+  ]
 }

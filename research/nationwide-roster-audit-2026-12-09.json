@@ -404,7 +404,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Kathmandu",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Ncell Axiata Limited",
@@ -624,7 +631,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Kathmandu",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "C. G. Communications Ltd.",
@@ -1743,7 +1757,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Kavrepalanchok",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "G.R.S. Link Internet Service Pvt. Ltd.",
@@ -2113,7 +2134,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Jhapa",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Smart Link Network Pvt. Ltd.",
@@ -2146,7 +2174,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Kathmandu",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Prime Network Pvt. Ltd.",
@@ -2190,7 +2225,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Chitwan",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "City Net Pvt. Ltd.",
@@ -2223,7 +2265,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Kathmandu",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Pathibhara Network Pvt. Ltd.",
@@ -2322,7 +2371,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Parsa",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Cosmic Net Pvt. Ltd.",
@@ -2355,7 +2411,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Nawalparasi East",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Sinko I.T. Engineering Pvt. Ltd.",
@@ -2454,7 +2517,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Kailali",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Fibertel Fibernet Pvt. Ltd.",
@@ -2487,7 +2557,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Kailali",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Metrolink Business Group Pvt. Ltd.",
@@ -2520,7 +2597,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Rupandehi",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Infonet Communication Pvt. Ltd.",
@@ -2553,7 +2637,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Arghakhanchi",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Big Marshyangdi Net Pvt. Ltd.",
@@ -2633,7 +2724,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Kathmandu",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Direct Media Pvt. Ltd.",
@@ -2745,7 +2843,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Kaski",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Clean Network Pvt. Ltd.",
@@ -2778,7 +2883,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Siraha",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Limpid I.C.T. Solution Pvt. Ltd.",
@@ -2811,7 +2923,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Dhanusha",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Nepal Air Link Pvt. Ltd.",
@@ -2844,7 +2963,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Kathmandu",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Bihunkot Internet Pvt. Ltd.",
@@ -2969,7 +3095,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Tanahu",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Zishan Network Pvt. Ltd.",
@@ -3025,15 +3158,31 @@
       "legalName": "World Fiber Net Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-155",
-      "brand": null,
-      "providerSource": null,
+      "brand": "World Fiber Net",
+      "providerSource": "https://worldfibernet.net.np/",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "registry-only; independent provider research incomplete",
-      "evidenceSummary": null,
+      "researchStatus": "profile and named district evidence; monthly rates withheld from comparable offers",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "unpricedTiers": 0,
+        "areaObservationDistricts": [
+          "Dhading",
+          "Kathmandu",
+          "Nuwakot",
+          "Rasuwa"
+        ],
+        "branchObservationDistricts": [],
+        "feeEvidenceObservationCount": 0,
+        "renewalEvidenceObservationCount": 0,
+        "installationEvidenceObservationCount": 0,
+        "fupEvidenceObservationCount": 0,
+        "providerPolicy": "Provider advertises unlimited data/no throttling; exact plan and effective terms unconfirmed"
+      },
       "currentLicenceValidity": null,
       "licenceValidityEvidence": null,
       "regulatoryWarning": null,
@@ -3085,7 +3234,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Okhaldhunga",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Pals Network Pvt. Ltd.",
@@ -3118,7 +3274,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Rupandehi",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Waling Internet Pvt. Ltd.",
@@ -3151,7 +3314,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Syangja",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Lumbini Max Digital cable Net Pvt. Ltd.",
@@ -3195,7 +3365,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Rupandehi",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Super Sitapaila Cable Net Pvt. Ltd.",
@@ -3228,7 +3405,14 @@
         "allInstallationFeesVerified",
         "allRenewalFeesVerified",
         "allFUPPoliciesVerified"
-      ]
+      ],
+      "registeredOfficeEvidence": {
+        "district": "Kathmandu",
+        "source": "https://nta.gov.np/license",
+        "observedOn": "2026-12-09",
+        "scope": "Older NTA register, address only; neither branch availability nor residential coverage",
+        "currentAddressVerified": false
+      }
     },
     {
       "legalName": "Broad Band Nepal Pvt. Ltd.",
@@ -4769,11 +4953,19 @@
   ],
   "evidenceSummary": {
     "rosterEntries": 104,
-    "linkedProfiles": 42,
-    "unlinkedEntries": 62,
+    "linkedProfiles": 43,
+    "unlinkedEntries": 61,
     "districts": 77,
     "expectedDistrictRows": 8008,
     "currentLicenceValidityVerified": 0,
-    "currentResidentialCheckoutVerified": 0
+    "currentResidentialCheckoutVerified": 0,
+    "registeredOfficeLeadsAdded": 24
+  },
+  "latestSourceReview": {
+    "observedOn": "2026-12-09",
+    "registrySource": "https://nta.gov.np/license",
+    "registryAccess": "English indexed register and older directly retrievable Nepali register disagree (stored current snapshot 103 Internet-with-Email; older direct 102). Retain separate snapshots, no inferred expiry.",
+    "misSource": "https://nta.gov.np/mispdf",
+    "misAccess": "Indexed Kartik 2083 release listed 2026-12-04; latest primary table not retrieved. Existing September metric snapshot unchanged."
   }
 }

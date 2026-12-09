@@ -13,3 +13,7 @@ Source-specific price extraction, scheduled monitoring, automatic notification d
 
 ## Explicit baseline review
 Use `npm run review:source -- monitor-output/report.json <exact-source-url> <observed-sha256> --reviewed-content` only after actually reviewing content. Requires a nonexpired source approval, a recent successful observation, and exact prior fingerprint match. Writes a local ignored reviewed-baseline candidate; never writes the committed baseline or catalog automatically. All original monitoring entries remain disabled unless permissions are verified.
+
+
+## Roadmap update — 2026-12-09
+46 exact candidate URLs are now listed (including official NTA indexes and catalog profile sources). 22 added; all additions disabled pending individual terms/robots/permission review. Monitor allowlist now includes supported profile sources and these exact NTA indexes. Existing expiry, no-redirect, response cap, explicit approval and manual workflow unchanged. Build generates /research/catalog-completeness.json, /insights/ and district evidence pages; no scheduled workflow or publication enabled.

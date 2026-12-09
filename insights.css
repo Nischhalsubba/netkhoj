@@ -1,0 +1,10 @@
+/* Carbon composition for evidence and planning pages. */
+.insight-grid,.district-grid,.planner-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:var(--cds-spacing-05);margin-block:var(--cds-spacing-05)}
+.insight-stat{padding:var(--cds-spacing-05);background:var(--cds-layer-01)}
+.insight-stat strong{font-size:1.75rem;font-weight:400;color:var(--cds-text-primary)}
+.district-grid a{display:block;padding:var(--cds-spacing-04);border:1px solid var(--cds-border-subtle-01);background:var(--cds-layer-01)}
+main>section.panel{margin-block:var(--cds-spacing-06)}
+.planner-actions{display:flex;flex-wrap:wrap;gap:var(--cds-spacing-04);margin-block:var(--cds-spacing-05)}
+.planner-result{padding:var(--cds-spacing-04);margin-block:var(--cds-spacing-03);border:1px solid var(--cds-border-subtle-01)}
+.planner-result p{margin-block:var(--cds-spacing-02)}
+@media(max-width:672px){.insight-grid,.district-grid,.planner-grid{grid-template-columns:1fr}.planner-actions cds-button{width:100%}}
