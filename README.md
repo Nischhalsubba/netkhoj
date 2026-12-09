@@ -59,3 +59,5 @@ See [preview acceptance checklist](docs/v017-acceptance.md). The branch version 
 Location visibility is based on evidence, not package count: unknown coverage remains selectable, and only reviewed comprehensive absence evidence may hide an exact location. See [coverage visibility audit](docs/coverage-visibility-2026-12-09.md).
 
 Comparison highlighting supports differences, advertised speed, shown monthly/term payment, shown cost per Mbps, and loaded moderated review samples. Raw displayed costs are not verified total ownership costs. Filter dialog uses official Carbon form controls.
+
+Provider cards use source-documented, approximate identity colors for reviewed providers; unreviewed providers use the standard Carbon surface. See [provider palette register](docs/provider-brand-colors.json). Comparison actions and evidence status colors remain consistent.
