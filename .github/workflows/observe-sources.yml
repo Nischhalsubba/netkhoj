@@ -1,10 +1,13 @@
-name: ISP source observation (manual)
+name: ISP source observation (approval gated)
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * 1,4'
 permissions:
   contents: read
 jobs:
   observe:
+    if: github.event_name == 'workflow_dispatch' || vars.NETKHOJ_SOURCE_MONITOR_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

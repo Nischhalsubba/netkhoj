@@ -17,3 +17,6 @@ Use `npm run review:source -- monitor-output/report.json <exact-source-url> <obs
 
 ## Roadmap update — 2026-12-09
 46 exact candidate URLs are now listed (including official NTA indexes and catalog profile sources). 22 added; all additions disabled pending individual terms/robots/permission review. Monitor allowlist now includes supported profile sources and these exact NTA indexes. Existing expiry, no-redirect, response cap, explicit approval and manual workflow unchanged. Build generates /research/catalog-completeness.json, /insights/ and district evidence pages; no scheduled workflow or publication enabled.
+
+
+2026-12-09 follow-up: scheduled Mondays and Thursdays 03:23 UTC; scheduled job only runs if repository variable NETKHOJ_SOURCE_MONITOR_ENABLED is explicitly true. Variable not configured by this work. Manual dispatch unchanged. Exact source approvals and 90-day authorization expiry remain mandatory; all added sources disabled. Reports are artifacts only; no automatic data publication, no automatic baseline commit. GitHub Actions billing/permissions and source terms must be confirmed before activation. Source: https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-jobs-with-conditions.

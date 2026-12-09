@@ -1,7 +1,7 @@
 {
   "source": "https://nta.gov.np/mispdf",
   "observedOn": "2026-12-09",
-  "access": "Indexed current report list; directly accessible version is older. PDF tables inaccessible; no subscriber counts imported.",
+  "access": "Indexed official report list; Ashadh and Ashoj Table 2.5 parsed in subsequent source search; screenshot retrieval failed; Kartik and other tables not retrieved.",
   "reports": [
     {
       "period": "Kartik 2083",
@@ -15,7 +15,10 @@
       "publishedOn": "2026-11-03",
       "source": "https://nta.gov.np/mispdf",
       "subscriberTableVerified": false,
-      "subscriptions": null
+      "subscriptions": 3597063,
+      "subscriberTableTextRetrieved": true,
+      "tableSource": "https://nta.gov.np/uploads/contents/MIS_Ashoj_2083.pdf#page=11",
+      "note": "Parsed official PDF Table 2.5; screenshot unavailable."
     },
     {
       "period": "Bhadra 2083",
@@ -36,7 +39,10 @@
       "publishedOn": "2026-07-17",
       "source": "https://nta.gov.np/mispdf",
       "subscriberTableVerified": false,
-      "subscriptions": null
+      "subscriptions": 3573955,
+      "subscriberTableTextRetrieved": true,
+      "tableSource": "https://old.nta.gov.np/uploads/contents/MIS%20_Ashadh%202083.pdf#page=11",
+      "note": "Parsed official PDF Table 2.5; screenshot unavailable."
     },
     {
       "period": "Jestha 2083",

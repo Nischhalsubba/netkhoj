@@ -23,9 +23,9 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | CMP-08 | Existing / preserved | Existing focus criteria and highlights retained. |
 | CMP-09 | Implemented, untested | Field presets and visibility toggles for selected plan columns; shortlist preserved. |
 | CMP-10 | Implemented, untested | Household plan finder filters by district, advertised speed, budget and basis; no quality claim. |
-| ANA-01 | Partial | Existing dated national subscriber snapshot shown in insights; no newly comparable history. |
-| ANA-02 | Blocked | Seven dated official MIS publication index entries recorded; subscriber tables unavailable, no monthly trend. |
-| ANA-03 | Blocked | No comparable periods; no growth ranking. |
+| ANA-01 | Implemented, untested | Two parsed official NTA Table 2.5 snapshots for 20 named providers, raw data and comparison; screenshot unavailable. |
+| ANA-02 | Partial | Two comparable NTA periods available, but full monthly series and latest Kartik missing. |
+| ANA-03 | Implemented, untested | Percentage change ranking for 20 named ISPs between Ashadh and Ashoj only; not live growth or quality. |
 | ANA-04 | Implemented, untested | Documented area-district counts ranked, branch counts separate. |
 | ANA-05 | Partial | Raw rate version conflicts stored; no continuous price history. |
 | ANA-06 | Blocked | No representative measured ISP performance dataset. |
@@ -41,8 +41,8 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | UX-08 | Partial | New planner empty and invalid-budget states; other screens not audited. |
 | UX-09 | Partial | Labels, status, semantic controls and keyboard-focusable tables; assistive-tech audit not run. |
 | UX-10 | Implemented, untested | Generated district-only pages and index. |
-| AUTO-01 | Partial | Expanded disabled source registry; manual monitor preserved, schedule and approval blocked. |
-| AUTO-02 | Partial | NTA indexes added as approval-gated monitor candidates. |
+| AUTO-01 | Partial | Twice-weekly scheduled workflow configured behind explicit repo variable; source permissions and activation pending. |
+| AUTO-02 | Partial | NTA indexes included in same opt-in scheduled monitor; approval and activation pending. |
 | AUTO-03 | Partial | Existing content-hash monitor, no automatic price extraction across all sources. |
 | AUTO-04 | Partial | Existing source workflow; no automatic discovery beyond known sources. |
 | AUTO-05 | Partial | Explicit stated-end-date review helper and candidate review inventory; missing dates stay unknown; no unverified promotions published. |
@@ -80,3 +80,6 @@ Ultranet and Sky Broadband added, six provider-documented district leads; 15 pri
 
 ## Community and comparison follow-up
 Prepared migration 007, gated Worker routes, public reporting page and admin moderation. No live schema or flag changes. Reports contain no free text or exact address; account-linked privately and cascade with account deletion; public counts require three distinct accounts in seven days. Annual projections require explicit annual total and matching renewal; no verified future cost claim. Bilingual district options, navigation preference and extended g100 theme. Existing code inspection only, no manual tests or rendered validation.
+
+## NTA history and scheduled monitoring follow-up
+Recovered primary PDF text for Ashadh and Ashoj 2083 Table 2.5, 20 named rows each, total and Other. Screenshot retrieval failed, but parsed rows corroborate existing Ashoj snapshot. Added historical change table and raw JSON; latest Kartik and intervening monthly tables still unavailable. Twice-weekly monitor workflow gated by an explicit repository variable before job starts; variable and individual approvals not set. No manual dispatch, CI, build, deployment or migrations.
