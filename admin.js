@@ -4,7 +4,7 @@ function clearAdminState(){
  const hadFocus=$('workspace').contains(document.activeElement);
  accessEpoch++;authenticated=false;offset=0;next=null;
  $('workspace').hidden=true;$('rows').replaceChildren();$('moderationRows').replaceChildren();
- $('moderationStatus').textContent='';$('selected').textContent='';$('draft').reset();$('review').reset();
+ $('moderationStatus').textContent='';$('communityModerateRows')?.replaceChildren();if($('communityModerateStatus'))$('communityModerateStatus').textContent='';$('selected').textContent='';$('draft').reset();$('review').reset();
  $('reviewSection').hidden=true;$('checklistStatus').textContent='';$('more').hidden=true;$('session').textContent='Not signed in';
  $('retryAdmin').hidden=false;$('retryAdmin').disabled=false;
  if(hadFocus)$('retryAdmin').focus();

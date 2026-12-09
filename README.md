@@ -70,3 +70,5 @@ Generated national ISP insights, evidence-backed district landing pages, source-
 Additional roadmap preferences: customizable comparison fields/visible package columns, public Carbon dark theme, bilingual planner district labels/search, local anonymous coverage/outage report drafts (not sent), and /offline/ opt-in public research snapshot. Offline caching excludes accounts, admin and APIs; not a full offline app. Runtime behavior and installability unverified.
 
 Regional follow-up: Ultranet and Sky Broadband profiles, six named district leads, 15 withheld observations. Public evidence review at /evidence-review.html and generated /research/review-inventory.json; no current price promotions or growth metrics inferred.
+
+Community reporting preview: /community.html with prepared migration 007 and feature-flagged API, moderation and minimum-three-account aggregate logic. Not activated. Annual shown-payment projections and bilingual navigation controls added; full Nepali localization and actual deployment QA pending. See [community handover](docs/community-reporting-2026-12-09.md).
