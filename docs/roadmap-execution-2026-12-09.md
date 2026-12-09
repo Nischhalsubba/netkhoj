@@ -21,7 +21,7 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | CMP-06 | Partial | Existing equipment plus fee and cable details; complete Wi-Fi generation data absent. |
 | CMP-07 | Partial | Existing package variant; IPTV channel counts not comprehensively available. |
 | CMP-08 | Existing / preserved | Existing focus criteria and highlights retained. |
-| CMP-09 | Pending | Custom criteria/columns not implemented in this batch. |
+| CMP-09 | Implemented, untested | Field presets and visibility toggles for selected plan columns; shortlist preserved. |
 | CMP-10 | Implemented, untested | Household plan finder filters by district, advertised speed, budget and basis; no quality claim. |
 | ANA-01 | Partial | Existing dated national subscriber snapshot shown in insights; no newly comparable history. |
 | ANA-02 | Blocked | Latest table not retrievable; no monthly trend. |
@@ -36,8 +36,8 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | UX-03 | Partial | Separate simplified plan finder; original filter/sorting preserved. |
 | UX-04 | Partial | Responsive grid and print styling; rendered QA not performed. |
 | UX-05 | Partial | New controls/tables use existing official Carbon package; full audit pending. |
-| UX-06 | Pending | Dark mode not implemented. |
-| UX-07 | Pending | Complete Nepali localization not implemented. |
+| UX-06 | Implemented, untested | Public-page Carbon g100 preference; private account/admin pages unchanged. |
+| UX-07 | Partial | Bilingual planner labels and district search; complete app localization pending. |
 | UX-08 | Partial | New planner empty and invalid-budget states; other screens not audited. |
 | UX-09 | Partial | Labels, status, semantic controls and keyboard-focusable tables; assistive-tech audit not run. |
 | UX-10 | Implemented, untested | Generated district-only pages and index. |
@@ -54,13 +54,13 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | APP-01 | Implemented, untested | Local favorite provider toggles plus existing saved comparisons. |
 | APP-02 | Existing / deployment-gated | Existing bounded connection test; hosted endpoint not verified. |
 | APP-03 | Existing / deployment-gated | Existing account and moderated review code, live migrations not authorized. |
-| APP-04 | Pending | Community coverage intake/moderation not implemented; avoid publishing unverified reports. |
-| APP-05 | Pending | Outage intake and aggregate verification not implemented. |
+| APP-04 | Partial | Local anonymous district coverage report draft export; no shared intake/moderation. |
+| APP-05 | Partial | Local anonymous possible-outage report draft; no public status aggregation. |
 | APP-06 | Implemented, untested | Household criteria plan finder; no predictive quality ranking. |
 | APP-07 | Existing / preserved | Existing shareable comparison URL plus planner deep link. |
 | APP-08 | Implemented, untested | Selected comparison CSV and browser print/save-as-PDF; print fidelity not tested. |
 | APP-09 | Partial | Generated metadata and district landing pages; noindex deliberately retained. |
-| APP-10 | Pending | Offline/PWA cache not added; private authenticated route caching risk and QA pending. |
+| APP-10 | Partial | Separate opt-in /offline/ public snapshot with manifest and scoped service worker; full app offline/install QA pending. |
 
 ## Data provenance
 - https://worldfibernet.net.np/ — recent indexed version names Nuwakot, Rasuwa, Dhading, Kathmandu; monthly rates differ from older direct cached view (basic 40/75, 100, 150 Mbps). Both versions retained without invented contract months or tax. Provider's uptime marketing claim not used as measured performance.
@@ -71,3 +71,6 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 
 ## Decisions and blockers
 District pages and insights generated in existing static build, no framework migration or hosting change. Favorites are device-local; exports only selected catalog evidence, formula prefixes escaped. No unapproved crawling, scheduled monitor, current subscriber claims, automated promotion of historical prices, or offline caching of authenticated routes. Public verification needs direct NTA disposition records, current provider written quotes and service area maps; independent performance/review data remain absent. Runtime tests, browser rendering, accessibility and deployment not verified by owner's instruction. Data counts derived from stored inputs, not a fresh build.
+
+## Follow-up implementation
+- Added comparison field presets and selected-column visibility, public theme preference using existing official Carbon g100 tokens, bilingual planner labels and district filtering, local anonymous coverage/outage report drafts, and an isolated opt-in public offline snapshot. Offline worker scope and exact path allowlist exclude account/admin/API and query-string routes; only generated public content is cached with credentials omitted. Full app localization, shared reports, full PWA behavior and rendered accessibility remain incomplete. No checks or build run per owner instruction.

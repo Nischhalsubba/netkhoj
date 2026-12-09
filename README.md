@@ -66,3 +66,5 @@ The nationwide audit includes all 104 reconciled licence listings and 77 distric
 
 ## Roadmap additions — 2026-12-09
 Generated national ISP insights, evidence-backed district landing pages, source-linked provider analytics/reference tables, build-generated completeness report, household plan finder and local favorites. Selected comparison CSV download and print-to-PDF via browser. New comparison upload/sharing-ratio/fee evidence rows and observation-date/freshness labels. World Fiber Net profile and four explicit area leads; conflicting monthly rates retained separately, no new comparable price claim. Existing noindex, source approval, account and review gates remain. See [roadmap execution ledger](docs/roadmap-execution-2026-12-09.md). No manual build or CI performed.
+
+Additional roadmap preferences: customizable comparison fields/visible package columns, public Carbon dark theme, bilingual planner district labels/search, local anonymous coverage/outage report drafts (not sent), and /offline/ opt-in public research snapshot. Offline caching excludes accounts, admin and APIs; not a full offline app. Runtime behavior and installability unverified.
