@@ -135,3 +135,6 @@ UX-05/07/09: translated 415 additional UI strings with dynamic patterns, explici
 - SEO run 48268358585 passed 186 core tests, 143 metadata/image pairs and 351-file inventory; browser 23/24 and shared ARIA issue. Targeted source fixes, comparison research, link/image checks, lab metrics and offline IndexNow/search export tools added. APP-09 and UX-02/09 remain partial pending exact-head CI and public release.
 
 - Follow-up exact head 9e09b6b passed 190 core tests but failed JS bundle syntax; corrected comment delimiter without altering checks. New build unverified.
+
+## Shared redesign follow-up
+- Targeted CSS consolidation and shared workspace/profile/directory/guide refinements with table ancestry fix; see docs/design-consolidation-2026-12-09.md. UX-01/02/04/05/06/08/09 partial until fresh exact-head verification; full localization and performance remain open. Indexing and evidence unchanged.

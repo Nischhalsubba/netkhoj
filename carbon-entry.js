@@ -82,11 +82,4 @@ function refreshProviderLogos(){for(const img of document.querySelectorAll('.pro
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',refreshProviderLogos,{once:true});else refreshProviderLogos();
 document.addEventListener('netkhoj-rendered',refreshProviderLogos);
 
-// The Carbon table can have its own scroll container inside an already-labelled
-// page region. Give the actual overflowing container keyboard access, not only
-// its outer wrapper. Use the public inner-container part and preserve native scrolling.
-const tableObservers=new WeakMap();
-function enableTableScrolling(table){if(tableObservers.has(table))return;tableObservers.set(table,true);Promise.resolve(table.updateComplete).then(()=>{const inner=table.shadowRoot?.querySelector('[part="inner-container"]');if(!inner)return;const update=()=>{const overflowing=inner.scrollWidth>inner.clientWidth+1||inner.scrollHeight>inner.clientHeight+1;if(overflowing)inner.tabIndex=0;else inner.removeAttribute('tabindex'); /* Outer region is labelled; keep native table ancestry. */};const observer=new ResizeObserver(update);observer.observe(inner);const content=table.shadowRoot?.querySelector('[part="content"]');if(content)observer.observe(content);tableObservers.set(table,observer);update()})}
-function refreshTableScrolling(){document.querySelectorAll('.scroll > cds-table').forEach(enableTableScrolling)}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',refreshTableScrolling,{once:true});else refreshTableScrolling();
-document.addEventListener('netkhoj-rendered',refreshTableScrolling);
+// The labelled outer .scroll region owns scrolling. Keep Carbon table ancestry intact; do not assign roles, names or tabindex to the internal wrapper.

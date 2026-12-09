@@ -1,0 +1,7 @@
+# NetKhoj shared design consolidation
+
+Base 9efc724f2c1d3e4913c81e549b7a14c7f81e5336. Run 48270049154: 190/190 core and 24/24 browser, 145 SEO pairs, 6181 local references, 355 files and 147 routes; 4/12 rendered configurations passed. Small-screen failures were Carbon table ancestry violations caused by internal tabindex. No complete acceptance claimed.
+
+Carbon only, IBM Plex Sans, White/g100, subtle identity tint (6% light / 8% dark), no new dependencies. Exact CSS duplicate rules removed, preserving final occurrence and conditional contexts: {"brand.css":{"removed":3,"before":29283,"after":29811},"design.css":{"removed":5,"before":31703,"after":32293},"discovery.css":{"removed":0,"before":6337,"after":6302},"insights.css":{"removed":0,"before":1059,"after":1273}}.
+
+Shared design edits: compact page heading, stronger price hierarchy, explicit comparison actions, selected modal row, sticky comparison criteria, shortlist summary, calculator result panel, shared provider and district presentation, canonical shell and footer, editorial width and OG wrapping. All original routes, evidence, source data and indexing configuration preserved. Table scrolling moves to labelled outer region without ARIA mutations inside Carbon. Added narrow keyboard/scroll and shell browser test. Full CSS architecture, new rendered verification, full localization, contextual account/review flows, favicon and image render verification, and bundle optimization still open. No paid resources, manual CI, migrations or live deploy.
