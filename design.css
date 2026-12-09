@@ -79,3 +79,65 @@ body:has(#tray:not([hidden])) main{padding-block-end:var(--cds-spacing-12)}
 #packageDialog .package-option{background:var(--cds-background);gap:var(--cds-spacing-03);padding:var(--cds-spacing-04)}
 #packageDialog .package-actions{gap:var(--cds-spacing-02)}
 @media(width < 672px){#compare{padding-inline:0}#focusCriterion{flex-basis:100%}.compare-matrix cds-table-header-cell,.compare-matrix cds-table-cell{padding:var(--cds-spacing-03);min-width:9rem}.winner-label{width:auto}}
+
+/* Provider identity accents are intentionally independent of Carbon semantic action/status tokens.
+   See docs/provider-brand-colors.json; these are reference-derived, not official color specifications. */
+.provider-group[data-provider-group="WorldLink"],.flat-offer[data-isp="WorldLink"]{--isp-brand:#0066b3}
+.provider-group[data-provider-group="Vianet"],.flat-offer[data-isp="Vianet"]{--isp-brand:#ed1c24}
+.provider-group[data-provider-group="DishHome"],.flat-offer[data-isp="DishHome"]{--isp-brand:#ed171f}
+.provider-group[data-provider-group="Classic Tech"],.flat-offer[data-isp="Classic Tech"]{--isp-brand:#009b47}
+.provider-group[data-provider-group="Subisu"],.flat-offer[data-isp="Subisu"]{--isp-brand:#1c397c}
+.provider-group[data-provider-group="Websurfer"],.flat-offer[data-isp="Websurfer"]{--isp-brand:#0879b6}
+.provider-group[data-provider-group="WiFi Nepal"],.flat-offer[data-isp="WiFi Nepal"]{--isp-brand:#e63747}
+.provider-group[data-provider-group="TechMinds"],.flat-offer[data-isp="TechMinds"]{--isp-brand:#459cea}
+.provider-group[data-provider-group="CGNet"],.flat-offer[data-isp="CGNet"]{--isp-brand:#173b74}
+.provider-group[data-provider-group="Broadlink"],.flat-offer[data-isp="Broadlink"]{--isp-brand:#f26422}
+.provider-group[data-provider-group="Arrownet"],.flat-offer[data-isp="Arrownet"]{--isp-brand:#db101b}
+.provider-group[data-provider-group="Alisha Link"],.flat-offer[data-isp="Alisha Link"]{--isp-brand:#15949c}
+.provider-group[data-provider-group="NepaLink"],.flat-offer[data-isp="NepaLink"]{--isp-brand:#e50000}
+.provider-group[data-provider-group="WorldLink"],
+.cards[data-view=all]>.flat-offer[data-isp="WorldLink"],
+.provider-group[data-provider-group="Vianet"],
+.cards[data-view=all]>.flat-offer[data-isp="Vianet"],
+.provider-group[data-provider-group="DishHome"],
+.cards[data-view=all]>.flat-offer[data-isp="DishHome"],
+.provider-group[data-provider-group="Classic Tech"],
+.cards[data-view=all]>.flat-offer[data-isp="Classic Tech"],
+.provider-group[data-provider-group="Subisu"],
+.cards[data-view=all]>.flat-offer[data-isp="Subisu"],
+.provider-group[data-provider-group="Websurfer"],
+.cards[data-view=all]>.flat-offer[data-isp="Websurfer"],
+.provider-group[data-provider-group="WiFi Nepal"],
+.cards[data-view=all]>.flat-offer[data-isp="WiFi Nepal"],
+.provider-group[data-provider-group="TechMinds"],
+.cards[data-view=all]>.flat-offer[data-isp="TechMinds"],
+.provider-group[data-provider-group="CGNet"],
+.cards[data-view=all]>.flat-offer[data-isp="CGNet"],
+.provider-group[data-provider-group="Broadlink"],
+.cards[data-view=all]>.flat-offer[data-isp="Broadlink"],
+.provider-group[data-provider-group="Arrownet"],
+.cards[data-view=all]>.flat-offer[data-isp="Arrownet"],
+.provider-group[data-provider-group="Alisha Link"],
+.cards[data-view=all]>.flat-offer[data-isp="Alisha Link"],
+.provider-group[data-provider-group="NepaLink"],
+.cards[data-view=all]>.flat-offer[data-isp="NepaLink"]{background-color:color-mix(in srgb,var(--isp-brand) 18%,var(--cds-background));box-shadow:inset 0 var(--cds-spacing-02) 0 var(--isp-brand)}
+/* Unreviewed identities retain the exact Carbon default surface. */
+.provider-group:not([data-provider-group]),.cards[data-view=all]>.flat-offer:not([data-isp]){background-color:var(--cds-layer-01)}
+.provider-group[data-provider-group="WorldLink"] .flat-speed,.provider-group[data-provider-group="WorldLink"] .flat-term,.provider-group[data-provider-group="WorldLink"] .flat-payment,
+.provider-group[data-provider-group="Vianet"] .flat-speed,.provider-group[data-provider-group="Vianet"] .flat-term,.provider-group[data-provider-group="Vianet"] .flat-payment,
+.provider-group[data-provider-group="DishHome"] .flat-speed,.provider-group[data-provider-group="DishHome"] .flat-term,.provider-group[data-provider-group="DishHome"] .flat-payment,
+.provider-group[data-provider-group="Classic Tech"] .flat-speed,.provider-group[data-provider-group="Classic Tech"] .flat-term,.provider-group[data-provider-group="Classic Tech"] .flat-payment,
+.provider-group[data-provider-group="Subisu"] .flat-speed,.provider-group[data-provider-group="Subisu"] .flat-term,.provider-group[data-provider-group="Subisu"] .flat-payment,
+.provider-group[data-provider-group="Websurfer"] .flat-speed,.provider-group[data-provider-group="Websurfer"] .flat-term,.provider-group[data-provider-group="Websurfer"] .flat-payment,
+.provider-group[data-provider-group="WiFi Nepal"] .flat-speed,.provider-group[data-provider-group="WiFi Nepal"] .flat-term,.provider-group[data-provider-group="WiFi Nepal"] .flat-payment,
+.provider-group[data-provider-group="TechMinds"] .flat-speed,.provider-group[data-provider-group="TechMinds"] .flat-term,.provider-group[data-provider-group="TechMinds"] .flat-payment,
+.provider-group[data-provider-group="CGNet"] .flat-speed,.provider-group[data-provider-group="CGNet"] .flat-term,.provider-group[data-provider-group="CGNet"] .flat-payment,
+.provider-group[data-provider-group="Broadlink"] .flat-speed,.provider-group[data-provider-group="Broadlink"] .flat-term,.provider-group[data-provider-group="Broadlink"] .flat-payment,
+.provider-group[data-provider-group="Arrownet"] .flat-speed,.provider-group[data-provider-group="Arrownet"] .flat-term,.provider-group[data-provider-group="Arrownet"] .flat-payment,
+.provider-group[data-provider-group="Alisha Link"] .flat-speed,.provider-group[data-provider-group="Alisha Link"] .flat-term,.provider-group[data-provider-group="Alisha Link"] .flat-payment,
+.provider-group[data-provider-group="NepaLink"] .flat-speed,.provider-group[data-provider-group="NepaLink"] .flat-term,.provider-group[data-provider-group="NepaLink"] .flat-payment{background:var(--cds-background)}
+
+/* Tertiary Carbon buttons are designed for a neutral backing surface. Keep
+   that surface below their transparent resting state, not the brand tint;
+   the component itself still owns hover, active, disabled and focus styles. */
+#cards .flat-action cds-button[kind="tertiary"]{background-color:var(--cds-background)}

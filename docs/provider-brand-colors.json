@@ -1,0 +1,124 @@
+{
+  "reviewedOn": "2026-12-09",
+  "policy": "NetKhoj independent provider identification only. Approximate reference-derived accent colors, not a claim of official brand approval or current brand manuals. Neutral fallback for unreviewed/withheld assets and new providers. Do not modify logos or global Carbon interaction colors.",
+  "treatment": "18% provider accent mixed with Carbon background; inset accent rule; neutral metric surfaces; global Carbon actions and text unchanged.",
+  "providers": [
+    {
+      "provider": "WorldLink",
+      "accent": "#0066b3",
+      "sourceAsset": "assets/logos/worldlink.png",
+      "sourceAssetSha256": "eb75b059b179735e900198596ed852b9c89dbbc4403cf098965abd659b47883c",
+      "method": "Third-party published color corroborated by blue/white identity reporting; reference artwork appears black/transparent.",
+      "source": "https://brandfetch.com/worldlink.com.np?collection=colors&library=default&view=library",
+      "officialHexVerified": false
+    },
+    {
+      "provider": "Vianet",
+      "accent": "#ed1c24",
+      "sourceAsset": "assets/logos/vianet.png",
+      "sourceAssetSha256": "b372daac25d68fd59918c3302c7e0d7ec68a14d7b4abe00a3aaaab1cb16ab9a4",
+      "method": "Approximate visually sampled design-reference color, not an official hex specification.",
+      "source": "https://www.vianet.com.np/logos/",
+      "officialHexVerified": false
+    },
+    {
+      "provider": "DishHome",
+      "accent": "#ed171f",
+      "sourceAsset": "assets/logos/dishhome.png",
+      "sourceAssetSha256": "ad01f75d899dde3929c904777fe47ac431ae7803077c28c9ac7394bf3f6b74b1",
+      "method": "Approximate visually sampled design-reference color, not an official hex specification.",
+      "source": "https://commons.wikimedia.org/wiki/File:DishHome_Logo.svg",
+      "officialHexVerified": false
+    },
+    {
+      "provider": "Classic Tech",
+      "accent": "#009b47",
+      "sourceAsset": "assets/logos/classic-tech.png",
+      "sourceAssetSha256": "832f1a835e0c03b4b5692d66ad59aa92410f3420a9e6897408557c2e20b01f57",
+      "method": "Approximate visually sampled design-reference color, not an official hex specification.",
+      "source": "https://classic.com.np/residential",
+      "officialHexVerified": false
+    },
+    {
+      "provider": "Subisu",
+      "accent": "#1c397c",
+      "sourceAsset": "assets/logos/subisu.jpg",
+      "sourceAssetSha256": "ac0775e284262deaadfb8a29b47eb1ec3fbd14900e3212373fe0fa1c721bf972",
+      "method": "Approximate visually sampled design-reference color, not an official hex specification.",
+      "source": "https://commons.wikimedia.org/wiki/File:Subisu_Logo.svg",
+      "officialHexVerified": false
+    },
+    {
+      "provider": "Websurfer",
+      "accent": "#0879b6",
+      "sourceAsset": "assets/logos/websurfer.jpg",
+      "sourceAssetSha256": "f41d42faabfa65af430506bc6cf7bff06f5f1768f2112890e6b91bbed406e93d",
+      "method": "Approximate visually sampled design-reference color, not an official hex specification.",
+      "source": "https://websurfer.com.np/home_package",
+      "officialHexVerified": false
+    },
+    {
+      "provider": "WiFi Nepal",
+      "accent": "#e63747",
+      "sourceAsset": "assets/logos/wifi-nepal.jpg",
+      "sourceAssetSha256": "e91974b59f4f6b788d85870def8a672f4580de204b25f2d5f7c270e02e5ad8ac",
+      "method": "Approximate visually sampled design-reference color, not an official hex specification.",
+      "source": "https://wifinepal.com.np/plan/",
+      "officialHexVerified": false
+    },
+    {
+      "provider": "TechMinds",
+      "accent": "#459cea",
+      "sourceAsset": "assets/logos/techminds.jpg",
+      "sourceAssetSha256": "d5d272cd754a80007b56e9d5edae74f4b75dc5b80ad699ca75855902f1e24d3e",
+      "method": "Approximate visually sampled design-reference color, not an official hex specification.",
+      "source": "https://www.techminds.com.np/",
+      "officialHexVerified": false
+    },
+    {
+      "provider": "CGNet",
+      "accent": "#173b74",
+      "sourceAsset": "assets/logos/cgnet.png",
+      "sourceAssetSha256": "9ddf55dc8e68f748073f266238af280a8ce26aef237d79952e6f81dede632203",
+      "method": "Approximate visually sampled design-reference color, not an official hex specification.",
+      "source": "https://cgnet.com.np/wifi-six",
+      "officialHexVerified": false
+    },
+    {
+      "provider": "Broadlink",
+      "accent": "#f26422",
+      "sourceAsset": "assets/logos/broadlink.png",
+      "sourceAssetSha256": "29b2b31f5cec88282e3e8049ac4e83c0a2ca935aeafb82aa6aeacd24e6aae8d9",
+      "method": "Approximate visually sampled design-reference color, not an official hex specification.",
+      "source": "https://broadlink.com.np/broad-fiber/",
+      "officialHexVerified": false
+    },
+    {
+      "provider": "Arrownet",
+      "accent": "#db101b",
+      "sourceAsset": "assets/logos/arrownet.jpg",
+      "sourceAssetSha256": "5279a0d4588e10ce8a822ba40655fc31216ffb632686af88b87f42fd0dd62838",
+      "method": "Approximate visually sampled design-reference color, not an official hex specification.",
+      "source": "https://arrownet.com.np/tariff",
+      "officialHexVerified": false
+    },
+    {
+      "provider": "Alisha Link",
+      "accent": "#15949c",
+      "sourceAsset": "assets/logos/alisha-link.png",
+      "sourceAssetSha256": "2fb74d08542bb3194d1928c4568ea47d8a6a4036306ee127edafb34ca4c75ad2",
+      "method": "Approximate visually sampled design-reference color, not an official hex specification.",
+      "source": "https://alishalink.com.np/",
+      "officialHexVerified": false
+    },
+    {
+      "provider": "NepaLink",
+      "accent": "#e50000",
+      "sourceAsset": "assets/logos/nepalink.png",
+      "sourceAssetSha256": "407b3e71f3031f6e315bb9679e26e46316caae332528cbe12d0ba29664d51433",
+      "method": "Approximate visually sampled design-reference color, not an official hex specification.",
+      "source": "https://nepalink.com.np/plans.html",
+      "officialHexVerified": false
+    }
+  ]
+}
