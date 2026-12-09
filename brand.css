@@ -36,7 +36,7 @@ main.comparison-first{max-width:99rem;padding-block-start:var(--cds-spacing-06)}
 .flat-monthly{align-self:start}.flat-monthly strong{font-size:var(--nk-type-heading-05);font-weight:var(--nk-weight-regular);letter-spacing:-.025em;line-height:1.15}.flat-monthly small{margin-block-start:var(--cds-spacing-02)}
 .flat-speed,.flat-term,.flat-payment{background:var(--cds-background);padding:var(--cds-spacing-03);min-height:0;align-self:stretch;border:1px solid var(--cds-border-subtle-01)}.metric-label{display:block;color:var(--cds-text-secondary);font-weight:var(--nk-weight-regular);margin-block-end:var(--cds-spacing-02)}
 .flat-action{border-top:1px solid var(--cds-border-subtle-01);padding-block-start:var(--cds-spacing-04);align-self:end}.flat-action cds-button[kind="tertiary"]{background:var(--cds-background)}.flat-action cds-button::part(button){min-height:44px}
-.flat-offer:has(cds-button[aria-pressed=true]) .flat-action{border-inline-start:0;padding-inline-start:0}.flat-offer:has(cds-button[aria-pressed=true]){outline:2px solid var(--cds-border-interactive);outline-offset:var(--cds-spacing-01)}
+.flat-offer:has(cds-button[aria-pressed=true]) .flat-action{border-inline-start:0;padding-inline-start:0}
 .flat-evidence cds-accordion-item::part(expando){min-height:var(--cds-spacing-08)}
 .provider-identity{background:color-mix(in srgb,var(--isp-brand,var(--cds-border-subtle-01)) var(--nk-isp-tint),var(--cds-layer-01));border-inline-start:var(--cds-spacing-02) solid var(--isp-brand,var(--cds-border-subtle-01));padding:var(--cds-spacing-06);align-items:center}
 .provider-identity .provider-mark{width:var(--cds-spacing-10);height:var(--cds-spacing-10);flex-basis:var(--cds-spacing-10)}.provider-identity h1{font-size:var(--nk-type-heading-05)}.provider-identity .eyebrow{color:var(--cds-text-secondary)}
@@ -52,3 +52,32 @@ main.comparison-first{max-width:99rem;padding-block-start:var(--cds-spacing-06)}
 /* Logos are identification artwork: preserve their neutral light backing even on dark surfaces. */
 :root{--nk-logo-backing:#fff}.provider-mark:has(img),.provider-mark img{background:var(--nk-logo-backing)}
 .filter-selection-summary{display:none;grid-column:1/-1;font-size:var(--nk-type-body-01);color:var(--cds-text-secondary);overflow-wrap:anywhere}.empty h3{color:var(--cds-text-primary);margin-block-end:var(--cds-spacing-03)}.empty p{margin-block-end:var(--cds-spacing-04)}.empty cds-button{margin-inline-end:var(--cds-spacing-03)}.flat-action cds-button[data-id][aria-pressed=true]{background:var(--cds-background)}@media(width < 672px){.filter-selection-summary{display:block}.empty{padding:var(--cds-spacing-04)}}
+
+/* Screenshot follow-up: provider identity stays distinct from selection and focus.
+   A passive Carbon modal holds the long evidence; cards never expand to contain it. */
+.cards[data-view=providers]{align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,27rem),1fr))}
+.provider-group{align-self:start}
+.provider-group .flat-offer,.cards[data-view=all]>.flat-offer{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-areas:"provider provider provider provider provider provider" "monthly monthly monthly monthly monthly monthly" "speed speed term term payment payment" "evidence evidence evidence evidence evidence evidence" "action action action action action action";grid-template-rows:none;align-items:start;gap:var(--cds-spacing-04)}
+.flat-monthly{text-align:start;display:grid;gap:var(--cds-spacing-02)}
+.flat-monthly .monthly-amount{font-size:var(--nk-type-heading-05);white-space:normal;overflow-wrap:normal;word-break:normal;letter-spacing:-.015em;line-height:1.2}
+.flat-monthly small{margin:0}
+.flat-speed,.flat-term,.flat-payment{align-self:start;min-height:0;background:transparent;border:0;border-top:1px solid var(--cds-border-subtle-01);padding:var(--cds-spacing-03) 0}
+.flat-payment strong{overflow-wrap:normal;word-break:normal}
+.flat-evidence{grid-area:evidence;margin:0}
+.flat-evidence cds-button{background:transparent}
+.flat-action{padding-block-start:var(--cds-spacing-03);margin:0;align-self:start}
+.flat-action cds-button{flex:1 1 8rem}
+.flat-action cds-button[data-id][aria-pressed=true]{background:transparent}
+.price-evidence-notice{background:var(--cds-layer-01);border-inline-start:var(--cds-spacing-02) solid var(--cds-support-info);padding:var(--cds-spacing-04);margin-block-end:var(--cds-spacing-05)}
+.price-evidence-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:0 var(--cds-spacing-05);margin:0 0 var(--cds-spacing-06)}
+.price-evidence-fields dt,.price-evidence-fields dd{margin:0;padding-block:var(--cds-spacing-03);border-bottom:1px solid var(--cds-border-subtle-01);overflow-wrap:anywhere}
+.price-evidence-fields dt{color:var(--cds-text-secondary);font-weight:var(--nk-weight-medium)}
+.price-evidence-note{margin-block:var(--cds-spacing-03) var(--cds-spacing-05);line-height:1.55;white-space:pre-line}
+@media(min-width:1056px){
+ .filter-rail{position:sticky;top:var(--cds-spacing-10);align-self:start;max-height:calc(100dvh - var(--cds-spacing-10) - var(--cds-spacing-05));overflow-y:auto;overscroll-behavior-y:contain;scrollbar-gutter:stable;z-index:5}
+ body:has(#tray:not([hidden])) .filter-rail{max-height:calc(100dvh - var(--cds-spacing-10) - var(--cds-spacing-12))}
+ .cards[data-view=all]>.flat-offer{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-areas:"provider provider provider monthly monthly monthly" "speed speed term term payment payment" "evidence evidence evidence action action action"}
+ .cards[data-view=all]>.flat-offer .flat-action{border-top:0;padding-block-start:0}
+}
+@media(width < 672px){.provider-group .flat-offer,.cards[data-view=all]>.flat-offer{gap:var(--cds-spacing-03)}.flat-monthly .monthly-amount{font-size:var(--nk-type-heading-04)}.price-evidence-fields{grid-template-columns:minmax(0,1fr)}.price-evidence-fields dt{border:0;padding-block-end:0}.price-evidence-fields dd{padding-block-start:var(--cds-spacing-02)}}
+@media print{.filter-rail{position:static;max-height:none;overflow:visible}}
