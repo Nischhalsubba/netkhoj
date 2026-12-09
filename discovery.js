@@ -76,19 +76,48 @@
  function locationPickerChoices(value){return [...(groupChoices.get(value)||[])];}
  function locationPickerFilter(value,query){const choices=groupChoices.get(value);return choices?choices.some(v=>locationFilter(v,query)):locationFilter(value,query);}
  function locationChoiceLabel(value){const meta=locationMeta.get(value);if(!meta)return String(value);if(meta.kind==='local')return meta.row.district+' District · '+localType(meta.row);if(meta.kind==='district')return 'District · '+(geoRows.find(r=>r.district===meta.name)?.province||'')+' Province';if(meta.kind==='province')return 'Province';return meta.label;}
- function createLocationPicker(combo,onChange,{allNepal=false}={}){
+
+ // A missing catalog match is never negative coverage evidence.
+ function locationVisibility(providers=[],{reviewedAbsences=officialCoverageAudit.reviewedAbsences||[],now=Date.now()}={}){
+  const names=new Map(providers.map(p=>[p.name,p]));
+  for(const name of [...Object.keys(regionalSources),...scopedCoverage.map(x=>x.provider),...(officialCoverageAudit.observations||[]).map(x=>x.provider)])if(!names.has(name))names.set(name,{name});
+  const all=[...names.values()],statuses=new Map(),day=86400000;
+  const validDate=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)?Date.parse(s):NaN;
+  function officialReview(record,value){
+   if(!record||record.location!==value||record.scope!=='all-internet-access-providers-and-technologies'||record.status!=='approved'||record.allProvidersReviewed!==true||record.allTechnologiesReviewed!==true)return false;
+   const start=validDate(record.observedOn),end=validDate(record.expiresOn);
+   if(!Number.isFinite(start)||!Number.isFinite(end)||start>now||end<=now||end<=start||end-start>90*day)return false;
+   if(!Array.isArray(record.sources)||record.sources.length<2)return false;
+   const hosts=record.sources.map(s=>typeof s==='string'?s.match(/^https:\/\/([a-z0-9.-]+)(?:\/[^\s]*)?$/i)?.[1]?.toLowerCase().replace(/^www\./,''):undefined);
+   return hosts.every(Boolean)&&hosts.includes('nta.gov.np')&&new Set(hosts).size>=2;
+  }
+  function status(value){
+   if(statuses.has(value))return statuses.get(value);
+   const meta=locationMeta.get(value);if(!meta)return 'unknown';
+   const leads=regionalMatches(all,value);
+   const state=leads.some(x=>x.kind==='area')?'area':leads.length?'branch':reviewedAbsences.some(x=>officialReview(x,value))?'confirmed-absent':'unknown';
+   statuses.set(value,state);return state;
+  }
+  const available=value=>status(value)!=='confirmed-absent';
+  const choices=value=>locationPickerChoices(value).filter(available);
+  const options=locationPickerOptions.filter(value=>groupChoices.has(value)?choices(value).length>0:available(value));
+  const suffix=value=>status(value)==='unknown'?' · Coverage unconfirmed':status(value)==='branch'?' · Branch lead only':'';
+  return {options,choices,status,label:value=>locationPickerLabel(value)+(groupChoices.has(value)?'':suffix(value)),choiceLabel:value=>locationChoiceLabel(value)+suffix(value)};
+ }
+ function createLocationPicker(combo,onChange,{allNepal=false,providers=[]}={}){
   let secondary=null,chosen='';
-  const values=allNepal?['All Nepal',...locationPickerOptions]:locationPickerOptions;
+  const visibility=locationVisibility(providers);
+  const values=allNepal?['All Nepal',...visibility.options]:visibility.options;
   combo.shouldFilterItem=({item,inputValue})=>locationPickerFilter(item?.getAttribute('value'),inputValue);
-  combo.replaceChildren(...values.map(value=>{const item=document.createElement('cds-combo-box-item');item.setAttribute('value',value);item.textContent=locationPickerLabel(value);return item;}));
+  combo.replaceChildren(...values.map(value=>{const item=document.createElement('cds-combo-box-item');item.setAttribute('value',value);item.textContent=value==='All Nepal'?value:visibility.label(value);return item;}));
   function showChoices(primary,preferred=''){
    secondary?.remove();secondary=null;
-   const choices=locationPickerChoices(primary);
+   const choices=visibility.choices(primary);
    if(!choices.length){chosen=canonicalRegion(primary);return;}
    chosen=choices.includes(preferred)?preferred:primary;
    const select=document.createElement('cds-select');secondary=select;select.id=combo.id+'Disambiguation';select.setAttribute('label-text','Choose district or area type');select.setAttribute('size','md');
    const placeholder=document.createElement('cds-select-item');placeholder.setAttribute('value','');placeholder.textContent='Choose one';if(chosen===primary)placeholder.setAttribute('selected','');select.append(placeholder);
-   const labels=choices.map(locationChoiceLabel);
+   const labels=choices.map(visibility.choiceLabel);
    choices.forEach((value,i)=>{const item=document.createElement('cds-select-item');item.setAttribute('value',value);item.textContent=labels.filter(x=>x===labels[i]).length>1?labels[i]+' · '+(locationMeta.get(value).row?.code||value):labels[i];if(value===chosen)item.setAttribute('selected','');select.append(item);});
    combo.insertAdjacentElement('afterend',select);select.value=chosen===primary?'':chosen;
    select.addEventListener('cds-select-selected',()=>{chosen=choices.includes(select.value)?select.value:primary;onChange();});
@@ -165,7 +194,7 @@
   return result;
  }
 
- return {coverageLeads,slug,addressEvidence,providerMark,regionalMatches,locationOptions,locationLabel,locationFilter,canonicalRegion,locationPickerOptions,locationPickerLabel,locationPickerChoices,locationPickerFilter,createLocationPicker,scopedCoverage,officialCoverageAudit,geographyCounts:geography.counts||{},geoOptions};
+ return {coverageLeads,slug,addressEvidence,providerMark,regionalMatches,locationOptions,locationLabel,locationFilter,canonicalRegion,locationPickerOptions,locationPickerLabel,locationPickerChoices,locationPickerFilter,createLocationPicker,locationVisibility,scopedCoverage,officialCoverageAudit,geographyCounts:geography.counts||{},geoOptions};
 });
 
 /* Shared archive shortlist on generated provider catalog pages. No verified-mode writes. */
