@@ -1730,15 +1730,27 @@
       "legalName": "Ultranet Communication Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-99",
-      "brand": null,
-      "providerSource": null,
+      "brand": "Ultranet",
+      "providerSource": "https://ultranet.com.np/plans",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "registry-only; independent provider research incomplete",
-      "evidenceSummary": null,
+      "researchStatus": "Provider-published service and pricing evidence; current checkout/expiry unconfirmed",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "withheldObservations": 3,
+        "areaObservationDistricts": [
+          "Kavrepalanchok",
+          "Sindhupalchok",
+          "Dolakha",
+          "Ramechhap"
+        ],
+        "branchObservationDistricts": [],
+        "providerPolicy": "No throttling or data cap advertised in provider FAQ; current contract terms unconfirmed"
+      },
       "currentLicenceValidity": null,
       "licenceValidityEvidence": null,
       "regulatoryWarning": null,
@@ -1962,15 +1974,25 @@
       "legalName": "Sky Broadband Pvt. Ltd.",
       "licenceType": "Internet with Email",
       "licenceNumber": "Fi. Ja. 1-104",
-      "brand": null,
-      "providerSource": null,
+      "brand": "Sky Broadband",
+      "providerSource": "https://skybroadband.com.np/residential-plan/",
       "registrySource": "https://nta.gov.np/license",
       "registryStatus": "listed in reconciled roster; current validity unverified",
       "currentLicenceExpiry": null,
       "activeResidentialVerified": false,
       "retailCheckoutVerified": false,
-      "researchStatus": "registry-only; independent provider research incomplete",
-      "evidenceSummary": null,
+      "researchStatus": "Provider-published service and pricing evidence; current checkout/expiry unconfirmed",
+      "evidenceSummary": {
+        "archiveRecords": 0,
+        "postedObservations": 0,
+        "withheldObservations": 12,
+        "areaObservationDistricts": [
+          "Kathmandu",
+          "Lalitpur"
+        ],
+        "branchObservationDistricts": [],
+        "providerPolicy": "FUP applies; terms reserve right to reduce speed. Numerical thresholds for listed plans not established."
+      },
       "currentLicenceValidity": null,
       "licenceValidityEvidence": null,
       "regulatoryWarning": null,
@@ -4949,12 +4971,22 @@
       "legalName": "Mama Bhanja Communication Pvt. Ltd.",
       "source": "https://play.google.com/store/apps/details?id=sms.mamavanjanetwork.com",
       "classification": "customer app indexed; current public tariffs and named service districts NA"
+    },
+    {
+      "legalName": "Waling Internet Pvt. Ltd.",
+      "source": "https://wq.apnic.net/apnic-bin/whois.pl?object_type=aut-num&searchtext=AS141691",
+      "classification": "APNIC network identity; registered address only, not proof of current licence or household coverage"
+    },
+    {
+      "legalName": "AirLink Communication Service Provider Pvt. Ltd.",
+      "source": "https://wq.apnic.net/apnic-bin/whois.pl?object_type=aut-num&searchtext=AS140324",
+      "classification": "APNIC network identity; not proof of retail availability"
     }
   ],
   "evidenceSummary": {
     "rosterEntries": 104,
-    "linkedProfiles": 43,
-    "unlinkedEntries": 61,
+    "linkedProfiles": 45,
+    "unlinkedEntries": 59,
     "districts": 77,
     "expectedDistrictRows": 8008,
     "currentLicenceValidityVerified": 0,

@@ -3,10 +3,10 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 
 | ID | Status | Evidence / limitation |
 |---|---|---|
-| DATA-01 | Partial | World Fiber Net researched; 24 additional old regulator office-only leads; 61 listings unlinked. |
-| DATA-02 | Partial | 43/104 linked; new exact legal-name mapping. |
+| DATA-01 | Partial | World Fiber Net researched; 24 additional old regulator office-only leads; 59 listings unlinked; two additional profiles researched. |
+| DATA-02 | Partial | 45/104 linked; Ultranet and Sky Broadband legal-name associations added. |
 | DATA-03 | Blocked | Latest registry/expiry not individually verified; older direct register differs. |
-| DATA-04 | Partial | Four new World Fiber Net service districts; all 77 evidence-based district pages generated. |
+| DATA-04 | Partial | Four World Fiber Net and six additional Ultranet/Sky district area leads; district pages implemented, runtime unverified. |
 | DATA-05 | Partial | 12 rate observations from two source versions; withheld because contract terms unclear. |
 | DATA-06 | Partial | Unknown tax preserved; no tax-inclusive claim. |
 | DATA-07 | Partial | Comparison shows existing structured fees, unknown new fees retained. |
@@ -24,7 +24,7 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | CMP-09 | Implemented, untested | Field presets and visibility toggles for selected plan columns; shortlist preserved. |
 | CMP-10 | Implemented, untested | Household plan finder filters by district, advertised speed, budget and basis; no quality claim. |
 | ANA-01 | Partial | Existing dated national subscriber snapshot shown in insights; no newly comparable history. |
-| ANA-02 | Blocked | Latest table not retrievable; no monthly trend. |
+| ANA-02 | Blocked | Seven dated official MIS publication index entries recorded; subscriber tables unavailable, no monthly trend. |
 | ANA-03 | Blocked | No comparable periods; no growth ranking. |
 | ANA-04 | Implemented, untested | Documented area-district counts ranked, branch counts separate. |
 | ANA-05 | Partial | Raw rate version conflicts stored; no continuous price history. |
@@ -45,7 +45,7 @@ Base bfbbbd71aa6c653208008176497e24c3cf159f0b. Scope: 58 requested items; actual
 | AUTO-02 | Partial | NTA indexes added as approval-gated monitor candidates. |
 | AUTO-03 | Partial | Existing content-hash monitor, no automatic price extraction across all sources. |
 | AUTO-04 | Partial | Existing source workflow; no automatic discovery beyond known sources. |
-| AUTO-05 | Pending | No complete effective-date evidence; no automatic expiration claim. |
+| AUTO-05 | Partial | Explicit stated-end-date review helper and candidate review inventory; missing dates stay unknown; no unverified promotions published. |
 | AUTO-06 | Implemented, untested | Comparison observation-date and source-freshness fields. |
 | AUTO-07 | Partial | Dated conflicting rate evidence preserved; source change baseline review existing. |
 | AUTO-08 | Existing / deployment-gated | Existing admin queue; live setup/migration not authorized. |
@@ -74,3 +74,6 @@ District pages and insights generated in existing static build, no framework mig
 
 ## Follow-up implementation
 - Added comparison field presets and selected-column visibility, public theme preference using existing official Carbon g100 tokens, bilingual planner labels and district filtering, local anonymous coverage/outage report drafts, and an isolated opt-in public offline snapshot. Offline worker scope and exact path allowlist exclude account/admin/API and query-string routes; only generated public content is cached with credentials omitted. Full app localization, shared reports, full PWA behavior and rendered accessibility remain incomplete. No checks or build run per owner instruction.
+
+## Regional follow-up
+Ultranet and Sky Broadband added, six provider-documented district leads; 15 price observations withheld (three monthly rates and twelve limited-time tariff amounts). Seven MIS report release dates, no fabricated subscriber history. Public evidence-review page with explicit date evaluation, no automatic price publication. Source candidates remain disabled. See docs/regional-followup-2026-12-09.md. No build or CI run.

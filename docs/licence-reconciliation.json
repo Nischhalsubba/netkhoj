@@ -765,7 +765,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-99",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Ultranet"
     },
     {
       "name": "G.R.S. Link Internet Service Pvt. Ltd.",
@@ -827,7 +828,8 @@
       "reportedCurrentListingNumber": "Fi. Ja. 1-104",
       "reportedCurrentListingSource": "NetKhoj Nepal ISP Master Inventory — Current Research Snapshot, 8 December 2026",
       "reportedCurrentListingStatus": "research-reported; not independently live-verified",
-      "currentExpiryBS": null
+      "currentExpiryBS": null,
+      "researchBrand": "Sky Broadband"
     },
     {
       "name": "Kshireshwar Network Pvt. Ltd.",
@@ -2621,6 +2623,16 @@
         "brand": "Mercantile",
         "legalName": "Mercantile Communication Pvt. Ltd.",
         "source": "https://www.mercantile.com.np/internet_introduction.php"
+      },
+      {
+        "brand": "Ultranet",
+        "legalName": "Ultranet Communication Pvt. Ltd.",
+        "source": "https://ultranet.com.np/plans"
+      },
+      {
+        "brand": "Sky Broadband",
+        "legalName": "Sky Broadband Pvt. Ltd.",
+        "source": "https://skybroadband.com.np/residential-plan/"
       }
     ],
     "currentValidityVerified": false,
