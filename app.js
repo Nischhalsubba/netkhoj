@@ -98,11 +98,11 @@ function openPriceDetails(id){
  evidenceOfferId=id;const $dialog=$('priceEvidenceDialog');
  $('priceEvidenceHeading').textContent=o.isp+' — price details';
  $('priceEvidenceStatus').textContent=o.status==='verified'?'Verified catalog record; confirm current serviceability.':o.freshness==='historical-provider-reference'?'Historical provider reference; current price unconfirmed.':o.status==='published reference'?'Published reference; not a live checkout quote.':'Archived price; not a current quote.';
- const fields=[['Package',o.variant],['Advertised download',o.speed+' Mbps'],['Contract term',o.months+' months'],['Customer eligibility',o.eligibility],['Term payment',money(o.price)],['Monthly equivalent',money(C.monthly(o))],['Price basis',o.basis],['Tax evidence',o.tariffEvidence?.tax],['Installation',o.tariffEvidence?.installation],['Equipment',o.tariffEvidence?.equipment],['FUP',o.tariffEvidence?.fup],['Observed',o.snapshot]];
+ const fields=[['Package',o.variant],['Advertised download',o.speed+' Mbps'],['Contract term',o.months+' '+(o.months===1?'month':'months')],['Customer eligibility',o.eligibility],['Term payment',money(o.price)],['Monthly equivalent',money(C.monthly(o))],['Price basis',o.basis],['Tax evidence',o.tariffEvidence?.tax],['Installation',o.tariffEvidence?.installation],['Equipment',o.tariffEvidence?.equipment],['Refundable deposit',o.tariffEvidence?.deposit],['FUP',o.tariffEvidence?.fup],['Observed',o.snapshot]];
  const list=$('priceEvidenceFields');list.replaceChildren();
  for(const [label,value] of fields){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=value==null||value===''?'NA':String(value);list.append(dt,dd)}
  $('priceEvidenceNote').textContent=o.note||'Fees and eligibility may vary. Verify directly.';
- const link=$('priceEvidenceSource'),href=safeURL(o.source);link.href=href;link.hidden=!href||href==='#';link.textContent=o.sourceType==='research-report'?'Open reported source':'Open provider source';
+ const link=$('priceEvidenceSource'),href=sourceHref(o.source);link.href=href;link.hidden=!href||href==='#';link.textContent=o.sourceType==='research-report'?'Open reported source':'Open provider source';
  $dialog.open=true;
 }
 $('priceEvidenceDialog').addEventListener('cds-modal-closed',()=>{const id=evidenceOfferId;evidenceOfferId=null;if(activeView()==='plans')focusControl([...$('cards').querySelectorAll('[data-evidence]')].find(x=>x.dataset.evidence===id)||$('count'))});
@@ -116,11 +116,14 @@ for(const id of ['first','renew'])onNumber(id,calc);$('years').addEventListener(
 function updateDirectory(){ $('stats').innerHTML=`<span><b>${D.providers.length}</b> providers</span><span><b>${D.offers.length}</b> ${mode==='archive'?'archived offers':mode==='published'?'published references':mode==='research'?'price observations':'verified offers'}</span><span><b>${new Set(D.offers.map(o=>o.isp)).size}</b> with pricing</span>`; $('directoryRows').innerHTML=D.providers.map(p=>`<cds-table-row><cds-table-cell>${mark(p.name)} <a href="${safeURL(p.source)}" target="_blank" rel="noopener noreferrer">${esc(p.name)}</a><p class="muted">${esc(marketLabel(p.name))}</p></cds-table-cell><cds-table-cell>${D.offers.filter(o=>o.isp===p.name).length||'Not documented'}</cds-table-cell><cds-table-cell>${esc(p.coverage)}</cds-table-cell><cds-table-cell>${esc(p.policy)}</cds-table-cell></cds-table-row>`).join('');$('directoryLabel').textContent=mode==='archive'?'Archived offers':mode==='published'?'Published references':mode==='research'?'Price observations':'Verified offers';}
 function state(){return {region:regionPicker.value,...Object.fromEntries(['view','query','provider','speed','months','budget','budgetBasis','eligibility','basis','sort','group'].map(id=>[id,$(id).value])),branchLeads:$('branchLeads').checked?'on':'off',mode,selected:[...selected]}}
 function syncURL(){try{sessionStorage.setItem('netkhoj.selection.'+mode,JSON.stringify([...selected]))}catch{}try{history.replaceState(null,'',location.pathname+C.encodeState(state())+location.hash)}catch{}}
-function safeURL(value){try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password?esc(u.href):'#'}catch{return '#'}}
+function sourceHref(value){try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password?u.href:'#'}catch{return '#'}}
+function safeURL(value){return esc(sourceHref(value))}
 let generation=0;
 async function loadMode(next,search=''){
+ if($('priceEvidenceDialog').open)$('priceEvidenceDialog').open=false;
+ if($('packageDialog').open)$('packageDialog').open=false;
  const prior=[...selected];const token=++generation;const remembered=(()=>{try{return sessionStorage.getItem('netkhoj.selection.'+next)}catch{return null}})();pageIndex=0;mode=next;$('mode').value=next;selected.clear();
- $('catalogLoading').hidden=next!=='verified';$('catalogLoading').active=next==='verified';$('catalogLoading').setAttribute('aria-busy',String(next==='verified'));document.querySelector('.results-pane').setAttribute('aria-busy',String(next==='verified'));$('catalogSkeleton').hidden=next!=='verified';$('cards').hidden=next==='verified';
+ $('catalogLoading').hidden=next!=='verified';$('catalogLoading').active=next==='verified';$('catalogLoading').setAttribute('aria-busy',String(next==='verified'));document.querySelector('.results-pane').setAttribute('aria-busy',String(next==='verified'));$('catalogSkeleton').hidden=next!=='verified';$('catalogSkeleton').setAttribute('aria-busy',String(next==='verified'));$('cards').hidden=next==='verified';
  if(next==='archive'){D=archive;$('dataNotice').title='Archive · 3 Dec 2026';$('dataNotice').subtitle='Not live prices. Newer published references may be available in Data source or below the cards.';$('liveStatus').textContent='Archived research';$('liveStatus').hidden=true;}
  else if(next==='research'){D=research;$('dataNotice').title='All price evidence';$('dataNotice').subtitle='Published prices preferred; archived alternatives retained. Posted amounts have different tax and fee scopes and are not live quotations.';$('liveStatus').hidden=true;}
  else if(next==='published'){D=published;$('dataNotice').title='Published and reported price references';$('dataNotice').subtitle='Posted prices, not checkout quotes. Tax treatment and fees vary; monthly equivalents use posted amounts only. Some entries are research-report observations.';$('liveStatus').textContent='Published evidence only';$('liveStatus').hidden=true;}
@@ -131,7 +134,7 @@ async function loadMode(next,search=''){
  catch{if(token!==generation)return;$('liveStatus').textContent='Verified catalog unavailable. Select archived research to view the historical snapshot.';D={providers:[],offers:[]};}
  }
  if(token!==generation)return;
- $('catalogLoading').active=false;$('catalogLoading').hidden=true;$('catalogLoading').setAttribute('aria-busy','false');document.querySelector('.results-pane').setAttribute('aria-busy','false');$('catalogSkeleton').hidden=true;$('cards').hidden=false;
+ $('catalogLoading').active=false;$('catalogLoading').hidden=true;$('catalogLoading').setAttribute('aria-busy','false');document.querySelector('.results-pane').setAttribute('aria-busy','false');$('catalogSkeleton').hidden=true;$('catalogSkeleton').setAttribute('aria-busy','false');$('cards').hidden=false;
  const allowed=D.offers.map(o=>o.id),saved=C.decodeState(search,allowed);if(!new URLSearchParams(search).has('selected')){try{const previous=JSON.parse(remembered||'[]');if(Array.isArray(previous))previous.filter(id=>allowed.includes(id)).forEach(id=>selected.add(id))}catch{}}saved.selected.forEach(id=>selected.add(id));if(next==='research')prior.filter(id=>allowed.includes(id)).forEach(id=>selected.add(id));updateProviderOptions(saved.provider||$('provider').value);durationOptions();updateDirectory();render();syncURL();
 }
 

@@ -72,3 +72,11 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 import '@carbon/web-components/es/components/toggle-tip/index.js';
 import '@carbon/web-components/es/components/content-switcher/index.js';
+
+// Keep locally approved logo artwork, but never let a failed image cover the text fallback.
+function updateProviderLogo(img){if(!img.matches?.('.provider-mark img'))return;const mark=img.closest('.provider-mark');if(!mark)return;mark.classList.toggle('logo-ready',img.complete&&img.naturalWidth>0);}
+document.addEventListener('load',e=>updateProviderLogo(e.target),true);
+document.addEventListener('error',e=>updateProviderLogo(e.target),true);
+function refreshProviderLogos(){for(const img of document.querySelectorAll('.provider-mark img'))updateProviderLogo(img)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',refreshProviderLogos,{once:true});else refreshProviderLogos();
+document.addEventListener('netkhoj-rendered',refreshProviderLogos);
